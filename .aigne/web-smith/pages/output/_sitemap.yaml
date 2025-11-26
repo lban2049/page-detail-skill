@@ -1,0 +1,61 @@
+sitemap:
+  - title: The Wellness Alliance
+    path: /home
+    locales:
+      en:
+        title: The Wellness Alliance | Tools, Certification & Community for Wellness
+          Professionals
+        description: Join The Wellness Alliance to access expert resources, CWP
+          certification, and a vibrant community. Empowering wellness
+          professionals to achieve their full potential.
+        image: mediakit://wellness-alliance-hero-professionals.jpg
+        style:
+          maxWidth: custom:1600px
+          paddingY: small
+          paddingX: small
+        backgroundColor: ""
+        header:
+          sticky: true
+      zh:
+        title: The Wellness Alliance | 面向健康专业人士的工具、认证和社区
+        description: 加入 The Wellness Alliance，获取专家资源、CWP 认证和充满活力的社区。助力健康专业人士充分发挥潜能。
+        image: mediakit://wellness-alliance-hero-professionals.jpg
+        style:
+          maxWidth: custom:1600px
+          paddingY: small
+          paddingX: small
+        backgroundColor: ""
+        header:
+          sticky: true
+    meta:
+      file: home.yaml
+      id: 616571b7c79a8472
+      createdAt: 2025-11-25T10:30:37.003Z
+      updatedAt: 2025-11-25T11:32:21.095Z
+      publishedAt: 2025-11-25T11:34:52.700Z
+      isPublic: true
+navigations:
+  - id: 106a6c241b8797f5
+    section: header
+    visible: true
+    title:
+      en: Home
+      zh: 首页
+    link:
+      en: /
+      zh: /
+    description:
+      en: Explore all resources and offerings
+      zh: 探索所有资源与服务
+  - id: f5c5d15c42b3cf01
+    section: footer
+    visible: true
+    title:
+      en: Home
+      zh: 首页
+    link:
+      en: /
+      zh: /
+    description:
+      en: Explore all resources and offerings
+      zh: 探索所有资源与服务

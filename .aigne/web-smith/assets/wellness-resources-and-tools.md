@@ -1,0 +1,1 @@
+This image will visually anchor the Resources & Tools section. It should communicate the breadth and quality of the resources available to members, making the benefits feel tangible and accessible.

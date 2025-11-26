@@ -1,0 +1,1 @@
+This image is for the Service Provider Directory section. It will visually explain the concept of a connected and comprehensive directory, helping users understand the value of this networking tool.

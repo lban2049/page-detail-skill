@@ -1,0 +1,1 @@
+This image will be used in the hero section to visually represent the community and professional empowerment that The Wellness Alliance offers. It should convey a sense of collaboration, energy, and success, immediately engaging visitors.

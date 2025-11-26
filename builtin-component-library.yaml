@@ -1,0 +1,6210 @@
+meta:
+  updateAt: 2025-11-26T07:30:57.589Z
+atomic:
+  - name: RichText
+    componentId: xoHu0J44322kDYc-
+    summary: A RichText component primarily displays the title and description,
+      supporting customization of font color.
+    blockletId: z2qZy7yZnaYuiZEVbKJiDQUdEK6u8QbcPepun
+    blockletTitle: Pages Templates
+  - name: Action
+    componentId: a44r0SiGV9AFn2Fj
+    summary: Action buttons component with alignment and customization support
+    blockletId: z2qZy7yZnaYuiZEVbKJiDQUdEK6u8QbcPepun
+    blockletTitle: Pages Templates
+  - name: Media
+    componentId: xoHu0JPjPs122kaaa-
+    summary: A universal media component
+    blockletId: z2qZy7yZnaYuiZEVbKJiDQUdEK6u8QbcPepun
+    blockletTitle: Pages Templates
+  - name: Icon
+    componentId: YwuDiIbyyF5vfGpt
+    summary: An Iconify-based icon component that accepts Iconify tokens. Supports
+      `fontSize`, `iconName` and `color` properties. Wrapper by MUI Box.
+    blockletId: z2qZy7yZnaYuiZEVbKJiDQUdEK6u8QbcPepun
+    blockletTitle: Pages Templates
+  - name: Terminal
+    componentId: AwkO9eKiUWeU7Z8u
+    summary: Simple terminal player component using @arcblock/terminal
+    blockletId: z2qZy7yZnaYuiZEVbKJiDQUdEK6u8QbcPepun
+    blockletTitle: Pages Templates
+  - name: ComparisonTable
+    componentId: -b71JoAi_lXSY8MP
+    summary: ""
+    blockletId: z2qZy7yZnaYuiZEVbKJiDQUdEK6u8QbcPepun
+    blockletTitle: Pages Templates
+  - name: FaqComponentV2
+    componentId: 4MikfrDpecX9hUD6
+    summary: ""
+    blockletId: z2qZy7yZnaYuiZEVbKJiDQUdEK6u8QbcPepun
+    blockletTitle: ArcBlock Home Site Component
+  - name: Carousel
+    componentId: iMm13ixYkkUTG2o8
+    summary: A carousel component that displays a collection of items in a
+      horizontally scrollable area
+    blockletId: z2qZy7yZnaYuiZEVbKJiDQUdEK6u8QbcPepun
+    blockletTitle: Pages Templates
+  - name: Discuss Kit Blog List
+    componentId: bKJH63vdZlE8pQrX
+    summary: A component to display blog posts from DiscussKit
+    blockletId: z2qZy7yZnaYuiZEVbKJiDQUdEK6u8QbcPepun
+    blockletTitle: Pages Templates
+  - name: ArcblockArchitect
+    componentId: xoHu0JPjPs1kDYc-
+    summary: ""
+    blockletId: z2qZy7yZnaYuiZEVbKJiDQUdEK6u8QbcPepun
+    blockletTitle: Pages Templates
+composite:
+  - id: x7o5ns8ztc0r2vgn
+    name: Vertical Hero Align left
+    summary: >-
+      Structure (top → bottom)
+
+      - Headline (1–2 lines, left-aligned)
+
+      - Primary CTA (optional secondary)
+
+      - Large product visual (screenshot/video) with soft corners/shadow
+
+      - The image height should not exceed 740px
+
+
+      Use when
+
+      - You want a fast “one message + one action (allowed two actions)” first
+      screen (signup/try/download).
+
+      - Credibility comes from showing the real UI, not long copy.
+
+      - Content is light/medium—no complex segmentation or multi-card layout.
+
+
+      Constraint
+
+      - Only used on the site homepage (path is /home)
+
+      - The {{verticalHeroImage}} must be provided as a valid asset.
+
+      - Copy length:
+        - Title ≤ 80 characters
+        - Description ≤ 160 characters 
+    fieldCombinations:
+      - verticalHeroActions.0.link
+      - verticalHeroActions.0.text
+      - verticalHeroActions.1.link
+      - verticalHeroActions.1.text
+      - verticalHeroDescription
+      - verticalHeroImage
+      - verticalHeroTitle
+    section:
+      id: ak31hpkobex27kpr
+      name: Vertical Hero
+      component: layout-block
+      sections:
+        o9igrxb8ladl5gmb:
+          id: o9igrxb8ladl5gmb
+          name: Text
+          component: layout-block
+          sections:
+            d5xayffqzqy9e4kz:
+              id: d5xayffqzqy9e4kz
+              name: Title
+              component: custom-component
+              config:
+                componentId: xoHu0J44322kDYc-
+            fi1a52drgfljqlzs:
+              id: fi1a52drgfljqlzs
+              name: Action
+              component: custom-component
+              config:
+                componentId: a44r0SiGV9AFn2Fj
+          sectionIds:
+            - d5xayffqzqy9e4kz
+            - fi1a52drgfljqlzs
+          config:
+            gridSettings:
+              desktop:
+                d5xayffqzqy9e4kz:
+                  x: 0
+                  y: 0
+                  w: 12
+                  h: 1
+                fi1a52drgfljqlzs:
+                  x: 0
+                  y: 1
+                  w: 12
+                  h: 1
+            gap: normal
+        jpo6qc32ahrco6w6:
+          id: jpo6qc32ahrco6w6
+          name: Image
+          component: layout-block
+          sections:
+            60a0vb614icirdqh:
+              id: 60a0vb614icirdqh
+              name: Media
+              component: custom-component
+              config:
+                componentId: xoHu0JPjPs122kaaa-
+          sectionIds:
+            - 60a0vb614icirdqh
+          config:
+            gridSettings:
+              desktop:
+                60a0vb614icirdqh:
+                  x: 0
+                  y: 0
+                  w: 12
+                  h: 1
+            borderRadius: medium
+      sectionIds:
+        - o9igrxb8ladl5gmb
+        - jpo6qc32ahrco6w6
+      config:
+        gap: large
+        paddingY: large
+        gridSettings:
+          desktop:
+            o9igrxb8ladl5gmb:
+              x: 0
+              y: 0
+              w: 7
+              h: 1
+            jpo6qc32ahrco6w6:
+              x: 0
+              y: 1
+              w: 12
+              h: 1
+        background: transparent
+        backgroundFullWidth: true
+    dataSource:
+      ak31hpkobex27kpr: {}
+      o9igrxb8ladl5gmb: {}
+      d5xayffqzqy9e4kz:
+        properties:
+          v5utpm7bu9yvdpnq:
+            value: flex-start
+          kyg0hdy5uqq4gc1o:
+            value: flex-start
+          gs1rn5jmxfvpxptx:
+            value:
+              text: <%= verticalHeroTitle %>
+              style:
+                fontSize: '{ "xs": 40, "md": 48 }'
+                variant: h1
+          9ajrz12ik7esfk1z:
+            value:
+              list:
+                - id: item-1762479009100-18wd24inu
+                  type: text
+                  text: <%= verticalHeroDescription %>
+                  style:
+                    color: ""
+                    fontSize: '{ "xs": 18, "md": 20}'
+                    variant: body1
+      fi1a52drgfljqlzs:
+        properties:
+          v5utpm7bu9yvdpnq:
+            value: flex-start
+          v9979xeclpsbvn0n:
+            value: flex-start
+          b8x4m3n9kp7qtw5r:
+            value:
+              - id: btn-default-1
+                type: link
+                text: <%= verticalHeroActions.0.text %>
+                url: <%= verticalHeroActions.0.link %>
+                variant: contained
+                size: xlarge
+                target: auto
+                needLogin: false
+              - type: link
+                text: <%= verticalHeroActions.1.text %>
+                url: <%= verticalHeroActions.1.link %>
+                color: "linear-gradient(180.12deg, #B6FFFA -82.67%, #0B71FF 99.89%)"
+                borderColor: primary.main
+                variant: outlined
+                size: xlarge
+                target: auto
+                startIcon: ""
+                endIcon: ""
+                needLogin: false
+                imageUrl: ""
+                imageUrlDark: ""
+                imageHoverAnimation: true
+                id: btn-1762760244000-jyod2mt2v
+      jpo6qc32ahrco6w6: {}
+      60a0vb614icirdqh:
+        properties:
+          7m5pz8nefl5j9hqq:
+            value:
+              url: <%= verticalHeroImage %>
+              mediaKitUrl: <%= verticalHeroImage %>
+          5fjm8opvqth7wk71:
+            value: 600px
+  - id: zk6cb4ai8xymie49
+    name: Central Hero
+    summary: >-
+      Structure (top → bottom)
+
+
+      - Headline (1–2 lines, centered)
+
+
+      - Primary CTA
+
+
+      - Large product visual (screenshot) featuring a dashboard, enclosed in a
+      soft-cornered/shadowed container.
+
+
+      Use when
+
+      - You want to immediately introduce a **key, high-level concept** (like
+      "Confidential AI").
+
+
+      - You want to give the user **two clear paths** right away: "Start" and
+      "Learn More."
+
+
+      - The **product's core value is best demonstrated** by showing its
+      UI/dashboard in a clean, focused visual.
+
+
+      - The content is **light and introductory**, focusing on the main promise
+      ("Hardware-secured compute platform...").
+
+
+      Constraint
+
+      - Only used on the site homepage (path is /home)
+
+
+      - The visual **must be a high-fidelity representation** of the product UI
+      to build credibility.
+
+
+      - The **headline must be compelling and succinct** as it's the main hook.
+
+
+      - The **headline must be restricted to 8 words or less**, ensuring
+      simplicity and clarity.
+
+
+      - The **two CTAs must clearly guide** the user to distinct next steps
+      (action vs. information).
+
+
+      - Copy length:
+        - Title ≤ 80 characters
+        - Description ≤ 160 characters 
+    fieldCombinations:
+      - centralHeroActions.0.link
+      - centralHeroActions.0.text
+      - centralHeroActions.1.link
+      - centralHeroActions.1.text
+      - centralHeroDescription
+      - centralHeroImage
+      - centralHeroTitle
+    section:
+      id: vjcv026632tqlm0f
+      name: Central Hero
+      component: layout-block
+      sections:
+        f8ldyig0srbtgp5m:
+          id: f8ldyig0srbtgp5m
+          name: Text
+          component: layout-block
+          sections:
+            hhck3h05vnxjrkfo:
+              id: hhck3h05vnxjrkfo
+              name: Title
+              component: custom-component
+              config:
+                componentId: xoHu0J44322kDYc-
+            lahun20iehgaard5:
+              id: lahun20iehgaard5
+              name: Description
+              component: custom-component
+              config:
+                componentId: xoHu0J44322kDYc-
+            wm8d8ar9ek1b24gy:
+              id: wm8d8ar9ek1b24gy
+              name: Btns
+              component: layout-block
+              sections:
+                wl7v2sk19c3btc57:
+                  id: wl7v2sk19c3btc57
+                  name: Action
+                  component: custom-component
+                  config:
+                    componentId: a44r0SiGV9AFn2Fj
+              sectionIds:
+                - wl7v2sk19c3btc57
+              config:
+                gridSettings:
+                  desktop:
+                    wl7v2sk19c3btc57:
+                      x: 0
+                      y: 0
+                      w: 12
+                      h: 1
+                textAlign: center
+                maxWidth: full
+                gap: small
+          sectionIds:
+            - hhck3h05vnxjrkfo
+            - lahun20iehgaard5
+            - wm8d8ar9ek1b24gy
+          config:
+            gap: normal
+            gridSettings:
+              desktop:
+                hhck3h05vnxjrkfo:
+                  x: 0
+                  y: 0
+                  w: 12
+                  h: 1
+                lahun20iehgaard5:
+                  x: 0
+                  y: 1
+                  w: 12
+                  h: 1
+                wm8d8ar9ek1b24gy:
+                  x: 0
+                  y: 2
+                  w: 12
+                  h: 1
+        pi57qqy11nbu8ps2:
+          id: pi57qqy11nbu8ps2
+          name: Image
+          component: layout-block
+          sections:
+            t6zhykfln3vh0jqo:
+              id: t6zhykfln3vh0jqo
+              name: Media
+              component: custom-component
+              config:
+                componentId: xoHu0JPjPs122kaaa-
+          sectionIds:
+            - t6zhykfln3vh0jqo
+          config:
+            borderRadius: medium
+            gridSettings:
+              desktop:
+                t6zhykfln3vh0jqo:
+                  x: 0
+                  y: 0
+                  w: 12
+                  h: 1
+      sectionIds:
+        - f8ldyig0srbtgp5m
+        - pi57qqy11nbu8ps2
+      config:
+        background: auto
+        paddingX: none
+        paddingY: large
+        gap: large
+        gridSettings:
+          desktop:
+            f8ldyig0srbtgp5m:
+              x: 0
+              y: 0
+              w: 12
+              h: 1
+            pi57qqy11nbu8ps2:
+              x: 2
+              y: 1
+              w: 8
+              h: 1
+          mobile:
+            f8ldyig0srbtgp5m:
+              x: 0
+              y: 0
+              w: 12
+              h: 1
+            pi57qqy11nbu8ps2:
+              x: 0
+              y: 1
+              w: 12
+              h: 1
+        backgroundFullWidth: true
+    dataSource:
+      vjcv026632tqlm0f: {}
+      f8ldyig0srbtgp5m: {}
+      hhck3h05vnxjrkfo:
+        properties:
+          v5utpm7bu9yvdpnq:
+            value: center
+          kyg0hdy5uqq4gc1o:
+            value: center
+          gs1rn5jmxfvpxptx:
+            value:
+              text: <%= centralHeroTitle %>
+              style:
+                fontSize: '{ "xs": 40, "md": 80 }'
+                variant: h1
+      lahun20iehgaard5:
+        properties:
+          v5utpm7bu9yvdpnq:
+            value: center
+          kyg0hdy5uqq4gc1o:
+            value: center
+          9ajrz12ik7esfk1z:
+            value:
+              list:
+                - id: item-1759472738716-8jpjkgjdk
+                  type: text
+                  text: <%= centralHeroDescription %>
+                  style:
+                    color: ""
+                    fontSize: '{ "xs": 18, "md": 20}'
+                    variant: body1
+          gs1rn5jmxfvpxptx:
+            value:
+              text: ""
+              style:
+                variant: h3
+      wm8d8ar9ek1b24gy: {}
+      wl7v2sk19c3btc57:
+        properties:
+          v5utpm7bu9yvdpnq:
+            value: center
+          v9979xeclpsbvn0n:
+            value: center
+          b8x4m3n9kp7qtw5r:
+            value:
+              - id: btn-default-1
+                type: link
+                text: <%= centralHeroActions.0.text %>
+                url: <%= centralHeroActions.0.link %>
+                variant: contained
+                size: xlarge
+                target: auto
+                needLogin: false
+              - type: link
+                text: <%= centralHeroActions.1.text %>
+                url: <%= centralHeroActions.1.link %>
+                color: "linear-gradient(180.12deg, #B6FFFA -82.67%, #0B71FF 99.89%)"
+                borderColor: primary.main
+                variant: outlined
+                size: xlarge
+                target: auto
+                startIcon: ""
+                endIcon: ""
+                needLogin: false
+                imageUrl: ""
+                imageUrlDark: ""
+                imageHoverAnimation: true
+                id: btn-1762483874587-hf6l88bvd
+      pi57qqy11nbu8ps2: {}
+      t6zhykfln3vh0jqo:
+        properties:
+          7m5pz8nefl5j9hqq:
+            value:
+              url: <%= centralHeroImage %>
+              mediaKitUrl: <%= centralHeroImage %>
+              width: 2048
+              height: 1536
+          jjv0hvr8wrixt1f3:
+            value: 1
+          02dp1e6zfq2xwkt3:
+            value: 3:2
+          nch5frsfoap2lw33:
+            value: true
+  - id: hog0p598w0sgjwls
+    name: Spilt Hero With Bg Color
+    summary: >-
+      Structure (L ↔ R)
+
+      - Left column (content):
+        - Headline (`{{splitHeroWithBgColorTitle}}`, 1 lines, highest visual weight)
+        - Sub Title (`{{splitHeroWithBgColorSubTitle}}`, 1 line, secondary emphasis)
+        - Description (`{{splitHeroWithBgColorDescription}}`, 1 short paragraphs, adds context/value)
+        - Actions (`{{splitHeroWithBgColorActions.N.text}}` + `{{splitHeroWithBgColorActions.N.link}}`; one primary required, one secondary optional; arranged horizontally)
+      - Right column (media):
+        - Hero Image (`{{splitHeroWithBgColorImage}}`, product screenshot/context image; keep low-noise with comfortable whitespace)
+
+      Use when
+
+      - Used in Hero Sections
+
+
+      Constraints
+
+      - Buttons: at least one primary (`splitHeroWithBgColorActions.0.*`
+      recommended), total ≤ 2; verb-first, 2–4 words.
+
+      - Copy length:
+        - `splitHeroWithBgColorBigTitle` ≤ 80 characters
+        - `splitHeroWithBgColorSubTitle` ≤ 80 characters
+        - `splitHeroWithBgColorDescription` ≤ 160 characters
+    fieldCombinations:
+      - splitHeroWithBgColorActions.0.link
+      - splitHeroWithBgColorActions.0.text
+      - splitHeroWithBgColorActions.1.link
+      - splitHeroWithBgColorActions.1.text
+      - splitHeroWithBgColorDescription
+      - splitHeroWithBgColorImage
+      - splitHeroWithBgColorSubTitle
+      - splitHeroWithBgColorTitle
+    section:
+      id: 47s2nbxmghffigj5
+      name: Spilt Hero With Bg Color
+      component: layout-block
+      sections:
+        s845vi5cm966xm22:
+          id: s845vi5cm966xm22
+          name: Text
+          component: layout-block
+          sections:
+            audjmmetqzd1hm3k:
+              id: audjmmetqzd1hm3k
+              name: Action
+              component: custom-component
+              config:
+                componentId: a44r0SiGV9AFn2Fj
+            h3j9cf78lhljrpqt:
+              id: h3j9cf78lhljrpqt
+              name: Title
+              component: custom-component
+              config:
+                componentId: xoHu0J44322kDYc-
+            ki2fjnys4atn2zbc:
+              id: ki2fjnys4atn2zbc
+              name: Description
+              component: custom-component
+              config:
+                componentId: xoHu0J44322kDYc-
+          sectionIds:
+            - h3j9cf78lhljrpqt
+            - ki2fjnys4atn2zbc
+            - audjmmetqzd1hm3k
+          config:
+            gridSettings:
+              desktop:
+                audjmmetqzd1hm3k:
+                  x: 0
+                  y: 2
+                  w: 12
+                  h: 1
+                h3j9cf78lhljrpqt:
+                  x: 0
+                  y: 0
+                  w: 12
+                  h: 1
+                ki2fjnys4atn2zbc:
+                  x: 0
+                  y: 1
+                  w: 12
+                  h: 1
+            gap: normal
+        ancq1oqzkiiabr81:
+          id: ancq1oqzkiiabr81
+          name: Image
+          component: layout-block
+          sections:
+            vlx7b2somkn4q230:
+              id: vlx7b2somkn4q230
+              name: Media
+              component: custom-component
+              config:
+                componentId: xoHu0JPjPs122kaaa-
+          sectionIds:
+            - vlx7b2somkn4q230
+          config:
+            gridSettings:
+              desktop:
+                vlx7b2somkn4q230:
+                  x: 0
+                  y: 0
+                  w: 12
+                  h: 1
+            borderRadius: medium
+      sectionIds:
+        - s845vi5cm966xm22
+        - ancq1oqzkiiabr81
+      config:
+        gap: large
+        paddingY: large
+        gridSettings:
+          desktop:
+            s845vi5cm966xm22:
+              x: 0
+              y: 0
+              w: 7
+              h: 1
+            ancq1oqzkiiabr81:
+              x: 7
+              y: 0
+              w: 5
+              h: 1
+        background: auto
+        backgroundFullWidth: true
+    dataSource:
+      47s2nbxmghffigj5: {}
+      s845vi5cm966xm22: {}
+      h3j9cf78lhljrpqt:
+        properties:
+          v5utpm7bu9yvdpnq:
+            value: flex-start
+          kyg0hdy5uqq4gc1o:
+            value: flex-start
+          gs1rn5jmxfvpxptx:
+            value:
+              text: <%= splitHeroWithBgColorTitle %>
+              style:
+                fontSize: '{ "xs": 40, "md": 48 }'
+                variant: h1
+      ki2fjnys4atn2zbc:
+        properties:
+          v5utpm7bu9yvdpnq:
+            value: flex-start
+          kyg0hdy5uqq4gc1o:
+            value: flex-start
+          gs1rn5jmxfvpxptx:
+            value:
+              text: <%= splitHeroWithBgColorSubTitle %>
+              style:
+                variant: h3
+          9ajrz12ik7esfk1z:
+            value:
+              list:
+                - id: item-1762479137883-x8lbuyqv9
+                  type: text
+                  text: <%= splitHeroWithBgColorDescription %>
+                  style:
+                    color: ""
+                    fontSize: '{ "xs": 18, "md": 20}'
+                    variant: body1
+      audjmmetqzd1hm3k:
+        properties:
+          v5utpm7bu9yvdpnq:
+            value: flex-start
+          v9979xeclpsbvn0n:
+            value: flex-start
+          b8x4m3n9kp7qtw5r:
+            value:
+              - id: btn-default-1
+                type: link
+                text: <%= splitHeroWithBgColorActions.0.text %>
+                url: <%= splitHeroWithBgColorActions.0.link %>
+                variant: contained
+                size: xlarge
+                target: auto
+                needLogin: false
+              - type: link
+                text: <%= splitHeroWithBgColorActions.1.text %>
+                url: <%= splitHeroWithBgColorActions.1.link %>
+                color: "linear-gradient(180.12deg, #B6FFFA -82.67%, #0B71FF 99.89%)"
+                borderColor: primary.main
+                variant: outlined
+                size: xlarge
+                target: auto
+                startIcon: ""
+                endIcon: ""
+                needLogin: false
+                imageUrl: ""
+                imageUrlDark: ""
+                imageHoverAnimation: true
+                id: btn-1762502505551-trhusl31k
+      ancq1oqzkiiabr81: {}
+      vlx7b2somkn4q230:
+        properties:
+          7m5pz8nefl5j9hqq:
+            value:
+              url: <%= splitHeroWithBgColorImage %>
+              mediaKitUrl: <%= splitHeroWithBgColorImage %>
+          nch5frsfoap2lw33:
+            value: true
+          jjv0hvr8wrixt1f3:
+            value: 2
+          q9hrdv5nh1pb5ved:
+            value: 500px
+          dxn6zvv5bn6dn3mr:
+            value: contain
+  - id: a4zqy14zvpa1bzl7
+    name: Central Hero Without Image
+    summary: >-
+      Structure (top → bottom)
+
+      - Headline (1 lines, centered)
+
+      - Subtitle (1 line, centered)
+
+      - Description (1–2 lines, centered)
+
+      - Primary CTA (with solid background) and Secondary CTA (with outline,
+      optional) (stacked or side-by-side, centered)
+
+      - Background with a gradient or solid color
+
+
+      Use when
+
+      - You want a fast “one message + one or two actions” component.
+
+      - The content is a core message, such as a product announcement, feature
+      highlight, or call to sign up/download.
+
+      - You need a simple, centered layout that works well across different
+      screen sizes.
+
+      - You want to draw attention to the action buttons immediately following
+      the text.
+
+
+      Constraint
+
+      - Text content for the Headline, Subtitle, and Description must be concise
+      to maintain the component's clean and centered aesthetic.
+
+      - Ensure the Primary and Secondary CTAs have sufficient contrast, and the
+      Secondary CTA should visually be less prominent than the Primary CTA.
+
+      Copy length:
+        - `centralHeroWithoutImageTitle` ≤ 80 characters
+        - `centralHeroWithoutImageSubTitle` ≤ 80 characters
+        - `centralHeroWithoutImageDescription` ≤ 160 characters
+    fieldCombinations:
+      - centralHeroWithoutImageActions.0.link
+      - centralHeroWithoutImageActions.0.text
+      - centralHeroWithoutImageActions.1.link
+      - centralHeroWithoutImageActions.1.text
+      - centralHeroWithoutImageDescription
+      - centralHeroWithoutImageSubTitle
+      - centralHeroWithoutImageTitle
+    section:
+      id: 47s2nbxmghffigj5
+      name: Central Hero Without Image
+      component: layout-block
+      sections:
+        s845vi5cm966xm22:
+          id: s845vi5cm966xm22
+          name: Text
+          component: layout-block
+          sections:
+            audjmmetqzd1hm3k:
+              id: audjmmetqzd1hm3k
+              name: Action
+              component: custom-component
+              config:
+                componentId: a44r0SiGV9AFn2Fj
+            h3j9cf78lhljrpqt:
+              id: h3j9cf78lhljrpqt
+              name: Title
+              component: custom-component
+              config:
+                componentId: xoHu0J44322kDYc-
+            ki2fjnys4atn2zbc:
+              id: ki2fjnys4atn2zbc
+              name: Description
+              component: custom-component
+              config:
+                componentId: xoHu0J44322kDYc-
+          sectionIds:
+            - h3j9cf78lhljrpqt
+            - ki2fjnys4atn2zbc
+            - audjmmetqzd1hm3k
+          config:
+            gridSettings:
+              desktop:
+                audjmmetqzd1hm3k:
+                  x: 0
+                  y: 2
+                  w: 12
+                  h: 1
+                h3j9cf78lhljrpqt:
+                  x: 0
+                  y: 0
+                  w: 12
+                  h: 1
+                ki2fjnys4atn2zbc:
+                  x: 0
+                  y: 1
+                  w: 12
+                  h: 1
+            gap: normal
+      sectionIds:
+        - s845vi5cm966xm22
+      config:
+        gap: large
+        paddingY: large
+        gridSettings:
+          desktop:
+            s845vi5cm966xm22:
+              x: 0
+              y: 0
+              w: 12
+              h: 1
+        background: auto
+        backgroundFullWidth: true
+    dataSource:
+      47s2nbxmghffigj5: {}
+      s845vi5cm966xm22: {}
+      h3j9cf78lhljrpqt:
+        properties:
+          v5utpm7bu9yvdpnq:
+            value: center
+          kyg0hdy5uqq4gc1o:
+            value: center
+          gs1rn5jmxfvpxptx:
+            value:
+              text: <%= centralHeroWithoutImageTitle %>
+              style:
+                fontSize: '{ "xs": 40, "md": 48 }'
+                variant: h1
+      ki2fjnys4atn2zbc:
+        properties:
+          v5utpm7bu9yvdpnq:
+            value: center
+          kyg0hdy5uqq4gc1o:
+            value: center
+          gs1rn5jmxfvpxptx:
+            value:
+              text: <%= centralHeroWithoutImageSubTitle %>
+              style:
+                variant: h3
+          9ajrz12ik7esfk1z:
+            value:
+              list:
+                - id: item-1762479137883-x8lbuyqv9
+                  type: text
+                  text: <%= centralHeroWithoutImageDescription %>
+                  style:
+                    color: ""
+                    fontSize: '{ "xs": 18, "md": 20}'
+                    variant: body1
+      audjmmetqzd1hm3k:
+        properties:
+          v5utpm7bu9yvdpnq:
+            value: center
+          v9979xeclpsbvn0n:
+            value: center
+          b8x4m3n9kp7qtw5r:
+            value:
+              - id: btn-default-1
+                type: link
+                text: <%= centralHeroWithoutImageActions.0.text %>
+                url: <%= centralHeroWithoutImageActions.0.link %>
+                variant: contained
+                size: xlarge
+                target: auto
+                needLogin: false
+              - type: link
+                text: <%= centralHeroWithoutImageActions.1.text %>
+                url: <%= centralHeroWithoutImageActions.1.link %>
+                color: "linear-gradient(180.12deg, #B6FFFA -82.67%, #0B71FF 99.89%)"
+                borderColor: primary.main
+                variant: outlined
+                size: xlarge
+                target: auto
+                startIcon: ""
+                endIcon: ""
+                needLogin: false
+                imageUrl: ""
+                imageUrlDark: ""
+                imageHoverAnimation: true
+                id: btn-1762502505551-trhusl31k
+  - id: 2d3dmx7f4b4obr8q
+    name: Layout 1 Column Grid (Center)
+    summary: >-
+      Structure (top → bottom)
+
+      - Section title (optional subtitle)
+
+      - Single-column stack of cards (full-width in the section)
+       
+      Use when
+
+      - only be used in the terminal component.
+
+      - Ideal for long copy, mixed media, or items that need richer per-item
+      structure.  
+
+      - Recommended total items: **3–4** (supports 1–6; prefer ≤6 for
+      readability).
+
+
+      Constraints
+
+      - **Layout:** Single-column section only; cards stack vertically with
+      consistent spacing.  
+
+      - **Complex content allowed:** A card may include richer blocks (media,
+      rich text, code, CTAs, sublists, small inline components). Keep layout
+      **vertical** inside the card; if you must split, use at most a **1×2
+      inline sub-layout**—avoid deeper or multi-row grids.  
+
+      - **Validation:** If any card uses a complex slot, the section still
+      renders as **one column**; do not auto-upgrade to multi-column/grid.
+    fieldCombinations:
+      - list.0
+      - list.1
+      - list.2
+      - list.3
+      - list.4
+      - list.5
+      - list.6
+      - list.7
+      - oneColumnGridTitle
+    section:
+      id: khfke01rvdw8942t
+      name: Terminal
+      component: layout-block
+      sections:
+        ogzpbyavlkbqad91:
+          id: ogzpbyavlkbqad91
+          name: Title
+          component: custom-component
+          config:
+            componentId: xoHu0J44322kDYc-
+        c3aws50y6sb8i1ns:
+          id: c3aws50y6sb8i1ns
+          name: Cards
+          component: layout-block
+          sections:
+            sm3mqjtcjqlk0q67:
+              id: sm3mqjtcjqlk0q67
+              name: <%= list.1 %>
+              component: layout-block
+              sections: {}
+              sectionIds: []
+              config:
+                background: grey25
+                border: solid
+                borderRadius: medium
+                gap: large
+                paddingX: custom:32px
+                paddingY: custom:32px
+                gridSettings:
+                  desktop: {}
+            3sf2bnw0o5buubpv:
+              id: 3sf2bnw0o5buubpv
+              name: <%= list.0 %>
+              component: layout-block
+              sections: {}
+              sectionIds: []
+              config:
+                gridSettings:
+                  desktop: {}
+                gap: large
+                paddingY: custom:32px
+                background: grey25
+                border: solid
+                borderRadius: medium
+                paddingX: custom:32px
+            9vanw79uwprb0kj3:
+              id: 9vanw79uwprb0kj3
+              name: <%= list.2 %>
+              component: layout-block
+              sections: {}
+              sectionIds: []
+              config:
+                background: grey25
+                border: solid
+                borderRadius: medium
+                gap: large
+                paddingX: custom:32px
+                paddingY: custom:32px
+                gridSettings:
+                  desktop: {}
+            ujh5fvt5kt2uhx47:
+              id: ujh5fvt5kt2uhx47
+              name: <%= list.3 %>
+              component: layout-block
+              sections: {}
+              sectionIds: []
+              config:
+                background: grey25
+                border: solid
+                borderRadius: medium
+                gap: large
+                paddingX: custom:32px
+                paddingY: custom:32px
+                gridSettings:
+                  desktop: {}
+            ywl8rjk5yfvu46ii:
+              id: ywl8rjk5yfvu46ii
+              name: <%= list.4 %>
+              component: layout-block
+              sections: {}
+              sectionIds: []
+              config:
+                background: grey25
+                border: solid
+                borderRadius: medium
+                gap: large
+                paddingX: custom:32px
+                paddingY: custom:32px
+                gridSettings:
+                  desktop: {}
+            6glgvjj0v96hkgks:
+              id: 6glgvjj0v96hkgks
+              name: <%= list.5 %>
+              component: layout-block
+              sections: {}
+              sectionIds: []
+              config:
+                background: grey25
+                border: solid
+                borderRadius: medium
+                gap: large
+                paddingX: custom:32px
+                paddingY: custom:32px
+                gridSettings:
+                  desktop: {}
+            vo9u6y2mga2wpian:
+              id: vo9u6y2mga2wpian
+              name: <%= list.6 %>
+              component: layout-block
+              sections: {}
+              sectionIds: []
+              config:
+                background: grey25
+                border: solid
+                borderRadius: medium
+                gap: large
+                paddingX: custom:32px
+                paddingY: custom:32px
+                gridSettings:
+                  desktop: {}
+            bu7h3s2m4pelwa7k:
+              id: bu7h3s2m4pelwa7k
+              name: <%= list.7 %>
+              component: layout-block
+              sections: {}
+              sectionIds: []
+              config:
+                background: grey25
+                border: solid
+                borderRadius: medium
+                gap: large
+                paddingX: custom:32px
+                paddingY: custom:32px
+                gridSettings:
+                  desktop: {}
+          sectionIds:
+            - 3sf2bnw0o5buubpv
+            - sm3mqjtcjqlk0q67
+            - 9vanw79uwprb0kj3
+            - ujh5fvt5kt2uhx47
+            - ywl8rjk5yfvu46ii
+            - 6glgvjj0v96hkgks
+            - vo9u6y2mga2wpian
+            - bu7h3s2m4pelwa7k
+          config:
+            gridSettings:
+              desktop:
+                3sf2bnw0o5buubpv:
+                  x: 0
+                  y: 0
+                  w: 12
+                  h: 1
+                sm3mqjtcjqlk0q67:
+                  x: 0
+                  y: 1
+                  w: 12
+                  h: 1
+                9vanw79uwprb0kj3:
+                  x: 0
+                  y: 2
+                  w: 12
+                  h: 1
+                ujh5fvt5kt2uhx47:
+                  x: 0
+                  y: 3
+                  w: 12
+                  h: 1
+                ywl8rjk5yfvu46ii:
+                  x: 0
+                  y: 4
+                  w: 12
+                  h: 1
+                6glgvjj0v96hkgks:
+                  x: 0
+                  y: 5
+                  w: 12
+                  h: 1
+                vo9u6y2mga2wpian:
+                  x: 0
+                  y: 6
+                  w: 12
+                  h: 1
+                bu7h3s2m4pelwa7k:
+                  x: 0
+                  y: 7
+                  w: 12
+                  h: 1
+            gap: large
+            paddingY: large
+      sectionIds:
+        - ogzpbyavlkbqad91
+        - c3aws50y6sb8i1ns
+      config:
+        gridSettings:
+          desktop:
+            ogzpbyavlkbqad91:
+              x: 0
+              y: 0
+              w: 12
+              h: 1
+            c3aws50y6sb8i1ns:
+              x: 0
+              y: 1
+              w: 12
+              h: 1
+        gap: large
+        paddingY: large
+    dataSource:
+      khfke01rvdw8942t: {}
+      ogzpbyavlkbqad91:
+        properties:
+          gs1rn5jmxfvpxptx:
+            value:
+              text: <%= oneColumnGridTitle %>
+              style:
+                fontSize: '{ "xs": 32, "md": 48}'
+                variant: h1
+      c3aws50y6sb8i1ns: {}
+      3sf2bnw0o5buubpv: {}
+      sm3mqjtcjqlk0q67: {}
+      9vanw79uwprb0kj3: {}
+      ujh5fvt5kt2uhx47: {}
+      ywl8rjk5yfvu46ii: {}
+      6glgvjj0v96hkgks: {}
+      vo9u6y2mga2wpian: {}
+      bu7h3s2m4pelwa7k: {}
+  - id: 3l57j5saa9958a9u
+    name: Layout 2 Column Grid (Center)
+    summary: >-
+      Structure (top → bottom)
+
+      - Section title (optional subtitle)
+
+      - Responsive 2-column grid of cards
+
+
+      Use when
+
+      - You’re listing peer items of equal weight
+      (features/templates/resources).
+
+      - Scannability matters more than detailed copy.
+
+      - Ideal total items: 2–6.
+
+
+      Constraints
+
+      - Use only when total items are 2, 4 or 6 to prevent layout glitches.
+    fieldCombinations:
+      - list.0
+      - list.1
+      - list.2
+      - list.3
+      - twoColumnGridTitle
+    section:
+      id: 7ihfy2ibaxrrtl88
+      name: Feature Grid (2x2)
+      component: layout-block
+      sections:
+        buog81foy73nqotj:
+          id: buog81foy73nqotj
+          name: Title
+          component: layout-block
+          sections:
+            mzkorlhcg6kyx6ax:
+              id: mzkorlhcg6kyx6ax
+              name: RichText
+              component: custom-component
+              config:
+                componentId: xoHu0J44322kDYc-
+          sectionIds:
+            - mzkorlhcg6kyx6ax
+          config:
+            gridSettings:
+              desktop:
+                mzkorlhcg6kyx6ax:
+                  x: 0
+                  y: 0
+                  w: 12
+                  h: 1
+        smkozin83ertp5wn:
+          id: smkozin83ertp5wn
+          name: Cards
+          component: layout-block
+          sections:
+            o5ocwpdzw2vump86:
+              id: o5ocwpdzw2vump86
+              name: <%= list.0 %>
+              component: layout-block
+              sections: {}
+              sectionIds: []
+              config:
+                gridSettings:
+                  desktop: {}
+                background: grey25
+                border: solid
+                borderRadius: medium
+                paddingX: custom:32px
+                paddingY: custom:32px
+            kvstnnswcwz9s1y6:
+              id: kvstnnswcwz9s1y6
+              name: <%= list.1 %>
+              component: layout-block
+              sections: {}
+              sectionIds: []
+              config:
+                gridSettings:
+                  desktop: {}
+                background: grey25
+                border: solid
+                borderRadius: medium
+                paddingX: custom:32px
+                paddingY: custom:32px
+            tbznv9zxoja1ujbl:
+              id: tbznv9zxoja1ujbl
+              name: <%= list.2 %>
+              component: layout-block
+              sections: {}
+              sectionIds: []
+              config:
+                gridSettings:
+                  desktop: {}
+                background: grey25
+                border: solid
+                borderRadius: medium
+                paddingX: custom:32px
+                paddingY: custom:32px
+            tka05pvcp8jkelu6:
+              id: tka05pvcp8jkelu6
+              name: <%= list.3 %>
+              component: layout-block
+              sections: {}
+              sectionIds: []
+              config:
+                gridSettings:
+                  desktop: {}
+                background: grey25
+                border: solid
+                borderRadius: medium
+                paddingY: custom:32px
+                paddingX: custom:32px
+          sectionIds:
+            - o5ocwpdzw2vump86
+            - kvstnnswcwz9s1y6
+            - tbznv9zxoja1ujbl
+            - tka05pvcp8jkelu6
+          config:
+            gridSettings:
+              desktop:
+                o5ocwpdzw2vump86:
+                  x: 0
+                  y: 0
+                  w: 6
+                  h: 1
+                kvstnnswcwz9s1y6:
+                  x: 6
+                  y: 0
+                  w: 6
+                  h: 1
+                tbznv9zxoja1ujbl:
+                  x: 0
+                  y: 1
+                  w: 6
+                  h: 1
+                tka05pvcp8jkelu6:
+                  x: 6
+                  y: 1
+                  w: 6
+                  h: 1
+            gap: small
+      sectionIds:
+        - buog81foy73nqotj
+        - smkozin83ertp5wn
+      config:
+        gap: large
+        paddingY: large
+        gridSettings:
+          desktop:
+            buog81foy73nqotj:
+              x: 0
+              y: 0
+              w: 12
+              h: 1
+            smkozin83ertp5wn:
+              x: 0
+              y: 1
+              w: 12
+              h: 1
+    dataSource:
+      7ihfy2ibaxrrtl88: {}
+      buog81foy73nqotj: {}
+      mzkorlhcg6kyx6ax:
+        properties:
+          gs1rn5jmxfvpxptx:
+            value:
+              text: <%= twoColumnGridTitle %>
+              style:
+                fontSize: '{ "xs": 32, "md": 48}'
+                variant: h1
+      smkozin83ertp5wn: {}
+      o5ocwpdzw2vump86: {}
+      kvstnnswcwz9s1y6: {}
+      tbznv9zxoja1ujbl: {}
+      tka05pvcp8jkelu6: {}
+  - id: g2n6ko8p3uq2lecg
+    name: Layout 3 Column Grid (Center)
+    summary: >-
+      Structure (top → bottom)
+
+      - Section title (optional subtitle)
+
+      - Responsive 3-column grid of cards
+
+
+      Use when
+
+      - You’re listing peer items of equal weight
+      (features/templates/resources).
+
+      - Scannability matters more than detailed copy.
+
+      - Ideal total items: 3–9.
+
+
+      Constraints
+
+      - Use only when total items are 3, 6, or 9 to prevent layout glitches.
+    fieldCombinations:
+      - list.0
+      - list.1
+      - list.2
+      - list.3
+      - list.4
+      - list.5
+      - threeColumnGridTitle
+    section:
+      id: xtzzchf83lonpuzk
+      name: Feature Grid (3x2)
+      component: layout-block
+      sections:
+        aadedy7byh3nftfm:
+          id: aadedy7byh3nftfm
+          name: Title
+          component: layout-block
+          sections:
+            sn10a6rzcww0cqf5:
+              id: sn10a6rzcww0cqf5
+              name: RichText
+              component: custom-component
+              config:
+                componentId: xoHu0J44322kDYc-
+          sectionIds:
+            - sn10a6rzcww0cqf5
+          config:
+            gridSettings:
+              desktop:
+                sn10a6rzcww0cqf5:
+                  x: 0
+                  y: 0
+                  w: 12
+                  h: 1
+                  id: sn10a6rzcww0cqf5
+        x27ydn29dcu2kaew:
+          id: x27ydn29dcu2kaew
+          name: Cards
+          component: layout-block
+          sections:
+            zd379sictz0d576q:
+              id: zd379sictz0d576q
+              name: <%= list.0 %>
+              component: layout-block
+              sections: {}
+              sectionIds: []
+              config:
+                gridSettings:
+                  desktop: {}
+                background: grey25
+                border: solid
+                borderRadius: medium
+                paddingX: custom:32px
+                paddingY: custom:32px
+            ha2hmvpaji4x04zh:
+              id: ha2hmvpaji4x04zh
+              name: <%= list.1 %>
+              component: layout-block
+              sections: {}
+              sectionIds: []
+              config:
+                gridSettings:
+                  desktop: {}
+                background: grey25
+                border: solid
+                borderRadius: medium
+                paddingX: custom:32px
+                paddingY: custom:32px
+            r2fxo96x7xf2x4u8:
+              id: r2fxo96x7xf2x4u8
+              name: <%= list.2 %>
+              component: layout-block
+              sections: {}
+              sectionIds: []
+              config:
+                gridSettings:
+                  desktop: {}
+                background: grey25
+                border: solid
+                borderRadius: medium
+                paddingX: custom:32px
+                paddingY: custom:32px
+            7a3aprjlns04sf3m:
+              id: 7a3aprjlns04sf3m
+              name: <%= list.3 %>
+              component: layout-block
+              sections: {}
+              sectionIds: []
+              config:
+                gridSettings:
+                  desktop: {}
+                background: grey25
+                border: solid
+                borderRadius: medium
+                paddingX: custom:32px
+                paddingY: custom:32px
+            gsijilqq7en5ojxx:
+              id: gsijilqq7en5ojxx
+              name: <%= list.4 %>
+              component: layout-block
+              sections: {}
+              sectionIds: []
+              config:
+                gridSettings:
+                  desktop: {}
+                background: grey25
+                border: solid
+                borderRadius: medium
+                paddingX: custom:32px
+                paddingY: custom:32px
+            1wcd95tgxzeljen5:
+              id: 1wcd95tgxzeljen5
+              name: <%= list.5 %>
+              component: layout-block
+              sections: {}
+              sectionIds: []
+              config:
+                gridSettings:
+                  desktop: {}
+                background: grey25
+                border: solid
+                borderRadius: medium
+                paddingX: custom:32px
+                paddingY: custom:32px
+          sectionIds:
+            - zd379sictz0d576q
+            - ha2hmvpaji4x04zh
+            - r2fxo96x7xf2x4u8
+            - 7a3aprjlns04sf3m
+            - gsijilqq7en5ojxx
+            - 1wcd95tgxzeljen5
+          config:
+            gridSettings:
+              desktop:
+                zd379sictz0d576q:
+                  x: 0
+                  y: 0
+                  w: 4
+                  h: 1
+                ha2hmvpaji4x04zh:
+                  x: 4
+                  y: 0
+                  w: 4
+                  h: 1
+                r2fxo96x7xf2x4u8:
+                  x: 8
+                  y: 0
+                  w: 4
+                  h: 1
+                7a3aprjlns04sf3m:
+                  x: 0
+                  y: 1
+                  w: 4
+                  h: 1
+                gsijilqq7en5ojxx:
+                  x: 4
+                  y: 1
+                  w: 4
+                  h: 1
+                1wcd95tgxzeljen5:
+                  x: 8
+                  y: 1
+                  w: 4
+                  h: 1
+            gap: small
+            paddingX: none
+            paddingY: none
+      sectionIds:
+        - aadedy7byh3nftfm
+        - x27ydn29dcu2kaew
+      config:
+        gap: large
+        paddingY: large
+        gridSettings:
+          desktop:
+            aadedy7byh3nftfm:
+              x: 0
+              y: 0
+              w: 12
+              h: 1
+            x27ydn29dcu2kaew:
+              x: 0
+              y: 1
+              w: 12
+              h: 1
+    dataSource:
+      xtzzchf83lonpuzk: {}
+      aadedy7byh3nftfm: {}
+      sn10a6rzcww0cqf5:
+        properties:
+          gs1rn5jmxfvpxptx:
+            value:
+              text: <%= threeColumnGridTitle %>
+              style:
+                fontSize: '{ "xs": 32, "md": 48}'
+                variant: h1
+      x27ydn29dcu2kaew: {}
+      zd379sictz0d576q: {}
+      ha2hmvpaji4x04zh: {}
+      r2fxo96x7xf2x4u8: {}
+      7a3aprjlns04sf3m: {}
+      gsijilqq7en5ojxx: {}
+      1wcd95tgxzeljen5: {}
+  - id: ic6h93ch3kvjb78e
+    name: Layout 4 Column Grid (Center)
+    summary: >-
+      Structure (top → bottom)
+
+      - Section title (optional subtitle)
+
+      - Responsive 4-column grid of cards
+
+
+      Use when
+
+      - You’re listing peer items of equal weight
+      (features/templates/resources).
+
+      - Scannability matters more than detailed copy.
+
+      - Ideal total items: 4–8.
+
+
+      Constraints
+
+      - Use only when total items are 4 or 8 to prevent layout glitches.
+    fieldCombinations:
+      - fourColumnGridTitle
+      - list.0
+      - list.1
+      - list.2
+      - list.3
+      - list.4
+      - list.5
+      - list.6
+      - list.7
+    section:
+      id: xtzzchf83lonpuzk
+      name: Feature Grid (3x2)
+      component: layout-block
+      sections:
+        aadedy7byh3nftfm:
+          id: aadedy7byh3nftfm
+          name: Title
+          component: layout-block
+          sections:
+            sn10a6rzcww0cqf5:
+              id: sn10a6rzcww0cqf5
+              name: RichText
+              component: custom-component
+              config:
+                componentId: xoHu0J44322kDYc-
+          sectionIds:
+            - sn10a6rzcww0cqf5
+          config:
+            gridSettings:
+              desktop:
+                sn10a6rzcww0cqf5:
+                  x: 0
+                  y: 0
+                  w: 12
+                  h: 1
+        x27ydn29dcu2kaew:
+          id: x27ydn29dcu2kaew
+          name: Cards
+          component: layout-block
+          sections:
+            zd379sictz0d576q:
+              id: zd379sictz0d576q
+              name: <%= list.0 %>
+              component: layout-block
+              sections: {}
+              sectionIds: []
+              config:
+                gridSettings:
+                  desktop: {}
+                background: grey25
+                border: solid
+                borderRadius: medium
+                paddingX: custom:32px
+                paddingY: custom:32px
+            ha2hmvpaji4x04zh:
+              id: ha2hmvpaji4x04zh
+              name: <%= list.1 %>
+              component: layout-block
+              sections: {}
+              sectionIds: []
+              config:
+                gridSettings:
+                  desktop: {}
+                background: grey25
+                border: solid
+                borderRadius: medium
+                paddingX: custom:32px
+                paddingY: custom:32px
+            r2fxo96x7xf2x4u8:
+              id: r2fxo96x7xf2x4u8
+              name: <%= list.2 %>
+              component: layout-block
+              sections: {}
+              sectionIds: []
+              config:
+                gridSettings:
+                  desktop: {}
+                background: grey25
+                border: solid
+                borderRadius: medium
+                paddingX: custom:32px
+                paddingY: custom:32px
+            7a3aprjlns04sf3m:
+              id: 7a3aprjlns04sf3m
+              name: <%= list.4 %>
+              component: layout-block
+              sections: {}
+              sectionIds: []
+              config:
+                gridSettings:
+                  desktop: {}
+                background: grey25
+                border: solid
+                borderRadius: medium
+                paddingX: custom:32px
+                paddingY: custom:32px
+            gsijilqq7en5ojxx:
+              id: gsijilqq7en5ojxx
+              name: <%= list.5 %>
+              component: layout-block
+              sections: {}
+              sectionIds: []
+              config:
+                gridSettings:
+                  desktop: {}
+                background: grey25
+                border: solid
+                borderRadius: medium
+                paddingX: custom:32px
+                paddingY: custom:32px
+            1wcd95tgxzeljen5:
+              id: 1wcd95tgxzeljen5
+              name: <%= list.6 %>
+              component: layout-block
+              sections: {}
+              sectionIds: []
+              config:
+                gridSettings:
+                  desktop: {}
+                background: grey25
+                border: solid
+                borderRadius: medium
+                paddingX: custom:32px
+                paddingY: custom:32px
+            7oswhmnl4onj911u:
+              id: 7oswhmnl4onj911u
+              name: <%= list.3 %>
+              component: layout-block
+              sections: {}
+              sectionIds: []
+              config:
+                gridSettings:
+                  desktop: {}
+                background: grey25
+                border: solid
+                borderRadius: medium
+                paddingX: custom:32px
+                paddingY: custom:32px
+            nyljop1s4vb1th3h:
+              id: nyljop1s4vb1th3h
+              name: <%= list.7 %>
+              component: layout-block
+              sections: {}
+              sectionIds: []
+              config:
+                gridSettings:
+                  desktop: {}
+                background: grey25
+                border: solid
+                borderRadius: medium
+                paddingX: custom:32px
+                paddingY: custom:32px
+          sectionIds:
+            - zd379sictz0d576q
+            - ha2hmvpaji4x04zh
+            - r2fxo96x7xf2x4u8
+            - 7oswhmnl4onj911u
+            - 7a3aprjlns04sf3m
+            - gsijilqq7en5ojxx
+            - 1wcd95tgxzeljen5
+            - nyljop1s4vb1th3h
+          config:
+            gridSettings:
+              desktop:
+                zd379sictz0d576q:
+                  x: 0
+                  y: 0
+                  w: 3
+                  h: 1
+                ha2hmvpaji4x04zh:
+                  x: 3
+                  y: 0
+                  w: 3
+                  h: 1
+                r2fxo96x7xf2x4u8:
+                  x: 6
+                  y: 0
+                  w: 3
+                  h: 1
+                7a3aprjlns04sf3m:
+                  x: 0
+                  y: 1
+                  w: 3
+                  h: 1
+                gsijilqq7en5ojxx:
+                  x: 3
+                  y: 1
+                  w: 3
+                  h: 1
+                1wcd95tgxzeljen5:
+                  x: 6
+                  y: 1
+                  w: 3
+                  h: 1
+                7oswhmnl4onj911u:
+                  x: 9
+                  y: 0
+                  w: 3
+                  h: 1
+                nyljop1s4vb1th3h:
+                  x: 9
+                  y: 1
+                  w: 3
+                  h: 1
+            gap: small
+      sectionIds:
+        - aadedy7byh3nftfm
+        - x27ydn29dcu2kaew
+      config:
+        gap: large
+        paddingY: large
+        gridSettings:
+          desktop:
+            aadedy7byh3nftfm:
+              x: 0
+              y: 0
+              w: 12
+              h: 1
+            x27ydn29dcu2kaew:
+              x: 0
+              y: 1
+              w: 12
+              h: 1
+    dataSource:
+      xtzzchf83lonpuzk: {}
+      aadedy7byh3nftfm: {}
+      sn10a6rzcww0cqf5:
+        properties:
+          gs1rn5jmxfvpxptx:
+            value:
+              text: <%= fourColumnGridTitle %>
+              style:
+                fontSize: '{ "xs": 32, "md": 48}'
+                variant: h1
+      x27ydn29dcu2kaew: {}
+      zd379sictz0d576q: {}
+      ha2hmvpaji4x04zh: {}
+      r2fxo96x7xf2x4u8: {}
+      7a3aprjlns04sf3m: {}
+      gsijilqq7en5ojxx: {}
+      1wcd95tgxzeljen5: {}
+      7oswhmnl4onj911u: {}
+      nyljop1s4vb1th3h: {}
+  - id: 563ybi34ndt9p74o
+    name: Bento Grids_5
+    summary: >-
+      Structure
+
+      - Section title (optional subtitle).
+
+      - Two-row bento grid: **top row 2 cells**, **bottom row 3 cells** (total
+      **5 items**).
+
+      - Each cell hosts a child section/card/media block; consistent radius and
+      gaps; visuals use object-fit: cover.
+
+
+      Use when
+
+      - You want a quick-scanning overview of five peer items (features,
+      templates, resources, case cards).
+
+      - Items are short and comparable; emphasis is on rhythm and parity, not
+      long narrative.
+
+      - When displaying five items of information, prioritize using the `Layout
+      Bento Grid 2+3` component
+
+
+      Constraints
+
+      - Must have **exactly 5 items** (2+3). 
+
+      - If images need to be displayed in the list, they must be located below
+      the text.
+    fieldCombinations:
+      - fiveBentoGridsTitle
+      - list.0
+      - list.1
+      - list.2
+      - list.3
+      - list.4
+    section:
+      id: c36jcwzto39bo02k
+      name: Bento Grids_5
+      component: layout-block
+      sections:
+        yu1ta06lfmrcvraz:
+          id: yu1ta06lfmrcvraz
+          name: Title
+          component: layout-block
+          sections:
+            caotctfyiwliu04g:
+              id: caotctfyiwliu04g
+              name: RichText
+              component: custom-component
+              config:
+                componentId: xoHu0J44322kDYc-
+          sectionIds:
+            - caotctfyiwliu04g
+          config:
+            gridSettings:
+              desktop:
+                caotctfyiwliu04g:
+                  x: 0
+                  y: 0
+                  w: 12
+                  h: 1
+        j4fowqmoi96qesgs:
+          id: j4fowqmoi96qesgs
+          name: Cards
+          component: layout-block
+          sections:
+            xhbkqdlwjk6p3fe0:
+              id: xhbkqdlwjk6p3fe0
+              name: <%= list.0 %>
+              component: layout-block
+              sections: {}
+              sectionIds: []
+              config:
+                gridSettings:
+                  desktop: {}
+                background: grey25
+                border: solid
+                borderRadius: medium
+                gap: normal
+                paddingX: custom:32px
+                alignContent: start
+                paddingY: custom:32px
+            l58qsodvuprhpner:
+              id: l58qsodvuprhpner
+              name: <%= list.1 %>
+              component: layout-block
+              sections: {}
+              sectionIds: []
+              config:
+                gridSettings:
+                  desktop: {}
+                background: grey25
+                border: solid
+                borderRadius: medium
+                gap: normal
+                paddingX: custom:32px
+                alignContent: start
+                paddingY: custom:32px
+            b4n32skal68lsapd:
+              id: b4n32skal68lsapd
+              name: <%= list.2 %>
+              component: layout-block
+              sections: {}
+              sectionIds: []
+              config:
+                gridSettings:
+                  desktop: {}
+                background: grey25
+                border: solid
+                borderRadius: medium
+                gap: normal
+                paddingX: custom:32px
+                alignContent: start
+                paddingY: custom:32px
+            surwrz9wlkc5t0zi:
+              id: surwrz9wlkc5t0zi
+              name: <%= list.3 %>
+              component: layout-block
+              sections: {}
+              sectionIds: []
+              config:
+                gridSettings:
+                  desktop: {}
+                background: grey25
+                border: solid
+                borderRadius: medium
+                gap: normal
+                paddingX: custom:32px
+                alignContent: start
+                paddingY: custom:32px
+            0qcbgp093phzkfgu:
+              id: 0qcbgp093phzkfgu
+              name: <%= list.4 %>
+              component: layout-block
+              sections: {}
+              sectionIds: []
+              config:
+                gridSettings:
+                  desktop: {}
+                background: grey25
+                border: solid
+                borderRadius: medium
+                gap: normal
+                paddingX: custom:32px
+                alignContent: start
+                paddingY: custom:32px
+          sectionIds:
+            - xhbkqdlwjk6p3fe0
+            - l58qsodvuprhpner
+            - b4n32skal68lsapd
+            - surwrz9wlkc5t0zi
+            - 0qcbgp093phzkfgu
+          config:
+            gridSettings:
+              desktop:
+                xhbkqdlwjk6p3fe0:
+                  x: 0
+                  y: 0
+                  w: 6
+                  h: 1
+                l58qsodvuprhpner:
+                  x: 6
+                  y: 0
+                  w: 6
+                  h: 1
+                b4n32skal68lsapd:
+                  x: 0
+                  y: 1
+                  w: 4
+                  h: 1
+                surwrz9wlkc5t0zi:
+                  x: 4
+                  y: 1
+                  w: 4
+                  h: 1
+                0qcbgp093phzkfgu:
+                  x: 8
+                  y: 1
+                  w: 4
+                  h: 1
+            gap: small
+      sectionIds:
+        - yu1ta06lfmrcvraz
+        - j4fowqmoi96qesgs
+      config:
+        gap: large
+        paddingY: large
+        gridSettings:
+          desktop:
+            yu1ta06lfmrcvraz:
+              x: 0
+              y: 0
+              w: 12
+              h: 1
+            j4fowqmoi96qesgs:
+              x: 0
+              y: 1
+              w: 12
+              h: 1
+    dataSource:
+      c36jcwzto39bo02k: {}
+      yu1ta06lfmrcvraz: {}
+      caotctfyiwliu04g:
+        properties:
+          gs1rn5jmxfvpxptx:
+            value:
+              text: <%= fiveBentoGridsTitle %>
+              style:
+                fontSize: '{ "xs": 32, "md": 48}'
+                variant: h1
+      j4fowqmoi96qesgs: {}
+      xhbkqdlwjk6p3fe0: {}
+      l58qsodvuprhpner: {}
+      b4n32skal68lsapd: {}
+      surwrz9wlkc5t0zi: {}
+      0qcbgp093phzkfgu: {}
+  - id: errm14g2dbwnfbpw
+    name: CTA With Bg
+    summary: >-
+      Structure
+
+      - Centered vertical stack inside a contained panel: title (1–2 lines) →
+      short description (1–3 lines) → CTAs (primary + optional secondary).
+
+      - Panel uses subtle background, rounded corners, and generous vertical
+      padding.
+
+
+      Use when
+
+      - You want a focused call-to-action at the end of a page.
+
+      - Ideal for signup/try/demo prompts, upgrades, or newsletter joins where a
+      single decision is the goal.
+
+
+      Constraints
+
+      - Actions: **min 1, max 2** buttons; each requires `text` and `link`.
+      Primary first; secondary optional.
+
+      - Copy: title ≤ 80 chars; description ≤ 120–160 chars; avoid lists or
+      extra elements.
+    fieldCombinations:
+      - ctaActions.0.link
+      - ctaActions.0.text
+      - ctaActions.1.link
+      - ctaActions.1.text
+      - ctaDescription
+      - ctaWithBgTitle
+    section:
+      id: 90wxntoeft7ab8fc
+      name: CTA With Bg
+      component: layout-block
+      sections:
+        fmjcrddwt9qt7c2k:
+          id: fmjcrddwt9qt7c2k
+          name: content
+          component: layout-block
+          sections:
+            fwi8uxvnf62hzif8:
+              id: fwi8uxvnf62hzif8
+              name: Description
+              component: custom-component
+              config:
+                componentId: xoHu0J44322kDYc-
+            htdm7t0d12085lb3:
+              id: htdm7t0d12085lb3
+              name: Action
+              component: custom-component
+              config:
+                componentId: a44r0SiGV9AFn2Fj
+          sectionIds:
+            - fwi8uxvnf62hzif8
+            - htdm7t0d12085lb3
+          config:
+            paddingY: none
+            gap: large
+            maxWidth: full
+            paddingX: normal
+            gridSettings:
+              desktop:
+                fwi8uxvnf62hzif8:
+                  x: 0
+                  y: 0
+                  w: 12
+                  h: 1
+                htdm7t0d12085lb3:
+                  x: 0
+                  y: 1
+                  w: 12
+                  h: 1
+            background: transparent
+            borderRadius: small
+      sectionIds:
+        - fmjcrddwt9qt7c2k
+      config:
+        background: auto
+        paddingY: large
+        borderRadius: medium
+        paddingX: none
+        gridSettings:
+          desktop:
+            fmjcrddwt9qt7c2k:
+              x: 0
+              y: 0
+              w: 12
+              h: 1
+        gap: large
+    dataSource:
+      90wxntoeft7ab8fc: {}
+      fmjcrddwt9qt7c2k: {}
+      fwi8uxvnf62hzif8:
+        properties:
+          9ajrz12ik7esfk1z:
+            value:
+              list:
+                - id: item-1759121327460-gc8w9kaxt
+                  type: text
+                  text: <%= ctaDescription %>
+                  style:
+                    color: ""
+                    fontSize: '{ "xs": 18, "md": 20}'
+                    variant: body1
+          gs1rn5jmxfvpxptx:
+            value:
+              text: <%= ctaWithBgTitle %>
+              style:
+                fontSize: '{ "xs": 32, "md": 48}'
+                variant: h1
+      htdm7t0d12085lb3:
+        properties:
+          b8x4m3n9kp7qtw5r:
+            value:
+              - id: btn-default-1
+                type: link
+                text: <%= ctaActions.0.text %>
+                url: <%= ctaActions.0.link %>
+                variant: contained
+                size: xlarge
+                target: _self
+                needLogin: false
+              - id: btn-1759121436561-6r9xmg35x
+                text: <%= ctaActions.1.text %>
+                variant: outlined
+                borderColor: primary.main
+                size: xlarge
+                url: <%= ctaActions.1.link %>
+          r8t5y6u7i1o2p3a4:
+            value: 16
+  - id: 7fu0m2oim8r6z8h5
+    name: CTA
+    summary: >-
+      Structure
+
+      - Centered vertical stack inside a contained panel: title (1–2 lines) →
+      short description (1–3 lines) → CTAs (primary + optional secondary).
+
+
+      Use when
+
+      - You want a focused call-to-action at the end of a page.
+
+      - Ideal for signup/try/demo prompts, upgrades, or newsletter joins where a
+      single decision is the goal.
+
+
+      Constraints
+
+      - Actions: **min 1, max 2** buttons; each requires `text` and `link`.
+      Primary first; secondary optional.
+
+      - Copy: title ≤ 80 chars; description ≤ 120–160 chars; avoid lists or
+      extra elements.
+    fieldCombinations:
+      - ctaActions.0.link
+      - ctaActions.0.text
+      - ctaActions.1.link
+      - ctaActions.1.text
+      - ctaDescription
+      - ctaTitle
+    section:
+      id: 8ndi7jw64xlf2ja5
+      name: "CTA "
+      component: layout-block
+      sections:
+        sakedvx7f5j3z75d:
+          id: sakedvx7f5j3z75d
+          name: content
+          component: layout-block
+          sections:
+            gs9wega6vg3keze3:
+              id: gs9wega6vg3keze3
+              name: Description
+              component: custom-component
+              config:
+                componentId: xoHu0J44322kDYc-
+            n8eso4r0j7cfvdw9:
+              id: n8eso4r0j7cfvdw9
+              name: Action
+              component: custom-component
+              config:
+                componentId: a44r0SiGV9AFn2Fj
+          sectionIds:
+            - gs9wega6vg3keze3
+            - n8eso4r0j7cfvdw9
+          config:
+            paddingY: none
+            gap: large
+            maxWidth: full
+            paddingX: normal
+            gridSettings:
+              desktop:
+                gs9wega6vg3keze3:
+                  x: 0
+                  y: 0
+                  w: 12
+                  h: 1
+                n8eso4r0j7cfvdw9:
+                  x: 0
+                  y: 1
+                  w: 12
+                  h: 1
+            background: transparent
+            borderRadius: small
+      sectionIds:
+        - sakedvx7f5j3z75d
+      config:
+        background: grey25
+        paddingY: large
+        borderRadius: medium
+        paddingX: none
+        gridSettings:
+          desktop:
+            sakedvx7f5j3z75d:
+              x: 0
+              y: 0
+              w: 12
+              h: 1
+        gap: large
+        border: solid
+    dataSource:
+      8ndi7jw64xlf2ja5: {}
+      sakedvx7f5j3z75d: {}
+      gs9wega6vg3keze3:
+        properties:
+          9ajrz12ik7esfk1z:
+            value:
+              list:
+                - id: item-1759121327460-gc8w9kaxt
+                  type: text
+                  text: <%= ctaDescription %>
+                  style:
+                    color: ""
+                    fontSize: '{ "xs": 18, "md": 20}'
+                    variant: body1
+          gs1rn5jmxfvpxptx:
+            value:
+              text: <%= ctaTitle %>
+              style:
+                fontSize: '{ "xs": 32, "md": 48}'
+                variant: h1
+      n8eso4r0j7cfvdw9:
+        properties:
+          b8x4m3n9kp7qtw5r:
+            value:
+              - id: btn-default-1
+                type: link
+                text: <%= ctaActions.0.text %>
+                url: <%= ctaActions.0.link %>
+                variant: contained
+                size: xlarge
+                target: _self
+                needLogin: false
+              - id: btn-1759121436561-6r9xmg35x
+                text: <%= ctaActions.1.text %>
+                variant: outlined
+                borderColor: primary.main
+                size: xlarge
+                url: <%= ctaActions.1.link %>
+          r8t5y6u7i1o2p3a4:
+            value: 16
+  - id: ub3j4sk56pptrl1n
+    name: Feature Right Image
+    summary: >-
+      Structure
+
+      - Left: title (1 line) → descriptionList).
+
+      - Right: media area rendered from `featureRightImage` (rounded corners;
+      object-fit: cover). A thin top rule or accent bar is optional.
+
+
+      Use when
+
+      - You want copy-first messaging with a supporting visual on the right.
+
+      - Works well for feature highlights, updates, or compact promo cards where
+      text leads and image reinforces.
+
+
+      Constraints
+
+      - When displaying application screenshots, you must use components that
+      include `With ScreenShot` in their names.
+
+      - When using multiple Feature Sections consecutively, the `Feature Right
+      Image` and `Feature Left Image` components must be used alternately.
+
+      - `featureRightImage` must be a valid image
+
+      - Keep copy concise: title ≤ 80 chars; description ≤ 120–160 chars; avoid
+      lists inside the card.
+
+      - The 'descriptionList' is displayed in the list, and only the
+      `Description Item` component can be used.
+    fieldCombinations:
+      - featureRightImage
+      - featureRightImageActions.0.link
+      - featureRightImageActions.0.text
+      - featureRightImageActions.1.link
+      - featureRightImageActions.1.text
+      - featureRightImageTitle
+      - list.0
+      - list.1
+      - list.2
+      - list.3
+    section:
+      id: nfa6vr0ia6wxfcmz
+      name: Feature Right Image
+      component: layout-block
+      sections:
+        eopar7brgzeu9yh6:
+          id: eopar7brgzeu9yh6
+          name: CTA
+          component: layout-block
+          sections:
+            hu56tej3ovqcmv3g:
+              id: hu56tej3ovqcmv3g
+              name: Title
+              component: custom-component
+              config:
+                componentId: xoHu0J44322kDYc-
+            regux97o50z4cg7b:
+              id: regux97o50z4cg7b
+              name: Action
+              component: custom-component
+              config:
+                componentId: a44r0SiGV9AFn2Fj
+            8z2rca492tm4nsx4:
+              id: 8z2rca492tm4nsx4
+              name: DescriptionList
+              component: layout-block
+              sections:
+                jcqtx6qz5w1g4c71:
+                  id: jcqtx6qz5w1g4c71
+                  name: <%= list.0 %>
+                  component: layout-block
+                  config: {}
+                q2iwrct5yrk4y089:
+                  id: q2iwrct5yrk4y089
+                  name: <%= list.1 %>
+                  component: layout-block
+                  sections: {}
+                  sectionIds: []
+                  config: {}
+                c9i566fjuflikcf3:
+                  id: c9i566fjuflikcf3
+                  name: <%= list.2 %>
+                  component: layout-block
+                  sections: {}
+                  sectionIds: []
+                  config: {}
+                v0u4hr7p6xzk7hxe:
+                  id: v0u4hr7p6xzk7hxe
+                  name: <%= list.3 %>
+                  component: layout-block
+                  sections: {}
+                  sectionIds: []
+                  config: {}
+              sectionIds:
+                - jcqtx6qz5w1g4c71
+                - q2iwrct5yrk4y089
+                - c9i566fjuflikcf3
+                - v0u4hr7p6xzk7hxe
+              config:
+                gridSettings:
+                  desktop:
+                    jcqtx6qz5w1g4c71:
+                      x: 0
+                      y: 0
+                      w: 12
+                      h: 1
+                    q2iwrct5yrk4y089:
+                      x: 0
+                      y: 1
+                      w: 12
+                      h: 1
+                    c9i566fjuflikcf3:
+                      x: 0
+                      y: 2
+                      w: 12
+                      h: 1
+                    v0u4hr7p6xzk7hxe:
+                      x: 0
+                      y: 3
+                      w: 12
+                      h: 1
+                gap: small
+          sectionIds:
+            - hu56tej3ovqcmv3g
+            - 8z2rca492tm4nsx4
+            - regux97o50z4cg7b
+          config:
+            gridSettings:
+              desktop:
+                hu56tej3ovqcmv3g:
+                  x: 0
+                  y: 0
+                  w: 12
+                  h: 1
+                regux97o50z4cg7b:
+                  x: 0
+                  y: 2
+                  w: 12
+                  h: 1
+                nujcvvc8avyid71f:
+                  x: 0
+                  y: 1
+                  w: 12
+                  h: 1
+            paddingY: none
+            gap: normal
+            maxWidth: full
+        flhdhysn3jqg5vsa:
+          id: flhdhysn3jqg5vsa
+          name: Image
+          component: layout-block
+          sections:
+            ioq9ludwuer5uk03:
+              id: ioq9ludwuer5uk03
+              name: Media
+              component: custom-component
+              config:
+                componentId: xoHu0JPjPs122kaaa-
+          sectionIds:
+            - ioq9ludwuer5uk03
+          config:
+            borderRadius: medium
+            gridSettings:
+              desktop:
+                ioq9ludwuer5uk03:
+                  x: 0
+                  y: 0
+                  w: 12
+                  h: 1
+            background: transparent
+      sectionIds:
+        - eopar7brgzeu9yh6
+        - flhdhysn3jqg5vsa
+      config:
+        gridSettings:
+          desktop:
+            eopar7brgzeu9yh6:
+              x: 0
+              y: 0
+              w: 6
+              h: 1
+            flhdhysn3jqg5vsa:
+              x: 6
+              y: 0
+              w: 6
+              h: 1
+        paddingX: none
+        paddingY: large
+        maxWidth: full
+        gap: large
+    dataSource:
+      nfa6vr0ia6wxfcmz: {}
+      eopar7brgzeu9yh6: {}
+      hu56tej3ovqcmv3g:
+        properties:
+          9ajrz12ik7esfk1z:
+            value:
+              list: []
+          gs1rn5jmxfvpxptx:
+            value:
+              text: <%= featureRightImageTitle %>
+              style:
+                fontSize: '{ "xs": 32, "md": 40}'
+                variant: h1
+          v5utpm7bu9yvdpnq:
+            value: flex-start
+          kyg0hdy5uqq4gc1o:
+            value: flex-start
+      regux97o50z4cg7b:
+        properties:
+          b8x4m3n9kp7qtw5r:
+            value:
+              - id: btn-default-1
+                type: link
+                text: <%= featureRightImageActions.0.text %>
+                url: <%= featureRightImageActions.0.link %>
+                variant: contained
+                size: xlarge
+                target: _self
+                needLogin: false
+              - id: btn-1759121436561-6r9xmg35x
+                text: <%= featureRightImageActions.1.text %>
+                variant: outlined
+                borderColor: primary.main
+                size: xlarge
+                url: <%= featureRightImageActions.1.link %>
+          r8t5y6u7i1o2p3a4:
+            value: 16
+          v5utpm7bu9yvdpnq:
+            value: flex-start
+          v9979xeclpsbvn0n:
+            value: flex-start
+      flhdhysn3jqg5vsa: {}
+      ioq9ludwuer5uk03:
+        properties:
+          7m5pz8nefl5j9hqq:
+            value:
+              url: <%= featureRightImage %>
+              mediaKitUrl: <%= featureRightImage %>
+              width: 2445
+              height: 1394
+          nch5frsfoap2lw33:
+            value: true
+          jjv0hvr8wrixt1f3:
+            value: 2
+          q9hrdv5nh1pb5ved:
+            value: 500px
+          dxn6zvv5bn6dn3mr:
+            value: contain
+      8z2rca492tm4nsx4: {}
+      jcqtx6qz5w1g4c71: {}
+      q2iwrct5yrk4y089: {}
+      c9i566fjuflikcf3: {}
+      v0u4hr7p6xzk7hxe: {}
+  - id: o7e2pqrfjfeoemkp
+    name: Feature Left Image
+    summary: >-
+      Structure
+
+      - Right: title (1 line) → descriptionList.
+
+      - Left: media area rendered from `featureLeftImage` (rounded corners;
+      object-fit: cover). A thin top rule or accent bar is optional.
+
+
+      Use when
+
+      - You want copy-first messaging with a supporting visual on the right.
+
+      - Works well for feature highlights, updates, or compact promo cards where
+      text leads and image reinforces.
+
+
+      Constraints
+
+      - When displaying application screenshots, you must use components that
+      include `With ScreenShot` in their names.
+
+      - When using multiple Feature Sections consecutively, the `Feature Right
+      Image` and `Feature Left Image` components must be used alternately.
+
+      - `featureLeftImage` must be a valid image
+
+      - Keep copy concise: title ≤ 80 chars; 
+
+      - The 'descriptionList' is displayed in the list, and only the
+      `Description Item` component can be used.
+    fieldCombinations:
+      - featureLeftImage
+      - featureLeftImageActions.0.link
+      - featureLeftImageActions.0.text
+      - featureLeftImageActions.1.link
+      - featureLeftImageActions.1.text
+      - featureLeftImageTitle
+      - list.0
+      - list.1
+      - list.2
+      - list.3
+    section:
+      id: nfa6vr0ia6wxfcmz
+      name: Feature Left Image
+      component: layout-block
+      sections:
+        eopar7brgzeu9yh6:
+          id: eopar7brgzeu9yh6
+          name: CTA
+          component: layout-block
+          sections:
+            hu56tej3ovqcmv3g:
+              id: hu56tej3ovqcmv3g
+              name: Title
+              component: custom-component
+              config:
+                componentId: xoHu0J44322kDYc-
+            regux97o50z4cg7b:
+              id: regux97o50z4cg7b
+              name: Action
+              component: custom-component
+              config:
+                componentId: a44r0SiGV9AFn2Fj
+            8z2rca492tm4nsx4:
+              id: 8z2rca492tm4nsx4
+              name: DescriptionList
+              component: layout-block
+              sections:
+                40rgoqgjtdf36fhi:
+                  id: 40rgoqgjtdf36fhi
+                  name: <%= list.0 %>
+                  component: layout-block
+                  config: {}
+                zqrjcr7zuhskvu4s:
+                  id: zqrjcr7zuhskvu4s
+                  name: <%= list.1 %>
+                  component: layout-block
+                  sections: {}
+                  sectionIds: []
+                  config: {}
+                e7h2qb9th2dmh2z3:
+                  id: e7h2qb9th2dmh2z3
+                  name: <%= list.2 %>
+                  component: layout-block
+                  sections: {}
+                  sectionIds: []
+                  config: {}
+                hxgdyahr3ecktqao:
+                  id: hxgdyahr3ecktqao
+                  name: <%= list.3 %>
+                  component: layout-block
+                  sections: {}
+                  sectionIds: []
+                  config: {}
+              sectionIds:
+                - 40rgoqgjtdf36fhi
+                - zqrjcr7zuhskvu4s
+                - e7h2qb9th2dmh2z3
+                - hxgdyahr3ecktqao
+              config:
+                gridSettings:
+                  desktop:
+                    40rgoqgjtdf36fhi:
+                      x: 0
+                      y: 0
+                      w: 12
+                      h: 1
+                    zqrjcr7zuhskvu4s:
+                      x: 0
+                      y: 1
+                      w: 12
+                      h: 1
+                    e7h2qb9th2dmh2z3:
+                      x: 0
+                      y: 2
+                      w: 12
+                      h: 1
+                    hxgdyahr3ecktqao:
+                      x: 0
+                      y: 3
+                      w: 12
+                      h: 1
+                gap: small
+          sectionIds:
+            - hu56tej3ovqcmv3g
+            - 8z2rca492tm4nsx4
+            - regux97o50z4cg7b
+          config:
+            gridSettings:
+              desktop:
+                hu56tej3ovqcmv3g:
+                  x: 0
+                  y: 0
+                  w: 12
+                  h: 1
+                regux97o50z4cg7b:
+                  x: 0
+                  y: 2
+                  w: 12
+                  h: 1
+                8z2rca492tm4nsx4:
+                  x: 0
+                  y: 1
+                  w: 12
+                  h: 1
+            paddingY: none
+            gap: normal
+            maxWidth: full
+        flhdhysn3jqg5vsa:
+          id: flhdhysn3jqg5vsa
+          name: Image
+          component: layout-block
+          sections:
+            ioq9ludwuer5uk03:
+              id: ioq9ludwuer5uk03
+              name: Media
+              component: custom-component
+              config:
+                componentId: xoHu0JPjPs122kaaa-
+          sectionIds:
+            - ioq9ludwuer5uk03
+          config:
+            borderRadius: medium
+            gridSettings:
+              desktop:
+                ioq9ludwuer5uk03:
+                  x: 0
+                  y: 0
+                  w: 12
+                  h: 1
+            background: transparent
+      sectionIds:
+        - eopar7brgzeu9yh6
+        - flhdhysn3jqg5vsa
+      config:
+        gridSettings:
+          desktop:
+            eopar7brgzeu9yh6:
+              x: 6
+              y: 0
+              w: 6
+              h: 1
+            flhdhysn3jqg5vsa:
+              x: 0
+              y: 0
+              w: 6
+              h: 1
+        paddingX: none
+        paddingY: large
+        maxWidth: full
+        gap: large
+    dataSource:
+      nfa6vr0ia6wxfcmz: {}
+      eopar7brgzeu9yh6: {}
+      hu56tej3ovqcmv3g:
+        properties:
+          9ajrz12ik7esfk1z:
+            value:
+              list: []
+          gs1rn5jmxfvpxptx:
+            value:
+              text: <%= featureLeftImageTitle %>
+              style:
+                fontSize: '{ "xs": 32, "md": 40}'
+                variant: h1
+          v5utpm7bu9yvdpnq:
+            value: flex-start
+          kyg0hdy5uqq4gc1o:
+            value: flex-start
+      regux97o50z4cg7b:
+        properties:
+          b8x4m3n9kp7qtw5r:
+            value:
+              - id: btn-default-1
+                type: link
+                text: <%= featureLeftImageActions.0.text %>
+                url: <%= featureLeftImageActions.0.link %>
+                variant: contained
+                size: xlarge
+                target: _self
+                needLogin: false
+              - id: btn-1759121436561-6r9xmg35x
+                text: <%= featureLeftImageActions.1.text %>
+                variant: outlined
+                borderColor: primary.main
+                size: xlarge
+                url: <%= featureLeftImageActions.1.link %>
+          r8t5y6u7i1o2p3a4:
+            value: 16
+          v5utpm7bu9yvdpnq:
+            value: flex-start
+          v9979xeclpsbvn0n:
+            value: flex-start
+      flhdhysn3jqg5vsa: {}
+      ioq9ludwuer5uk03:
+        properties:
+          7m5pz8nefl5j9hqq:
+            value:
+              url: <%= featureLeftImage %>
+              mediaKitUrl: <%= featureLeftImage %>
+              width: 2445
+              height: 1394
+          nch5frsfoap2lw33:
+            value: true
+          jjv0hvr8wrixt1f3:
+            value: 2
+          q9hrdv5nh1pb5ved:
+            value: 500px
+          dxn6zvv5bn6dn3mr:
+            value: contain
+      8z2rca492tm4nsx4: {}
+      40rgoqgjtdf36fhi: {}
+      zqrjcr7zuhskvu4s: {}
+      e7h2qb9th2dmh2z3: {}
+      hxgdyahr3ecktqao: {}
+  - id: lenvbk7w4t5bypyr
+    name: Feature Right With ScreenShot
+    summary: >-
+      Structure
+
+      - Left: title (1 line) → descriptionList.
+
+      - Right: media area rendered from `featureRightScreenShot` (rounded
+      corners; object-fit: cover). A thin top rule or accent bar is optional.
+
+
+      Use when
+
+      - You want copy-first messaging with a supporting visual on the right.
+
+      - Prioritize using this component to display application screenshots; the
+      component will show a beautified background for the screenshot
+
+
+      Constraints
+
+      - When displaying application screenshots, you must use components that
+      include `With ScreenShot` in their names.
+
+      - When using multiple Feature Sections consecutively, the `Feature Right
+      ScreenShot` and `Feature Left ScreenShot` components must be used
+      alternately.
+
+      - For application screenshots without backgrounds, must use components
+      with 'With ScreenShot' in their name for display
+
+      - `featureRightScreenShot` must be a valid image, more suitable for
+      displaying application screenshots.
+
+      - Keep copy concise: title ≤ 80 chars;
+
+      - The 'descriptionList' is displayed in the list, and only the
+      `Description Item` component can be used.
+
+      - The value of `screenShotBackground` must be chosen from the list below,
+      selecting a matching background color based on the description of the
+      application screenshot
+        - linear-gradient(120deg, rgba(96,89,171,1) 0%, rgba(130,125,190,1) 100%);
+        - linear-gradient(120deg, rgba(95,116,118,1) 0%, rgba(131,158,153,1) 100%);
+        - linear-gradient(120deg, rgba(165,165,165,1) 0%, rgba(198,192,192,1) 100%);
+        - linear-gradient(120deg, rgba(168,166,194,1) 0%, rgba(203,202,219,1) 100%);
+        - linear-gradient(120deg, rgba(89,98,74,1) 0%, rgba(114,121,106,1) 100%);
+        - linear-gradient(120deg, rgba(196,102,135,1) 0%, rgba(239,134,171,1) 100%);
+        - linear-gradient(120deg, rgba(153,73,74,1) 0%, rgba(160,116,117,1) 100%);
+        - linear-gradient(120deg, rgba(209,171,174,1) 0%, rgba(235,206,207,1) 100%);
+        - linear-gradient(120deg, rgba(77,123,126,1) 0%, rgba(107,139,143,1) 100%);
+    fieldCombinations:
+      - featureRightScreenShot
+      - featureRightScreenShotActions.0.link
+      - featureRightScreenShotActions.0.text
+      - featureRightScreenShotActions.1.link
+      - featureRightScreenShotActions.1.text
+      - featureRightScreenShotTitle
+      - list.0
+      - list.1
+      - list.2
+      - list.3
+      - screenShotBackground
+    section:
+      id: nfa6vr0ia6wxfcmz
+      name: Feature Right Image
+      component: layout-block
+      sections:
+        eopar7brgzeu9yh6:
+          id: eopar7brgzeu9yh6
+          name: CTA
+          component: layout-block
+          sections:
+            hu56tej3ovqcmv3g:
+              id: hu56tej3ovqcmv3g
+              name: Title
+              component: custom-component
+              config:
+                componentId: xoHu0J44322kDYc-
+            regux97o50z4cg7b:
+              id: regux97o50z4cg7b
+              name: Action
+              component: custom-component
+              config:
+                componentId: a44r0SiGV9AFn2Fj
+            h5fj0tfllwfud3bk:
+              id: h5fj0tfllwfud3bk
+              name: DescriptionList
+              component: layout-block
+              sections:
+                psp774uj86r6ofg4:
+                  id: psp774uj86r6ofg4
+                  name: <%= list.0 %>
+                  component: layout-block
+                  config: {}
+                eh16vc5liv8f7zzq:
+                  id: eh16vc5liv8f7zzq
+                  name: <%= list.1 %>
+                  component: layout-block
+                  sections: {}
+                  sectionIds: []
+                  config: {}
+                49bz744q6u79u4z1:
+                  id: 49bz744q6u79u4z1
+                  name: <%= list.2 %>
+                  component: layout-block
+                  sections: {}
+                  sectionIds: []
+                  config: {}
+                496s76lson3b7yo9:
+                  id: 496s76lson3b7yo9
+                  name: <%= list.3 %>
+                  component: layout-block
+                  sections: {}
+                  sectionIds: []
+                  config: {}
+              sectionIds:
+                - psp774uj86r6ofg4
+                - eh16vc5liv8f7zzq
+                - 49bz744q6u79u4z1
+                - 496s76lson3b7yo9
+              config:
+                gridSettings:
+                  desktop:
+                    psp774uj86r6ofg4:
+                      x: 0
+                      y: 0
+                      w: 12
+                      h: 1
+                    eh16vc5liv8f7zzq:
+                      x: 0
+                      y: 1
+                      w: 12
+                      h: 1
+                    49bz744q6u79u4z1:
+                      x: 0
+                      y: 2
+                      w: 12
+                      h: 1
+                    496s76lson3b7yo9:
+                      x: 0
+                      y: 3
+                      w: 12
+                      h: 1
+                gap: small
+          sectionIds:
+            - hu56tej3ovqcmv3g
+            - h5fj0tfllwfud3bk
+            - regux97o50z4cg7b
+          config:
+            gridSettings:
+              desktop:
+                hu56tej3ovqcmv3g:
+                  x: 0
+                  y: 0
+                  w: 12
+                  h: 1
+                regux97o50z4cg7b:
+                  x: 0
+                  y: 2
+                  w: 12
+                  h: 1
+                h5fj0tfllwfud3bk:
+                  x: 0
+                  y: 1
+                  w: 12
+                  h: 1
+            paddingY: none
+            gap: normal
+            maxWidth: full
+        15gqmlrcfz07mg0o:
+          id: 15gqmlrcfz07mg0o
+          name: ScreenShot Background
+          component: layout-block
+          sections:
+            flhdhysn3jqg5vsa:
+              id: flhdhysn3jqg5vsa
+              name: Image
+              component: layout-block
+              sections:
+                ioq9ludwuer5uk03:
+                  id: ioq9ludwuer5uk03
+                  name: Media
+                  component: custom-component
+                  config:
+                    componentId: xoHu0JPjPs122kaaa-
+              sectionIds:
+                - ioq9ludwuer5uk03
+              config:
+                borderRadius: medium
+                gridSettings:
+                  desktop:
+                    ioq9ludwuer5uk03:
+                      x: 0
+                      y: 0
+                      w: 12
+                      h: 1
+                background: transparent
+          sectionIds:
+            - flhdhysn3jqg5vsa
+          config:
+            gridSettings:
+              desktop:
+                flhdhysn3jqg5vsa:
+                  x: 0
+                  y: 0
+                  w: 12
+                  h: 1
+            paddingX: 'custom:{"xs": "32px", "md": "64px"}'
+            paddingY: 'custom:{"xs": "24px", "md": "48px"}'
+            background: <%= screenShotBackground %>
+            borderRadius: medium
+      sectionIds:
+        - eopar7brgzeu9yh6
+        - 15gqmlrcfz07mg0o
+      config:
+        gridSettings:
+          desktop:
+            eopar7brgzeu9yh6:
+              x: 0
+              y: 0
+              w: 6
+              h: 1
+            15gqmlrcfz07mg0o:
+              x: 6
+              y: 0
+              w: 6
+              h: 1
+        paddingX: none
+        paddingY: large
+        maxWidth: full
+        gap: large
+    dataSource:
+      nfa6vr0ia6wxfcmz: {}
+      eopar7brgzeu9yh6: {}
+      hu56tej3ovqcmv3g:
+        properties:
+          9ajrz12ik7esfk1z:
+            value:
+              list: []
+          gs1rn5jmxfvpxptx:
+            value:
+              text: <%= featureRightScreenShotTitle %>
+              style:
+                fontSize: '{ "xs": 32, "md": 40}'
+                variant: h1
+          v5utpm7bu9yvdpnq:
+            value: flex-start
+          kyg0hdy5uqq4gc1o:
+            value: flex-start
+      regux97o50z4cg7b:
+        properties:
+          b8x4m3n9kp7qtw5r:
+            value:
+              - id: btn-default-1
+                type: link
+                text: <%= featureRightScreenShotActions.0.text %>
+                url: <%= featureRightScreenShotActions.0.link %>
+                variant: contained
+                size: xlarge
+                target: _self
+                needLogin: false
+              - id: btn-1759121436561-6r9xmg35x
+                text: <%= featureRightScreenShotActions.1.text %>
+                variant: outlined
+                borderColor: primary.main
+                size: xlarge
+                url: <%= featureRightScreenShotActions.1.link %>
+          r8t5y6u7i1o2p3a4:
+            value: 16
+          v5utpm7bu9yvdpnq:
+            value: flex-start
+          v9979xeclpsbvn0n:
+            value: flex-start
+      flhdhysn3jqg5vsa: {}
+      ioq9ludwuer5uk03:
+        properties:
+          7m5pz8nefl5j9hqq:
+            value:
+              url: <%= featureRightScreenShot %>
+              mediaKitUrl: <%= featureRightScreenShot %>
+              width: 1184
+              height: 864
+          nch5frsfoap2lw33:
+            value: true
+          jjv0hvr8wrixt1f3:
+            value: 2
+          q9hrdv5nh1pb5ved:
+            value: 500px
+          dxn6zvv5bn6dn3mr:
+            value: contain
+      15gqmlrcfz07mg0o: {}
+      h5fj0tfllwfud3bk: {}
+      psp774uj86r6ofg4: {}
+      eh16vc5liv8f7zzq: {}
+      49bz744q6u79u4z1: {}
+      496s76lson3b7yo9: {}
+  - id: btwto93p8zq491om
+    name: Feature Left With ScreenShot
+    summary: >-
+      Structure
+
+      - Left: media area rendered from `featureLeftScreenShot`. A thin top rule
+      or accent bar is optional.
+
+      - Right: title (1 line) → descriptionList.
+
+
+      Use when
+
+      - You want copy-first messaging with a supporting visual on the left.
+
+      - Prioritize using this component to display application screenshots; the
+      component will show a beautified background for the screenshot
+
+
+      Constraints
+
+      - When displaying application screenshots, you must use components that
+      include `With ScreenShot` in their names.
+
+      - When using multiple Feature Sections consecutively, the `Feature Right
+      ScreenShot` and `Feature Left ScreenShot` components must be used
+      alternately.
+
+      - For application screenshots without backgrounds, must use components
+      with 'With ScreenShot' in their name for display
+
+      - `featureLeftScreenShot` must be a valid image, more suitable for
+      displaying application screenshots.
+
+      - Keep copy concise: title ≤ 80 chars;
+
+      - The 'descriptionList' is displayed in the list, and only the
+      `Description Item` component can be used.
+
+      - The value of `screenShotBackground` must be chosen from the list below,
+      selecting a matching background color based on the description of the
+      application screenshot
+        - linear-gradient(120deg, rgba(96,89,171,1) 0%, rgba(130,125,190,1) 100%);
+        - linear-gradient(120deg, rgba(95,116,118,1) 0%, rgba(131,158,153,1) 100%);
+        - linear-gradient(120deg, rgba(165,165,165,1) 0%, rgba(198,192,192,1) 100%);
+        - linear-gradient(120deg, rgba(168,166,194,1) 0%, rgba(203,202,219,1) 100%);
+        - linear-gradient(120deg, rgba(89,98,74,1) 0%, rgba(114,121,106,1) 100%);
+        - linear-gradient(120deg, rgba(196,102,135,1) 0%, rgba(239,134,171,1) 100%);
+        - linear-gradient(120deg, rgba(153,73,74,1) 0%, rgba(160,116,117,1) 100%);
+        - linear-gradient(120deg, rgba(209,171,174,1) 0%, rgba(235,206,207,1) 100%);
+        - linear-gradient(120deg, rgba(77,123,126,1) 0%, rgba(107,139,143,1) 100%);
+    fieldCombinations:
+      - featureLeftScreenShot
+      - featureLeftScreenShotActions.0.link
+      - featureLeftScreenShotActions.0.text
+      - featureLeftScreenShotActions.1.link
+      - featureLeftScreenShotActions.1.text
+      - featureLeftScreenShotTitle
+      - list.0
+      - list.1
+      - list.2
+      - list.3
+      - screenShotBackground
+    section:
+      id: nfa6vr0ia6wxfcmz
+      name: Feature Left Image
+      component: layout-block
+      sections:
+        eopar7brgzeu9yh6:
+          id: eopar7brgzeu9yh6
+          name: CTA
+          component: layout-block
+          sections:
+            hu56tej3ovqcmv3g:
+              id: hu56tej3ovqcmv3g
+              name: Title
+              component: custom-component
+              config:
+                componentId: xoHu0J44322kDYc-
+            regux97o50z4cg7b:
+              id: regux97o50z4cg7b
+              name: Action
+              component: custom-component
+              config:
+                componentId: a44r0SiGV9AFn2Fj
+            h5fj0tfllwfud3bk:
+              id: h5fj0tfllwfud3bk
+              name: DescriptionList
+              component: layout-block
+              sections:
+                tmxdymm1a8im07lf:
+                  id: tmxdymm1a8im07lf
+                  name: <%= list.0 %>
+                  component: layout-block
+                  config: {}
+                ulb581tm2u3z4ibu:
+                  id: ulb581tm2u3z4ibu
+                  name: <%= list.1 %>
+                  component: layout-block
+                  sections: {}
+                  sectionIds: []
+                  config: {}
+                vs77pyhv0t84xoyr:
+                  id: vs77pyhv0t84xoyr
+                  name: <%= list.2 %>
+                  component: layout-block
+                  sections: {}
+                  sectionIds: []
+                  config: {}
+                ja9sfk80z6pim7qk:
+                  id: ja9sfk80z6pim7qk
+                  name: <%= list.3 %>
+                  component: layout-block
+                  sections: {}
+                  sectionIds: []
+                  config: {}
+              sectionIds:
+                - tmxdymm1a8im07lf
+                - ulb581tm2u3z4ibu
+                - vs77pyhv0t84xoyr
+                - ja9sfk80z6pim7qk
+              config:
+                gridSettings:
+                  desktop:
+                    tmxdymm1a8im07lf:
+                      x: 0
+                      y: 0
+                      w: 12
+                      h: 1
+                    ulb581tm2u3z4ibu:
+                      x: 0
+                      y: 1
+                      w: 12
+                      h: 1
+                    vs77pyhv0t84xoyr:
+                      x: 0
+                      y: 2
+                      w: 12
+                      h: 1
+                    ja9sfk80z6pim7qk:
+                      x: 0
+                      y: 3
+                      w: 12
+                      h: 1
+                gap: small
+          sectionIds:
+            - hu56tej3ovqcmv3g
+            - h5fj0tfllwfud3bk
+            - regux97o50z4cg7b
+          config:
+            gridSettings:
+              desktop:
+                hu56tej3ovqcmv3g:
+                  x: 0
+                  y: 0
+                  w: 12
+                  h: 1
+                regux97o50z4cg7b:
+                  x: 0
+                  y: 2
+                  w: 12
+                  h: 1
+                h5fj0tfllwfud3bk:
+                  x: 0
+                  y: 1
+                  w: 12
+                  h: 1
+            paddingY: none
+            gap: normal
+            maxWidth: full
+        15gqmlrcfz07mg0o:
+          id: 15gqmlrcfz07mg0o
+          name: ScreenShot Background
+          component: layout-block
+          sections:
+            flhdhysn3jqg5vsa:
+              id: flhdhysn3jqg5vsa
+              name: Image
+              component: layout-block
+              sections:
+                ioq9ludwuer5uk03:
+                  id: ioq9ludwuer5uk03
+                  name: Media
+                  component: custom-component
+                  config:
+                    componentId: xoHu0JPjPs122kaaa-
+              sectionIds:
+                - ioq9ludwuer5uk03
+              config:
+                borderRadius: medium
+                gridSettings:
+                  desktop:
+                    ioq9ludwuer5uk03:
+                      x: 0
+                      y: 0
+                      w: 12
+                      h: 1
+                background: transparent
+          sectionIds:
+            - flhdhysn3jqg5vsa
+          config:
+            gridSettings:
+              desktop:
+                flhdhysn3jqg5vsa:
+                  x: 0
+                  y: 0
+                  w: 12
+                  h: 1
+            paddingX: 'custom:{"xs": "32px", "md": "64px"}'
+            paddingY: 'custom:{"xs": "24px", "md": "48px"}'
+            background: <%= screenShotBackground %>
+            borderRadius: medium
+      sectionIds:
+        - eopar7brgzeu9yh6
+        - 15gqmlrcfz07mg0o
+      config:
+        gridSettings:
+          desktop:
+            eopar7brgzeu9yh6:
+              x: 6
+              y: 0
+              w: 6
+              h: 1
+            15gqmlrcfz07mg0o:
+              x: 0
+              y: 0
+              w: 6
+              h: 1
+        paddingX: none
+        paddingY: large
+        maxWidth: full
+        gap: large
+    dataSource:
+      nfa6vr0ia6wxfcmz: {}
+      eopar7brgzeu9yh6: {}
+      hu56tej3ovqcmv3g:
+        properties:
+          9ajrz12ik7esfk1z:
+            value:
+              list: []
+          gs1rn5jmxfvpxptx:
+            value:
+              text: <%= featureLeftScreenShotTitle %>
+              style:
+                fontSize: '{ "xs": 32, "md": 40}'
+                variant: h1
+          v5utpm7bu9yvdpnq:
+            value: flex-start
+          kyg0hdy5uqq4gc1o:
+            value: flex-start
+      regux97o50z4cg7b:
+        properties:
+          b8x4m3n9kp7qtw5r:
+            value:
+              - id: btn-default-1
+                type: link
+                text: <%= featureLeftScreenShotActions.0.text %>
+                url: <%= featureLeftScreenShotActions.0.link %>
+                variant: contained
+                size: xlarge
+                target: _self
+                needLogin: false
+              - id: btn-1759121436561-6r9xmg35x
+                text: <%= featureLeftScreenShotActions.1.text %>
+                variant: outlined
+                borderColor: primary.main
+                size: xlarge
+                url: <%= featureLeftScreenShotActions.1.link %>
+          r8t5y6u7i1o2p3a4:
+            value: 16
+          v5utpm7bu9yvdpnq:
+            value: flex-start
+          v9979xeclpsbvn0n:
+            value: flex-start
+      flhdhysn3jqg5vsa: {}
+      ioq9ludwuer5uk03:
+        properties:
+          7m5pz8nefl5j9hqq:
+            value:
+              url: <%= featureLeftScreenShot %>
+              mediaKitUrl: <%= featureLeftScreenShot %>
+              width: 1184
+              height: 864
+          nch5frsfoap2lw33:
+            value: true
+          jjv0hvr8wrixt1f3:
+            value: 2
+          q9hrdv5nh1pb5ved:
+            value: 500px
+          dxn6zvv5bn6dn3mr:
+            value: contain
+      15gqmlrcfz07mg0o: {}
+      h5fj0tfllwfud3bk: {}
+      tmxdymm1a8im07lf: {}
+      ulb581tm2u3z4ibu: {}
+      vs77pyhv0t84xoyr: {}
+      ja9sfk80z6pim7qk: {}
+  - id: qzm2hja7n4ibuy4v
+    name: Description Item
+    summary: >
+      
+      ## Icon Description Item Component Description
+
+      ---
+
+      Structure (left → right)
+
+      - Description Text
+
+      ---
+
+      Use when
+
+      - To present a **single, brief feature, benefit, or item** within a list
+      (e.g., feature breakdowns).
+
+      - The component is used as a sub-item to populate a larger
+      **descriptionList**.
+
+      ---
+
+      Constraint
+
+      - The `Description Item` component is used to display in a list, ensuring
+      at least 2 descriptions.
+
+      - **The description text ({{description}}) must not exceed 80
+      characters.**
+
+      - **This component must only be used as a child item within a
+      descriptionList container component.**
+
+      - The description text should be a concise, single phrase or sentence.
+    fieldCombinations:
+      - descriptionItemText
+    section:
+      id: muoo9josc1kmysnx
+      name: Description
+      component: layout-block
+      sections:
+        9hsg5zdzfvzbdyjx:
+          id: 9hsg5zdzfvzbdyjx
+          name: icon
+          component: layout-block
+          sections:
+            r32wjoxmklmmppov:
+              id: r32wjoxmklmmppov
+              name: Media
+              component: custom-component
+              config:
+                componentId: YwuDiIbyyF5vfGpt
+          sectionIds:
+            - r32wjoxmklmmppov
+          config:
+            gridSettings:
+              desktop:
+                r32wjoxmklmmppov:
+                  x: 0
+                  y: 0
+                  w: 12
+                  h: 1
+            alignContent: center
+            paddingY: custom:6px
+        l3q1ar4dslmk33b7:
+          id: l3q1ar4dslmk33b7
+          name: RichText
+          component: custom-component
+          config:
+            componentId: xoHu0J44322kDYc-
+      sectionIds:
+        - 9hsg5zdzfvzbdyjx
+        - l3q1ar4dslmk33b7
+      config:
+        gridSettings:
+          desktop:
+            9hsg5zdzfvzbdyjx:
+              x: 0
+              y: 0
+              w: 1
+              h: 1
+            l3q1ar4dslmk33b7:
+              x: 1
+              y: 0
+              w: 11
+              h: 1
+          mobile:
+            j42un4wsf1gp3evy:
+              x: 0
+              y: 0
+              w: 1
+              h: 1
+              id: j42un4wsf1gp3evy
+            9hsg5zdzfvzbdyjx:
+              id: 9hsg5zdzfvzbdyjx
+            l3q1ar4dslmk33b7:
+              x: 1
+              y: 0
+              w: 11
+              h: 1
+              id: l3q1ar4dslmk33b7
+        alignContent: start
+        layoutMode: stack
+        stackDirection: row
+        stackItems:
+          9hsg5zdzfvzbdyjx:
+            flex: fixed
+            width: 36px
+    dataSource:
+      muoo9josc1kmysnx: {}
+      9hsg5zdzfvzbdyjx: {}
+      r32wjoxmklmmppov:
+        properties:
+          5ek4m0kw9cu0ndns:
+            value: lucide:circle-check
+          529qbwiam7oypw8e:
+            value: 24px
+          gugqsxx3xyveuu8n:
+            value: primary.main
+          7m5pz8nefl5j9hqq:
+            value:
+              url: ""
+              mediaKitUrl: ""
+              width: 24
+              height: 24
+      l3q1ar4dslmk33b7:
+        properties:
+          gs1rn5jmxfvpxptx:
+            value:
+              text: ""
+              style:
+                variant: h1
+          9ajrz12ik7esfk1z:
+            value:
+              list:
+                - id: item-1762935337379-9u93d9zhz
+                  type: text
+                  text: <%= descriptionItemText %>
+                  style:
+                    color: ""
+                    fontSize: '{ "xs": 18, "md": 20}'
+                    variant: body1
+          v5utpm7bu9yvdpnq:
+            value: flex-start
+          kyg0hdy5uqq4gc1o:
+            value: flex-start
+  - id: 4m9qxn0c9lhmn3dd
+    name: Content Card With Icon
+    summary: >-
+      Structure (L→R / T→B)
+
+      - Small linear icon → bold title (1 line) → short description (1–2 lines).
+      Card supports rounded corners and a subtle shadow.
+
+
+      Use when
+
+      - Highlighting a single benefit/capability inside a grid of peer cards
+      (e.g., “Lightning Fast”).
+
+
+      Constraints (Linear icons only)
+
+      - `{{iconName}}` must be a **linear-style Iconify icon**, prioritize the
+      use of `lucide` Icon Library
+
+      - Only allow **linear-style families or naming patterns**:
+        - Allowed suffix/patterns: `*-line`, `*-outline`, `*-stroke`, `*-linear`.
+      - **Do not** use filled/solid icons (e.g., `*-fill`, `*-solid`, regular
+      `mdi:*`, or `material-symbols:*` variants like `-rounded`/`-filled`).
+
+      - Tokens must be lowercase `prefix:name` (e.g., `lucide:bolt`), with no
+      spaces, extra colons, file extensions, or query strings.
+
+      - **Do not** guess or synthesize tokens. If no valid linear icon is
+      available, **omit the icon** and use the iconless variant (retain
+      title/description).
+
+      - Icons are not media: **do not** use image placeholders when an icon is
+      missing.
+
+      - Copy length:
+        - Title ≤ 80 characters
+        - Description ≤ 160 characters
+    fieldCombinations:
+      - cardDescription
+      - cardTitle
+      - iconName
+    section:
+      id: hc6odye11yo0ikem
+      name: Content
+      component: layout-block
+      sections:
+        oasi4k06ru1695ve:
+          id: oasi4k06ru1695ve
+          name: Media
+          component: custom-component
+          config:
+            componentId: YwuDiIbyyF5vfGpt
+        l1knss7eheg9l2lw:
+          id: l1knss7eheg9l2lw
+          name: RichText
+          component: custom-component
+          config:
+            componentId: xoHu0J44322kDYc-
+      sectionIds:
+        - oasi4k06ru1695ve
+        - l1knss7eheg9l2lw
+      config:
+        gridSettings:
+          desktop:
+            oasi4k06ru1695ve:
+              x: 0
+              y: 0
+              w: 12
+              h: 1
+            l1knss7eheg9l2lw:
+              x: 0
+              y: 1
+              w: 12
+              h: 1
+        gap: normal
+        paddingX: custom:32px
+        paddingY: custom:32px
+        borderRadius: medium
+    dataSource:
+      hc6odye11yo0ikem: {}
+      oasi4k06ru1695ve:
+        properties:
+          5ek4m0kw9cu0ndns:
+            value: <%= iconName %>
+          529qbwiam7oypw8e:
+            value: 40px
+          gugqsxx3xyveuu8n:
+            value: primary.main
+      l1knss7eheg9l2lw:
+        properties:
+          gs1rn5jmxfvpxptx:
+            value:
+              text: <%= cardTitle %>
+              style:
+                fontSize: '{ "xs": 24, "md": 24}'
+                variant: h2
+          9ajrz12ik7esfk1z:
+            value:
+              list:
+                - id: item-1762487449312-yhat8nzd9
+                  type: text
+                  text: <%= cardDescription %>
+                  style:
+                    color: ""
+                    fontSize: 18px
+                    variant: body1
+          kyg0hdy5uqq4gc1o:
+            value: flex-start
+          v5utpm7bu9yvdpnq:
+            value: flex-start
+  - id: 83fkar8noktdt74g
+    name: Content Card_Terminal Right
+    summary: >-
+      Structure (left → right, then top → bottom within each column)
+
+
+      - Left Column: Instruction/Action Block
+          - Command/Action Header: Command to execute (e.g., "aigne web generate")
+          - Command Description
+          - Primary CTA (optional)
+      - Right Column: Product Visual (Terminal Execution Playback)
+          - Terminal Content/Log Playback
+          - Playback Controls
+
+      ---
+
+
+      Use when
+
+
+      - You need to visually demonstrate a technical feature or complex workflow
+      (e.g., API calls, code execution, console logs) by showing a perfect,
+      recording of a terminal session.
+
+      - The feature's value is best communicated through showing the process
+      exactly as it appears in a terminal
+
+      - The component serves as a highly engaging section on a feature landing
+      page or documentation site to convince technical users.
+
+      - The `terminalPlaybackData` field of this component requires JSON data in
+      a specific format. Only use this component when terminal playback data is
+      explicitly provided by the user.
+
+      - The `terminalPlaybackData` field value must specify the JSON data file
+      name
+
+
+      ---
+
+
+      Constraint
+
+
+      - The current component is only used when there is clearly available JSON
+      data for the Terminal component in the data source.
+
+      - The visual should clearly correlate with the text in the left column
+      (e.g., the playback must show the execution of the "aigne doc translate"
+      command).
+
+      - When displaying multiple execution steps
+        - you can display multiple `TerminalPlayer` components in the `Layout 1 Column Grid (Center)` component.
+        - In the list, alternate with the `Terminal Player (Left)` component to achieve a more balanced visual presentation
+      - You must pair the functional metadata (command, title) with the live
+      execution replay for a complete context.
+
+      - `title` should only contain the executed command
+
+      - Copy length:
+        - Description ≤ 160 characters 
+    fieldCombinations:
+      - terminalPlaybackData
+      - terminalRight.actionLink
+      - terminalRight.actionTitle
+      - terminalRight.description
+      - terminalRight.title
+    section:
+      id: nukce1d6euqyhd1e
+      name: Content
+      component: layout-block
+      sections:
+        ca6snjoulx2u867v:
+          id: ca6snjoulx2u867v
+          name: Video
+          component: layout-block
+          sections:
+            bqguwnre1xiq52dm:
+              id: bqguwnre1xiq52dm
+              name: Section Layout
+              component: layout-block
+              sections:
+                ryz6ojmn62sv28b9:
+                  id: ryz6ojmn62sv28b9
+                  name: Terminal
+                  component: custom-component
+                  config:
+                    componentId: AwkO9eKiUWeU7Z8u
+              sectionIds:
+                - ryz6ojmn62sv28b9
+              config:
+                border: lighter-border-terminal
+                gridSettings:
+                  desktop:
+                    ryz6ojmn62sv28b9:
+                      x: 0
+                      y: 0
+                      w: 12
+                      h: 1
+                borderRadius: medium
+          sectionIds:
+            - bqguwnre1xiq52dm
+          config:
+            background: linear-gradient(90deg, RGBA(53, 53, 108, 1) 0%, rgba(78,78,117,1)
+              100%)
+            gridSettings:
+              desktop:
+                bqguwnre1xiq52dm:
+                  x: 0
+                  y: 0
+                  w: 12
+                  h: 1
+            paddingX: normal
+            paddingY: normal
+            borderRadius: medium
+        9fii4q7cbqnijs8p:
+          id: 9fii4q7cbqnijs8p
+          name: CTA
+          component: layout-block
+          sections:
+            4xmy915nab9znx70:
+              id: 4xmy915nab9znx70
+              name: RichText
+              component: custom-component
+              config:
+                componentId: xoHu0J44322kDYc-
+            x4tn9nlntl58gij6:
+              id: x4tn9nlntl58gij6
+              name: Action
+              component: custom-component
+              config:
+                componentId: a44r0SiGV9AFn2Fj
+          sectionIds:
+            - 4xmy915nab9znx70
+            - x4tn9nlntl58gij6
+          config:
+            gridSettings:
+              desktop:
+                4xmy915nab9znx70:
+                  x: 0
+                  y: 0
+                  w: 12
+                  h: 1
+                x4tn9nlntl58gij6:
+                  x: 0
+                  y: 1
+                  w: 12
+                  h: 1
+            gap: small
+            paddingX: "custom:"
+      sectionIds:
+        - 9fii4q7cbqnijs8p
+        - ca6snjoulx2u867v
+      config:
+        gridSettings:
+          desktop:
+            9fii4q7cbqnijs8p:
+              x: 0
+              y: 0
+              w: 4
+              h: 1
+            ca6snjoulx2u867v:
+              x: 4
+              y: 0
+              w: 8
+              h: 1
+        gap: large
+    dataSource:
+      nukce1d6euqyhd1e: {}
+      9fii4q7cbqnijs8p: {}
+      4xmy915nab9znx70:
+        properties:
+          gs1rn5jmxfvpxptx:
+            value:
+              text: <%= terminalRight.title %>
+              style:
+                fontSize: '{ "xs": 24, "md": 24}'
+                variant: h2
+          v5utpm7bu9yvdpnq:
+            value: flex-start
+          9ajrz12ik7esfk1z:
+            value:
+              list:
+                - id: item-1762512334260-v9ouy8w9y
+                  type: text
+                  text: <%= terminalRight.description %>
+                  style:
+                    color: ""
+                    fontSize: 18px
+                    variant: body1
+          kyg0hdy5uqq4gc1o:
+            value: flex-start
+      x4tn9nlntl58gij6:
+        properties:
+          b8x4m3n9kp7qtw5r:
+            value:
+              - id: btn-default-1
+                type: link
+                text: <%= terminalRight.actionTitle %>
+                url: <%= terminalRight.actionLink %>
+                variant: text
+                size: medium
+                target: auto
+                needLogin: false
+                endIcon: lucide:arrow-right
+          v5utpm7bu9yvdpnq:
+            value: flex-start
+          v9979xeclpsbvn0n:
+            value: flex-start
+          zfvgojskjd0mdl1l:
+            value: false
+      ca6snjoulx2u867v: {}
+      bqguwnre1xiq52dm: {}
+      ryz6ojmn62sv28b9:
+        properties:
+          n802svpu2aj3ecnm:
+            value: <%= terminalPlaybackData %>
+  - id: wg2x73xdk8wbi0xk
+    name: Content Card_Terminal Left
+    summary: >-
+      Structure (left → right, then top → bottom within each column)
+
+
+      - Left Column: Product Visual (Terminal Execution Playback)
+          - Terminal Content/Log Playback
+          - Playback Controls
+      - Right Column: Instruction/Action Block
+          - Command/Action Header: Command to execute (e.g., "aigne web generate")
+          - Command Description
+          - Primary CTA (optional)
+
+      ---
+
+
+      Use when
+
+
+      - You need to visually demonstrate a technical feature or complex workflow
+      (e.g., API calls, code execution, console logs) by showing a perfect,
+      recording of a terminal session.
+
+      - The feature's value is best communicated through showing the process
+      exactly as it appears in a terminal
+
+      - The component serves as a highly engaging section on a feature landing
+      page or documentation site to convince technical users.
+
+      - The `terminalPlaybackData` field of this component requires JSON data in
+      a specific format. Only use this component when terminal playback data is
+      explicitly provided by the user.
+
+      - The `terminalPlaybackData` field value must specify the JSON data file
+      name,
+
+
+      ---
+
+
+      Constraint
+
+
+      - The current component is only used when there is clearly available JSON
+      data for the Terminal component in the data source.
+
+      - The visual should clearly correlate with the text in the right column
+      (e.g., the playback must show the execution of the "aigne doc translate"
+      command).
+
+      - When displaying multiple execution steps
+        - you can display multiple `TerminalPlayer` components in the `Layout 1 Column Grid (Center)` component.
+        - In the list, alternate with the `Terminal Player (Right)` component to achieve a more balanced visual presentation
+      - You must pair the functional metadata (command, title) with the live
+      execution replay for a complete context.
+
+      - `title` should only contain the executed command
+
+      - Copy length:
+        - Description ≤ 160 characters 
+    fieldCombinations:
+      - terminalLeft.actionLink
+      - terminalLeft.actionTitle
+      - terminalLeft.description
+      - terminalLeft.title
+      - terminalPlaybackData
+    section:
+      id: nukce1d6euqyhd1e
+      name: Content
+      component: layout-block
+      sections:
+        ca6snjoulx2u867v:
+          id: ca6snjoulx2u867v
+          name: Video
+          component: layout-block
+          sections:
+            bqguwnre1xiq52dm:
+              id: bqguwnre1xiq52dm
+              name: Section Layout
+              component: layout-block
+              sections:
+                ryz6ojmn62sv28b9:
+                  id: ryz6ojmn62sv28b9
+                  name: Terminal
+                  component: custom-component
+                  config:
+                    componentId: AwkO9eKiUWeU7Z8u
+              sectionIds:
+                - ryz6ojmn62sv28b9
+              config:
+                border: lighter-border-terminal
+                gridSettings:
+                  desktop:
+                    ryz6ojmn62sv28b9:
+                      x: 0
+                      y: 0
+                      w: 12
+                      h: 1
+                borderRadius: medium
+          sectionIds:
+            - bqguwnre1xiq52dm
+          config:
+            background: linear-gradient(90deg, RGBA(62, 77, 78, 1) 0%, rgba(105,122,119,1)
+              100%)
+            gridSettings:
+              desktop:
+                bqguwnre1xiq52dm:
+                  x: 0
+                  y: 0
+                  w: 12
+                  h: 1
+            paddingX: normal
+            paddingY: normal
+            borderRadius: medium
+        9fii4q7cbqnijs8p:
+          id: 9fii4q7cbqnijs8p
+          name: CTA
+          component: layout-block
+          sections:
+            4xmy915nab9znx70:
+              id: 4xmy915nab9znx70
+              name: RichText
+              component: custom-component
+              config:
+                componentId: xoHu0J44322kDYc-
+            x4tn9nlntl58gij6:
+              id: x4tn9nlntl58gij6
+              name: Action
+              component: custom-component
+              config:
+                componentId: a44r0SiGV9AFn2Fj
+          sectionIds:
+            - 4xmy915nab9znx70
+            - x4tn9nlntl58gij6
+          config:
+            gridSettings:
+              desktop:
+                4xmy915nab9znx70:
+                  x: 0
+                  y: 0
+                  w: 12
+                  h: 1
+                x4tn9nlntl58gij6:
+                  x: 0
+                  y: 1
+                  w: 12
+                  h: 1
+            gap: small
+            paddingX: "custom:"
+      sectionIds:
+        - 9fii4q7cbqnijs8p
+        - ca6snjoulx2u867v
+      config:
+        gridSettings:
+          desktop:
+            9fii4q7cbqnijs8p:
+              x: 8
+              y: 0
+              w: 4
+              h: 1
+            ca6snjoulx2u867v:
+              x: 0
+              y: 0
+              w: 8
+              h: 1
+        gap: large
+    dataSource:
+      nukce1d6euqyhd1e: {}
+      9fii4q7cbqnijs8p: {}
+      4xmy915nab9znx70:
+        properties:
+          gs1rn5jmxfvpxptx:
+            value:
+              text: <%= terminalLeft.title %>
+              style:
+                fontSize: '{ "xs": 24, "md": 24}'
+                variant: h2
+          v5utpm7bu9yvdpnq:
+            value: flex-start
+          9ajrz12ik7esfk1z:
+            value:
+              list:
+                - id: item-1762512334260-v9ouy8w9y
+                  type: text
+                  text: <%= terminalLeft.description %>
+                  style:
+                    color: ""
+                    fontSize: 18px
+                    variant: body1
+          kyg0hdy5uqq4gc1o:
+            value: flex-start
+      x4tn9nlntl58gij6:
+        properties:
+          b8x4m3n9kp7qtw5r:
+            value:
+              - id: btn-default-1
+                type: link
+                text: <%= terminalLeft.actionTitle %>
+                url: <%= terminalLeft.actionLink %>
+                variant: text
+                size: medium
+                target: auto
+                needLogin: false
+                endIcon: lucide:arrow-right
+          v5utpm7bu9yvdpnq:
+            value: flex-start
+          v9979xeclpsbvn0n:
+            value: flex-start
+          zfvgojskjd0mdl1l:
+            value: false
+      ca6snjoulx2u867v: {}
+      bqguwnre1xiq52dm: {}
+      ryz6ojmn62sv28b9:
+        properties:
+          n802svpu2aj3ecnm:
+            value: <%= terminalPlaybackData %>
+  - id: 0mrahtiirxhk3stk
+    name: Content Card With Image
+    summary: >-
+      Structure (top → bottom)
+
+      - Title (Single line, left-aligned, prominent font size)
+
+      - Description (2 lines of body text)
+
+      - Primary CTA (Text link with arrow, e.g., "Get Started")
+
+      - Visual (Conceptual diagram/illustration, centrally placed, with soft
+      corners/shadow)
+
+      Use when
+
+      - You want to **focus the user's attention on a single, core feature or
+      benefit** (e.g., "Lightning Fast").
+
+      - You need a **simple, sequential layout** that guides the user from the
+      key message to a specific action, followed by a relevant visual.
+
+      - The content is **light and punchy**, relying on the Title and the Visual
+      to convey the main value proposition.
+
+      - You are highlighting a specific **technical detail or workflow** that
+      can be easily represented by a diagram.
+
+      Constraint
+
+      - The **description copy should be concise** and directly support the main
+      Title.
+
+      - The **Visual must clearly and abstractly represent the feature** being
+      described (e.g., the payment/cart flow for speed).
+
+      - The **CTA must be clear and action-oriented** ("Get Started" or "Learn
+      More").
+
+      - All cards must uniformly include a text action or uniformly exclude a
+      text action.
+
+      - The **visual should be vertically oriented** to avoid breaking the
+      top-to-bottom flow.
+
+      - Copy length:
+        - Title ≤ 80 characters
+        - Description ≤ 160 characters
+    fieldCombinations:
+      - contentCardActionLink
+      - contentCardActionTitle
+      - contentCardDescription
+      - contentCardRightImage
+      - contentCardTitle
+    section:
+      id: 5eywv8uupz1tqo9a
+      name: Content
+      component: layout-block
+      sections:
+        xqonghu8tlz7cgww:
+          id: xqonghu8tlz7cgww
+          name: Text
+          component: layout-block
+          sections:
+            1w3i0rywkrovmfcp:
+              id: 1w3i0rywkrovmfcp
+              name: RichText
+              component: custom-component
+              config:
+                componentId: xoHu0J44322kDYc-
+            5pwkui00mqbel1zl:
+              id: 5pwkui00mqbel1zl
+              name: Action
+              component: custom-component
+              config:
+                componentId: a44r0SiGV9AFn2Fj
+          sectionIds:
+            - 1w3i0rywkrovmfcp
+            - 5pwkui00mqbel1zl
+          config:
+            gridSettings:
+              desktop:
+                1w3i0rywkrovmfcp:
+                  x: 0
+                  y: 0
+                  w: 12
+                  h: 1
+                5pwkui00mqbel1zl:
+                  x: 0
+                  y: 1
+                  w: 12
+                  h: 1
+            gap: none
+            paddingX: none
+            paddingY: none
+            borderRadius: none
+        pxtoh4mgisejip3w:
+          id: pxtoh4mgisejip3w
+          name: Media
+          component: custom-component
+          config:
+            componentId: xoHu0JPjPs122kaaa-
+      sectionIds:
+        - xqonghu8tlz7cgww
+        - pxtoh4mgisejip3w
+      config:
+        gridSettings:
+          desktop:
+            xqonghu8tlz7cgww:
+              x: 0
+              y: 0
+              w: 12
+              h: 1
+            pxtoh4mgisejip3w:
+              x: 0
+              y: 1
+              w: 12
+              h: 1
+        gap: small
+        alignContent: space-between
+    dataSource:
+      5eywv8uupz1tqo9a: {}
+      xqonghu8tlz7cgww: {}
+      1w3i0rywkrovmfcp:
+        properties:
+          gs1rn5jmxfvpxptx:
+            value:
+              text: <%= contentCardTitle %>
+              style:
+                fontSize: '{ "xs": 24, "md": 24}'
+                variant: h2
+          9ajrz12ik7esfk1z:
+            value:
+              list:
+                - id: item-1762487449312-yhat8nzd9
+                  type: text
+                  text: <%= contentCardDescription %>
+                  style:
+                    color: ""
+                    fontSize: 18px
+                    variant: body1
+          kyg0hdy5uqq4gc1o:
+            value: flex-start
+          v5utpm7bu9yvdpnq:
+            value: flex-start
+      5pwkui00mqbel1zl:
+        properties:
+          b8x4m3n9kp7qtw5r:
+            value:
+              - id: btn-default-1
+                type: link
+                text: <%= contentCardActionTitle %>
+                url: <%= contentCardActionLink %>
+                variant: text
+                size: medium
+                target: auto
+                needLogin: false
+                endIcon: lucide:arrow-right
+          v5utpm7bu9yvdpnq:
+            value: flex-start
+          v9979xeclpsbvn0n:
+            value: flex-start
+          zfvgojskjd0mdl1l:
+            value: false
+      pxtoh4mgisejip3w:
+        properties:
+          7m5pz8nefl5j9hqq:
+            value:
+              url: <%= contentCardRightImage %>
+              mediaKitUrl: <%= contentCardRightImage %>
+              width: 614
+              height: 498
+          jjv0hvr8wrixt1f3:
+            value: 2
+          q9hrdv5nh1pb5ved:
+            value: 500px
+          dxn6zvv5bn6dn3mr:
+            value: contain
+          nch5frsfoap2lw33:
+            value: true
+  - id: 9zo9dt3ki8yuidu1
+    name: Changelog
+    summary: >-
+      Structure (top → bottom)
+
+
+      - Headline ({{changelogTitle}}, 1 line, centered or left-aligned
+      implicitly by the structure).
+
+      - Changelog Item Cards (A horizontal row of four cards, with more possible
+      on overflow/scroll).
+          - Each card contains a **Date** ({{changelogList.N.date}}) and a **Description** ({{changelogList.N.description}}).
+      - Primary CTA/Action ({{changelogAction.text}}, 1 line, left-aligned,
+      usually a button or link)
+
+
+      ---
+
+
+      Use when
+
+
+      - You need to present a **recent history of updates, features, or fixes**
+      in a highly scannable, visually digestible format.
+
+      - The updates are **distinct, brief, and equally important**, making a
+      card-based layout more appropriate than a simple bulleted list.
+
+      - You want users to have a **quick overview of "What's New"** without
+      navigating to a separate documentation page.
+
+      - The component acts as a **secondary information source** on a main
+      dashboard or settings page, complementing primary content.
+
+
+      ---
+
+
+      Constraint
+
+
+      - Each card's content (**date and description**) should be **concise** to
+      prevent text overflow and maintain the card's uniform height. Ideally, the
+      description is limited to 1-3 lines.
+
+      - The {{changelogTitle}} and {{changelogAction.text}} must be provided to
+      give the list context and a clear next step.
+
+      - Avoid using this layout for information that requires complex,
+      multi-paragraph explanations or highly detailed release notes.
+    fieldCombinations:
+      - changelogAction.link
+      - changelogAction.text
+      - changelogList.0.date
+      - changelogList.0.description
+      - changelogList.1.date
+      - changelogList.1.description
+      - changelogList.2.date
+      - changelogList.2.description
+      - changelogList.3.date
+      - changelogList.3.description
+      - changelogTitle
+    section:
+      id: defzaa40mkxalvbt
+      name: Changelog
+      component: layout-block
+      sections:
+        046kkuh6td6mwa5x:
+          id: 046kkuh6td6mwa5x
+          name: Title
+          component: layout-block
+          sections:
+            y3rgliv9mpzjgclb:
+              id: y3rgliv9mpzjgclb
+              name: RichText
+              component: custom-component
+              config:
+                componentId: xoHu0J44322kDYc-
+          sectionIds:
+            - y3rgliv9mpzjgclb
+          config:
+            gap: small
+            paddingX: none
+            gridSettings:
+              desktop:
+                y3rgliv9mpzjgclb:
+                  x: 0
+                  y: 0
+                  w: 12
+                  h: 1
+              mobile: {}
+            alignContent: start
+        7tld3pq3b2tf1fi2:
+          id: 7tld3pq3b2tf1fi2
+          name: Logs
+          component: layout-block
+          sections:
+            81czi9j8mgirvl71:
+              id: 81czi9j8mgirvl71
+              name: Card01
+              component: layout-block
+              sections:
+                fuv72rz1xo5vzs7h:
+                  id: fuv72rz1xo5vzs7h
+                  name: Description
+                  component: custom-component
+                  config:
+                    componentId: xoHu0J44322kDYc-
+              sectionIds:
+                - fuv72rz1xo5vzs7h
+              config:
+                background: background.paper
+                paddingX: custom:32px
+                paddingY: custom:32px
+                borderRadius: medium
+                gap: normal
+                border: solid
+                alignContent: center
+                gridSettings:
+                  desktop:
+                    fuv72rz1xo5vzs7h:
+                      x: 0
+                      y: 0
+                      w: 12
+                      h: 1
+                  mobile:
+                    t7hco63shuiga559:
+                      x: 0
+                      y: 1
+                      w: 12
+                      h: 1
+                      id: t7hco63shuiga559
+            6azlkzbv1ummhasg:
+              id: 6azlkzbv1ummhasg
+              name: Card02
+              component: layout-block
+              sections:
+                269vdr4m7op2sxn0:
+                  id: 269vdr4m7op2sxn0
+                  name: Description
+                  component: custom-component
+                  config:
+                    componentId: xoHu0J44322kDYc-
+              sectionIds:
+                - 269vdr4m7op2sxn0
+              config:
+                background: background.paper
+                paddingX: custom:32px
+                paddingY: custom:32px
+                borderRadius: medium
+                gap: normal
+                border: solid
+                alignContent: center
+                gridSettings:
+                  desktop:
+                    269vdr4m7op2sxn0:
+                      x: 0
+                      y: 0
+                      w: 12
+                      h: 1
+                  mobile:
+                    t7hco63shuiga559:
+                      x: 0
+                      y: 1
+                      w: 12
+                      h: 1
+                      id: t7hco63shuiga559
+                    269vdr4m7op2sxn0:
+                      id: 269vdr4m7op2sxn0
+            vpi9mml3r9t38jkm:
+              id: vpi9mml3r9t38jkm
+              name: Card03
+              component: layout-block
+              sections:
+                mhf347tcyxkzypvu:
+                  id: mhf347tcyxkzypvu
+                  name: Description
+                  component: custom-component
+                  config:
+                    componentId: xoHu0J44322kDYc-
+              sectionIds:
+                - mhf347tcyxkzypvu
+              config:
+                background: background.paper
+                paddingX: custom:32px
+                paddingY: custom:32px
+                borderRadius: medium
+                gap: normal
+                border: solid
+                alignContent: center
+                gridSettings:
+                  desktop:
+                    mhf347tcyxkzypvu:
+                      x: 0
+                      y: 0
+                      w: 12
+                      h: 1
+                  mobile:
+                    t7hco63shuiga559:
+                      x: 0
+                      y: 1
+                      w: 12
+                      h: 1
+                      id: t7hco63shuiga559
+                    mhf347tcyxkzypvu:
+                      id: mhf347tcyxkzypvu
+            pmcbe2i7mta14d3m:
+              id: pmcbe2i7mta14d3m
+              name: Card04
+              component: layout-block
+              sections:
+                rfs191zh0k546b14:
+                  id: rfs191zh0k546b14
+                  name: Description
+                  component: custom-component
+                  config:
+                    componentId: xoHu0J44322kDYc-
+              sectionIds:
+                - rfs191zh0k546b14
+              config:
+                background: background.paper
+                paddingX: custom:32px
+                paddingY: custom:32px
+                borderRadius: medium
+                gap: normal
+                border: solid
+                alignContent: center
+                gridSettings:
+                  desktop:
+                    rfs191zh0k546b14:
+                      x: 0
+                      y: 0
+                      w: 12
+                      h: 1
+                  mobile:
+                    t7hco63shuiga559:
+                      x: 0
+                      y: 1
+                      w: 12
+                      h: 1
+                      id: t7hco63shuiga559
+                    rfs191zh0k546b14:
+                      id: rfs191zh0k546b14
+          sectionIds:
+            - 81czi9j8mgirvl71
+            - 6azlkzbv1ummhasg
+            - vpi9mml3r9t38jkm
+            - pmcbe2i7mta14d3m
+          config:
+            gap: small
+            paddingX: none
+            gridSettings:
+              desktop:
+                81czi9j8mgirvl71:
+                  x: 0
+                  y: 0
+                  w: 3
+                  h: 1
+                6azlkzbv1ummhasg:
+                  x: 3
+                  y: 0
+                  w: 3
+                  h: 1
+                vpi9mml3r9t38jkm:
+                  x: 6
+                  y: 0
+                  w: 3
+                  h: 1
+                pmcbe2i7mta14d3m:
+                  x: 9
+                  y: 0
+                  w: 3
+                  h: 1
+              mobile:
+                81czi9j8mgirvl71:
+                  x: 0
+                  y: 2
+                  w: 12
+                  h: 1
+                  id: 81czi9j8mgirvl71
+        r0x2odpgysfdkkay:
+          id: r0x2odpgysfdkkay
+          name: Action
+          component: layout-block
+          sections:
+            wj4vskcqpy4mi6oy:
+              id: wj4vskcqpy4mi6oy
+              name: Action
+              component: custom-component
+              config:
+                componentId: a44r0SiGV9AFn2Fj
+          sectionIds:
+            - wj4vskcqpy4mi6oy
+          config:
+            gap: none
+            paddingX: none
+            gridSettings:
+              desktop:
+                wj4vskcqpy4mi6oy:
+                  x: 0
+                  y: 0
+                  w: 12
+                  h: 1
+              mobile: {}
+            alignContent: start
+      sectionIds:
+        - 046kkuh6td6mwa5x
+        - 7tld3pq3b2tf1fi2
+        - r0x2odpgysfdkkay
+      config:
+        gridSettings:
+          desktop:
+            046kkuh6td6mwa5x:
+              x: 0
+              y: 0
+              w: 12
+              h: 1
+            7tld3pq3b2tf1fi2:
+              x: 0
+              y: 1
+              w: 12
+              h: 1
+            r0x2odpgysfdkkay:
+              x: 0
+              y: 2
+              w: 12
+              h: 1
+        gap: large
+        paddingY: large
+    dataSource:
+      defzaa40mkxalvbt: {}
+      046kkuh6td6mwa5x: {}
+      y3rgliv9mpzjgclb:
+        properties:
+          gs1rn5jmxfvpxptx:
+            value:
+              text: <%= changelogTitle %>
+              style:
+                fontSize: '{ "xs": 32, "md": 48}'
+                variant: h1
+          v5utpm7bu9yvdpnq:
+            value: flex-start
+          kyg0hdy5uqq4gc1o:
+            value: flex-start
+      7tld3pq3b2tf1fi2: {}
+      81czi9j8mgirvl71: {}
+      fuv72rz1xo5vzs7h:
+        properties:
+          9ajrz12ik7esfk1z:
+            value:
+              list:
+                - id: item-1759143324880-zr95ywd04
+                  type: text
+                  text: <%= changelogList.0.description %>
+                  style:
+                    color: text.primary
+                    fontSize: 18px
+                    variant: body1
+          v5utpm7bu9yvdpnq:
+            value: flex-start
+          kyg0hdy5uqq4gc1o:
+            value: flex-start
+          gs1rn5jmxfvpxptx:
+            value:
+              text: <%= changelogList.0.date %>
+              style:
+                color: text.secondary
+                variant: body1
+      6azlkzbv1ummhasg: {}
+      269vdr4m7op2sxn0:
+        properties:
+          9ajrz12ik7esfk1z:
+            value:
+              list:
+                - id: item-1759143324880-zr95ywd04
+                  type: text
+                  text: <%= changelogList.1.description %>
+                  style:
+                    color: text.primary
+                    fontSize: 18px
+                    variant: body1
+          v5utpm7bu9yvdpnq:
+            value: flex-start
+          kyg0hdy5uqq4gc1o:
+            value: flex-start
+          gs1rn5jmxfvpxptx:
+            value:
+              text: <%= changelogList.1.date %>
+              style:
+                color: text.secondary
+                variant: body1
+      vpi9mml3r9t38jkm: {}
+      mhf347tcyxkzypvu:
+        properties:
+          9ajrz12ik7esfk1z:
+            value:
+              list:
+                - id: item-1759143324880-zr95ywd04
+                  type: text
+                  text: <%= changelogList.2.description %>
+                  style:
+                    color: text.primary
+                    fontSize: 18px
+                    variant: body1
+          v5utpm7bu9yvdpnq:
+            value: flex-start
+          kyg0hdy5uqq4gc1o:
+            value: flex-start
+          gs1rn5jmxfvpxptx:
+            value:
+              text: <%= changelogList.2.date %>
+              style:
+                color: text.secondary
+                variant: body1
+      pmcbe2i7mta14d3m: {}
+      rfs191zh0k546b14:
+        properties:
+          9ajrz12ik7esfk1z:
+            value:
+              list:
+                - id: item-1759143324880-zr95ywd04
+                  type: text
+                  text: <%= changelogList.3.description %>
+                  style:
+                    color: text.primary
+                    fontSize: 18px
+                    variant: body1
+          v5utpm7bu9yvdpnq:
+            value: flex-start
+          kyg0hdy5uqq4gc1o:
+            value: flex-start
+          gs1rn5jmxfvpxptx:
+            value:
+              text: <%= changelogList.3.date %>
+              style:
+                color: text.secondary
+                variant: body1
+      r0x2odpgysfdkkay: {}
+      wj4vskcqpy4mi6oy:
+        properties:
+          v5utpm7bu9yvdpnq:
+            value: flex-start
+          v9979xeclpsbvn0n:
+            value: flex-start
+          b8x4m3n9kp7qtw5r:
+            value:
+              - id: btn-default-1
+                type: link
+                text: <%= changelogAction.text %>
+                url: <%= changelogAction.link %>
+                variant: text
+                size: medium
+                target: _self
+                needLogin: false
+                endIcon: lucide:arrow-right
+          zfvgojskjd0mdl1l:
+            value: false
+  - id: z0eoe7384zturc07
+    name: User Review
+    summary: >-
+      Structure (top → bottom)
+
+
+      - Review Content (Primary text, left-aligned, can span multiple lines,
+      written naturally without quotation marks).
+
+      - User/Source Block (A horizontal block containing user identification
+      details).
+          - Avatar/Profile Picture (small square or circular image, left-aligned).
+          - User Name (text, usually bold, below the avatar).
+          - User Description/Title (smaller text below the username, e.g., "Verified Buyer," "CEO of Company X").
+
+      ---
+
+
+      Use when
+
+
+      - You need to display **social proof or testimonials** to build trust and
+      credibility for a product, service, or feature.
+
+      - The component is used in a **group (carousel or grid)** to showcase
+      diverse user experiences.
+
+      - You want to provide **clear attribution** (name, title, and picture) to
+      make the review feel authentic.
+
+
+      ---
+
+
+      Constraint
+
+
+      - The `User Review` component should only be used when real user feedback
+      is provided in the data source; **it must use genuine feedback**.
+    fieldCombinations:
+      - userReview.avatarImage
+      - userReview.content
+      - userReview.description
+      - userReview.userName
+    section:
+      id: crdmoiee60y82o70
+      name: User Review
+      component: layout-block
+      sections:
+        cgksquknkrfo5m42:
+          id: cgksquknkrfo5m42
+          name: Comment
+          component: custom-component
+          config:
+            componentId: xoHu0J44322kDYc-
+        th9r84johvojpr6s:
+          id: th9r84johvojpr6s
+          name: User
+          component: layout-block
+          sections:
+            do35jzobe9fv1z8i:
+              id: do35jzobe9fv1z8i
+              name: Media
+              component: custom-component
+              config:
+                componentId: xoHu0JPjPs122kaaa-
+            zf1s9y77l821pofu:
+              id: zf1s9y77l821pofu
+              name: RichText
+              component: custom-component
+              config:
+                componentId: xoHu0J44322kDYc-
+          sectionIds:
+            - do35jzobe9fv1z8i
+            - zf1s9y77l821pofu
+          config:
+            gridSettings:
+              desktop:
+                do35jzobe9fv1z8i:
+                  x: 0
+                  y: 0
+                  w: 2
+                  h: 1
+                zf1s9y77l821pofu:
+                  x: 0
+                  y: 1
+                  w: 10
+                  h: 1
+              mobile:
+                do35jzobe9fv1z8i:
+                  x: 0
+                  y: 0
+                  w: 2
+                  h: 1
+                zf1s9y77l821pofu:
+                  x: 2
+                  y: 0
+                  w: 10
+                  h: 1
+            gap: normal
+            paddingY: none
+            alignContent: center
+      sectionIds:
+        - cgksquknkrfo5m42
+        - th9r84johvojpr6s
+      config:
+        gridSettings:
+          desktop:
+            cgksquknkrfo5m42:
+              x: 0
+              y: 0
+              w: 12
+              h: 1
+            th9r84johvojpr6s:
+              x: 0
+              y: 1
+              w: 12
+              h: 1
+          mobile:
+            zf1s9y77l821pofu:
+              x: 0
+              y: 1
+              w: 12
+              h: 1
+              id: zf1s9y77l821pofu
+            do35jzobe9fv1z8i:
+              x: 0
+              y: 0
+              w: 12
+              h: 1
+              id: do35jzobe9fv1z8i
+        background: grey25
+        paddingX: small
+        paddingY: small
+        borderRadius: medium
+        gap: large
+        border: solid
+        alignContent: space-between
+    dataSource:
+      crdmoiee60y82o70: {}
+      cgksquknkrfo5m42:
+        properties:
+          9ajrz12ik7esfk1z:
+            value:
+              list:
+                - id: item-1759143324880-zr95ywd04
+                  type: text
+                  text: <%= userReview.content %>
+                  style:
+                    color: ""
+                    fontSize: 18px
+                    variant: body1
+          v5utpm7bu9yvdpnq:
+            value: flex-start
+          kyg0hdy5uqq4gc1o:
+            value: flex-start
+      th9r84johvojpr6s: {}
+      do35jzobe9fv1z8i:
+        properties:
+          x8beiec3fxx5des1:
+            value: 48px
+          5fjm8opvqth7wk71:
+            value: 48px
+          dxn6zvv5bn6dn3mr:
+            value: cover
+          7m5pz8nefl5j9hqq:
+            value:
+              url: <%= userReview.avatarImage %>
+              mediaKitUrl: <%= userReview.avatarImage %>
+              width: 84
+              height: 84
+          02dp1e6zfq2xwkt3:
+            value: 1:1
+          jjv0hvr8wrixt1f3:
+            value: 1
+          9tjhmxpe86r4on41:
+            value: <%= userReview.userName %>
+      zf1s9y77l821pofu:
+        properties:
+          gs1rn5jmxfvpxptx:
+            value:
+              text: <%= userReview.userName %>
+              style:
+                variant: h4
+          v5utpm7bu9yvdpnq:
+            value: flex-start
+          kyg0hdy5uqq4gc1o:
+            value: flex-start
+          9ajrz12ik7esfk1z:
+            value:
+              list:
+                - id: item-1759143440656-yo4jiraka
+                  type: text
+                  text: <%= userReview.description %>
+                  style:
+                    color: ""
+                    fontSize: 18px
+                    variant: caption
+  - id: zs27yroulnj5hadr
+    name: Metric Card
+    summary: >
+      Structure (top → bottom)
+
+
+      - Metric Value ({{metricCardData}}, Large, prominent text, always centered
+      and emphasized as the main figure).
+
+      - Title/Label ({{metricCardTitle}}, Smaller text, centered, providing
+      concise context for the value).
+
+      - Description/Subtext ({{metricCardDescription}}, Smallest text, centered,
+      offering secondary information such as timeframe or comparison).
+
+      - The entire content is wrapped in a softly bordered or shadowed
+      rectangular card, maintaining equal padding and balanced alignment.
+
+
+      ---
+
+
+      Use when
+
+
+      - You need to highlight a **single, quantifiable KPI** (Key Performance
+      Indicator) such as total users, revenue, uptime, or conversion rate.
+
+      - The data should be **instantly legible and comparable** at a glance,
+      especially in dashboard summaries or performance overviews.
+
+      - The **numerical value** is the visual and semantic priority, while
+      context remains secondary.
+
+      - Typically used as part of a **multi-card grid (3–6 cards)** representing
+      key system or business metrics.
+
+
+      ---
+
+
+      Constraint
+
+
+      - `{{metricCardData}}` must be a **quantitative value** — strictly
+      numerical or containing numeric units (e.g., "298k", "$45.6M", "85%",
+      "3.2x").  
+        - **Do not** use pure text labels or project names here (e.g., “Primary UI”, “Jetstream2”).  
+        - If textual content is needed, use `impactCard` or `infoCard` instead.
+      - `{{metricCardTitle}}` should be **short, factual, and context-specific**
+      (1–2 words preferred), labeling what the metric measures.
+
+      - `{{metricCardDescription}}` provides **supporting context**, like
+      timeframe (“Last 30 Days”) or directional comparison (“Up 12% vs Q2”).
+
+      - Maintain a clear **visual hierarchy**:
+        - `metricCardData` > `metricCardTitle` > `metricCardDescription`.
+        - Metric value font size must remain the largest element on the card.
+      - Do not include rich text, icons, or images within this component; it is
+      intended for **pure data visualization**.
+    fieldCombinations:
+      - metricCardData
+      - metricCardDescription
+      - metricCardTitle
+    section:
+      id: ilbxhb437qvz4d67
+      name: Card01
+      component: layout-block
+      sections:
+        r7vfzbaj4gi20052:
+          id: r7vfzbaj4gi20052
+          name: Main data
+          component: custom-component
+          config:
+            componentId: xoHu0J44322kDYc-
+        qx404f4pgqymldv7:
+          id: qx404f4pgqymldv7
+          name: Description
+          component: custom-component
+          config:
+            componentId: xoHu0J44322kDYc-
+      sectionIds:
+        - r7vfzbaj4gi20052
+        - qx404f4pgqymldv7
+      config:
+        gridSettings:
+          desktop:
+            r7vfzbaj4gi20052:
+              x: 0
+              y: 0
+              w: 12
+              h: 1
+            qx404f4pgqymldv7:
+              x: 0
+              y: 1
+              w: 12
+              h: 1
+          mobile:
+            zf1s9y77l821pofu:
+              x: 0
+              y: 1
+              w: 12
+              h: 1
+              id: zf1s9y77l821pofu
+            do35jzobe9fv1z8i:
+              x: 0
+              y: 0
+              w: 12
+              h: 1
+              id: do35jzobe9fv1z8i
+            r7vfzbaj4gi20052:
+              id: r7vfzbaj4gi20052
+        background: transparent
+        paddingX: none
+        paddingY: none
+        borderRadius: medium
+        gap: none
+        border: none
+        alignContent: center
+    dataSource:
+      ilbxhb437qvz4d67: {}
+      r7vfzbaj4gi20052:
+        properties:
+          9ajrz12ik7esfk1z:
+            value:
+              list:
+                - id: item-1759143324880-zr95ywd04
+                  type: text
+                  text: <%= metricCardTitle %>
+                  style:
+                    color: ""
+                    fontSize: 20px
+                    variant: body1
+          v5utpm7bu9yvdpnq:
+            value: center
+          kyg0hdy5uqq4gc1o:
+            value: center
+          gs1rn5jmxfvpxptx:
+            value:
+              text: <%= metricCardData %>
+              style:
+                fontSize: '{"md":40}'
+                variant: h1
+      qx404f4pgqymldv7:
+        properties:
+          9ajrz12ik7esfk1z:
+            value:
+              list:
+                - id: item-1759143324880-zr95ywd04
+                  type: text
+                  text: <%= metricCardDescription %>
+                  style:
+                    color: grey.400
+                    fontSize: 16px
+                    variant: body1
+          v5utpm7bu9yvdpnq:
+            value: center
+          kyg0hdy5uqq4gc1o:
+            value: center
+          gs1rn5jmxfvpxptx:
+            value:
+              text: ""
+              style:
+                variant: h1
+  - id: r9yn43z3hxb0cmhj
+    name: Comparison Table
+    summary: >-
+      urpose: fill placeholders only for a side-by-side table. **Do NOT** change
+      structure, keys, or IDs.
+
+
+      SCOPE
+
+      - Entities ≤4: e0–e3; Features ≤10: f0–f9.
+
+      - Full matrix: every fM has values for every eN.
+
+      - Required: {{comparisonTableTitle}}, {{featureTitle}}.
+
+
+      IDs & ORDER (immutable)
+
+      - Do not edit IDs; do not add/remove/reorder/rename.
+
+      - Matrix keys use exact IDs: `"matrix": { "f0": { "e0": {...} } }`.
+
+
+      PLACEHOLDERS
+
+      - Entities: {{e.N.l}} label; {{e.N.s}} subTitle; {{e.N.d}} description?;
+      {{e.N.i}} icon?; {{e.N.h}} highlight?; {{e.N.al}} action.label?;
+      {{e.N.au}} action.url?; {{e.N.at}} action.tooltip?.
+
+      - Features: {{f.M.l}} label; {{f.M.t}} tooltip?; {{f.M.i}} icon?.
+
+      - Cells: {{m.fM.eN.v}} value; {{m.fM.eN.t}} tooltip?; {{m.fM.eN.h}}
+      highlight?.
+
+      - Index ranges: M=0..9, N=0..3.
+
+
+      REQUIRED FILLS
+
+      - Titles above; each entity: {{e.N.l}}; each feature: {{f.M.l}}; each
+      cell: {{m.fM.eN.v}}.
+
+      - Optionals may be empty but **must exist** (see Empty & Structure).
+
+
+      CONTENT RULES
+
+      - Cell text ≤20 chars; tooltips ≤120 (plain text).
+
+      - Consistent units/terms (GB, %, users).
+
+      - Booleans render ✓/✕; use highlight sparingly (ideally one column).
+
+
+      EMPTY & STRUCTURE (strict key preservation)
+
+      - For any optional or currently unset field: **keep the key**, set value
+      to empty string `""`.
+
+      - Applies to: `e.*` (l/s/d/i/h/al/au/at), `f.*` (l/t/i), `m.fM.eN.*`
+      (v/t/h), and `action.{label,url,tooltip}`.
+
+      - Numeric/boolean fields that are “unset” also use `""` as placeholder.
+
+      - **Never** output `null`/`undefined`/`false`/`0` or delete keys.
+
+      - Every matrix cell must contain `v`, `t`, `h` (values may be `""`).
+
+
+      LENGTH LIMITS
+
+      - Any string ≤ **2048** chars (global cap).
+
+      - Field caps still apply: `v` ≤20; `t` ≤120.
+
+      - When limits overlap, enforce the **strictest**.
+    fieldCombinations:
+      - comparisonTableTitle
+      - e.0.al
+      - e.0.at
+      - e.0.au
+      - e.0.d
+      - e.0.h
+      - e.0.i
+      - e.0.l
+      - e.0.s
+      - e.1.al
+      - e.1.at
+      - e.1.au
+      - e.1.d
+      - e.1.h
+      - e.1.i
+      - e.1.l
+      - e.1.s
+      - e.2.al
+      - e.2.at
+      - e.2.au
+      - e.2.d
+      - e.2.h
+      - e.2.i
+      - e.2.l
+      - e.2.s
+      - e.3.al
+      - e.3.at
+      - e.3.au
+      - e.3.d
+      - e.3.h
+      - e.3.i
+      - e.3.l
+      - e.3.s
+      - f.0.i
+      - f.0.l
+      - f.0.t
+      - f.1.i
+      - f.1.l
+      - f.1.t
+      - f.2.i
+      - f.2.l
+      - f.2.t
+      - f.3.i
+      - f.3.l
+      - f.3.t
+      - f.4.i
+      - f.4.l
+      - f.4.t
+      - f.5.i
+      - f.5.l
+      - f.5.t
+      - f.6.i
+      - f.6.l
+      - f.6.t
+      - f.7.i
+      - f.7.l
+      - f.7.t
+      - f.8.i
+      - f.8.l
+      - f.8.t
+      - f.9.i
+      - f.9.l
+      - f.9.t
+      - m.f0.e0.h
+      - m.f0.e0.t
+      - m.f0.e0.v
+      - m.f0.e1.h
+      - m.f0.e1.t
+      - m.f0.e1.v
+      - m.f0.e2.h
+      - m.f0.e2.t
+      - m.f0.e2.v
+      - m.f0.e3.h
+      - m.f0.e3.t
+      - m.f0.e3.v
+      - m.f1.e0.h
+      - m.f1.e0.t
+      - m.f1.e0.v
+      - m.f1.e1.h
+      - m.f1.e1.t
+      - m.f1.e1.v
+      - m.f1.e2.h
+      - m.f1.e2.t
+      - m.f1.e2.v
+      - m.f1.e3.h
+      - m.f1.e3.t
+      - m.f1.e3.v
+      - m.f2.e0.h
+      - m.f2.e0.t
+      - m.f2.e0.v
+      - m.f2.e1.h
+      - m.f2.e1.t
+      - m.f2.e1.v
+      - m.f2.e2.h
+      - m.f2.e2.t
+      - m.f2.e2.v
+      - m.f2.e3.h
+      - m.f2.e3.t
+      - m.f2.e3.v
+      - m.f3.e0.h
+      - m.f3.e0.t
+      - m.f3.e0.v
+      - m.f3.e1.h
+      - m.f3.e1.t
+      - m.f3.e1.v
+      - m.f3.e2.h
+      - m.f3.e2.t
+      - m.f3.e2.v
+      - m.f3.e3.h
+      - m.f3.e3.t
+      - m.f3.e3.v
+      - m.f4.e0.h
+      - m.f4.e0.t
+      - m.f4.e0.v
+      - m.f4.e1.h
+      - m.f4.e1.t
+      - m.f4.e1.v
+      - m.f4.e2.h
+      - m.f4.e2.t
+      - m.f4.e2.v
+      - m.f4.e3.h
+      - m.f4.e3.t
+      - m.f4.e3.v
+      - m.f5.e0.h
+      - m.f5.e0.t
+      - m.f5.e0.v
+      - m.f5.e1.h
+      - m.f5.e1.t
+      - m.f5.e1.v
+      - m.f5.e2.h
+      - m.f5.e2.t
+      - m.f5.e2.v
+      - m.f5.e3.h
+      - m.f5.e3.t
+      - m.f5.e3.v
+      - m.f6.e0.h
+      - m.f6.e0.t
+      - m.f6.e0.v
+      - m.f6.e1.h
+      - m.f6.e1.t
+      - m.f6.e1.v
+      - m.f6.e2.h
+      - m.f6.e2.t
+      - m.f6.e2.v
+      - m.f6.e3.h
+      - m.f6.e3.t
+      - m.f6.e3.v
+      - m.f7.e0.h
+      - m.f7.e0.t
+      - m.f7.e0.v
+      - m.f7.e1.h
+      - m.f7.e1.t
+      - m.f7.e1.v
+      - m.f7.e2.h
+      - m.f7.e2.t
+      - m.f7.e2.v
+      - m.f7.e3.h
+      - m.f7.e3.t
+      - m.f7.e3.v
+      - m.f8.e0.h
+      - m.f8.e0.t
+      - m.f8.e0.v
+      - m.f8.e1.h
+      - m.f8.e1.t
+      - m.f8.e1.v
+      - m.f8.e2.h
+      - m.f8.e2.t
+      - m.f8.e2.v
+      - m.f8.e3.h
+      - m.f8.e3.t
+      - m.f8.e3.v
+      - m.f9.e0.h
+      - m.f9.e0.t
+      - m.f9.e0.v
+      - m.f9.e1.h
+      - m.f9.e1.t
+      - m.f9.e1.v
+      - m.f9.e2.h
+      - m.f9.e2.t
+      - m.f9.e2.v
+      - m.f9.e3.h
+      - m.f9.e3.t
+      - m.f9.e3.v
+    section:
+      id: 6w0i4jvkvm55pbim
+      name: Comparison Table
+      component: layout-block
+      sections:
+        67lux8ugz3y24yz8:
+          id: 67lux8ugz3y24yz8
+          name: RichText
+          component: custom-component
+          config:
+            componentId: xoHu0J44322kDYc-
+        ywslygs2dnkxq2o5:
+          id: ywslygs2dnkxq2o5
+          name: Section Layout
+          component: layout-block
+          sections:
+            8tit1juipc7g1xs2:
+              id: 8tit1juipc7g1xs2
+              name: ComparisonTable
+              component: custom-component
+              config:
+                componentId: -b71JoAi_lXSY8MP
+          sectionIds:
+            - 8tit1juipc7g1xs2
+          config:
+            gridSettings:
+              desktop:
+                8tit1juipc7g1xs2:
+                  x: 0
+                  y: 0
+                  w: 12
+                  h: 1
+            borderRadius: small
+      sectionIds:
+        - 67lux8ugz3y24yz8
+        - ywslygs2dnkxq2o5
+      config:
+        paddingY: large
+        textAlign: left
+        gap: large
+        gridSettings:
+          desktop:
+            67lux8ugz3y24yz8:
+              x: 0
+              y: 0
+              w: 12
+              h: 1
+            ywslygs2dnkxq2o5:
+              x: 0
+              y: 1
+              w: 12
+              h: 1
+    dataSource:
+      6w0i4jvkvm55pbim: {}
+      67lux8ugz3y24yz8:
+        properties:
+          gs1rn5jmxfvpxptx:
+            value:
+              text: <%= comparisonTableTitle %>
+              style:
+                fontSize: '{ "xs": 32, "md": 48}'
+                variant: h1
+      ywslygs2dnkxq2o5: {}
+      8tit1juipc7g1xs2:
+        properties:
+          bm5nin5dwota4vwj:
+            value:
+              entities:
+                - id: e0
+                  label: <%= e.0.l %>
+                  subTitle: <%= e.0.s %>
+                  description: <%= e.0.d %>
+                  icon: <%= e.0.i %>
+                  highlight: <%= e.0.h %>
+                  action:
+                    label: <%= e.0.al %>
+                    url: <%= e.0.au %>
+                    tooltip: <%= e.0.at %>
+                - id: e1
+                  label: <%= e.1.l %>
+                  subTitle: <%= e.1.s %>
+                  description: <%= e.1.d %>
+                  icon: <%= e.1.i %>
+                  highlight: <%= e.1.h %>
+                  action:
+                    label: <%= e.1.al %>
+                    url: <%= e.1.au %>
+                    tooltip: <%= e.1.at %>
+                - id: e2
+                  label: <%= e.2.l %>
+                  subTitle: <%= e.2.s %>
+                  description: <%= e.2.d %>
+                  icon: <%= e.2.i %>
+                  highlight: <%= e.2.h %>
+                  action:
+                    label: <%= e.2.al %>
+                    url: <%= e.2.au %>
+                    tooltip: <%= e.2.at %>
+                - id: e3
+                  label: <%= e.3.l %>
+                  subTitle: <%= e.3.s %>
+                  description: <%= e.3.d %>
+                  icon: <%= e.3.i %>
+                  highlight: <%= e.3.h %>
+                  action:
+                    label: <%= e.3.al %>
+                    url: <%= e.3.au %>
+                    tooltip: <%= e.3.at %>
+              features:
+                - id: f0
+                  label: <%= f.0.l %>
+                  tooltip: <%= f.0.t %>
+                  icon: <%= f.0.i %>
+                - id: f1
+                  label: <%= f.1.l %>
+                  tooltip: <%= f.1.t %>
+                  icon: <%= f.1.i %>
+                - id: f2
+                  label: <%= f.2.l %>
+                  tooltip: <%= f.2.t %>
+                  icon: <%= f.2.i %>
+                - id: f3
+                  label: <%= f.3.l %>
+                  tooltip: <%= f.3.t %>
+                  icon: <%= f.3.i %>
+                - id: f4
+                  label: <%= f.4.l %>
+                  tooltip: <%= f.4.t %>
+                  icon: <%= f.4.i %>
+                - id: f5
+                  label: <%= f.5.l %>
+                  tooltip: <%= f.5.t %>
+                  icon: <%= f.5.i %>
+                - id: f6
+                  label: <%= f.6.l %>
+                  tooltip: <%= f.6.t %>
+                  icon: <%= f.6.i %>
+                - id: f7
+                  label: <%= f.7.l %>
+                  tooltip: <%= f.7.t %>
+                  icon: <%= f.7.i %>
+                - id: f8
+                  label: <%= f.8.l %>
+                  tooltip: <%= f.8.t %>
+                  icon: <%= f.8.i %>
+                - id: f9
+                  label: <%= f.9.l %>
+                  tooltip: <%= f.9.t %>
+                  icon: <%= f.9.i %>
+              matrix: |-
+                {
+                  "f0": {
+                    "e0": {
+                      "value": "<%= m.f0.e0.v %>",
+                      "tooltip": "<%= m.f0.e0.t %>",
+                      "highlight": "<%= m.f0.e0.h %>"
+                    },
+                    "e1": {
+                      "value": "<%= m.f0.e1.v %>",
+                      "tooltip": "<%= m.f0.e1.t %>",
+                      "highlight": "<%= m.f0.e1.h %>"
+                    },
+                    "e2": {
+                      "value": "<%= m.f0.e2.v %>",
+                      "tooltip": "<%= m.f0.e2.t %>",
+                      "highlight": "<%= m.f0.e2.h %>"
+                    },
+                    "e3": {
+                      "value": "<%= m.f0.e3.v %>",
+                      "tooltip": "<%= m.f0.e3.t %>",
+                      "highlight": "<%= m.f0.e3.h %>"
+                    }
+                  },
+                  "f1": {
+                    "e0": {
+                      "value": "<%= m.f1.e0.v %>",
+                      "tooltip": "<%= m.f1.e0.t %>",
+                      "highlight": "<%= m.f1.e0.h %>"
+                    },
+                    "e1": {
+                      "value": "<%= m.f1.e1.v %>",
+                      "tooltip": "<%= m.f1.e1.t %>",
+                      "highlight": "<%= m.f1.e1.h %>"
+                    },
+                    "e2": {
+                      "value": "<%= m.f1.e2.v %>",
+                      "tooltip": "<%= m.f1.e2.t %>",
+                      "highlight": "<%= m.f1.e2.h %>"
+                    },
+                    "e3": {
+                      "value": "<%= m.f1.e3.v %>",
+                      "tooltip": "<%= m.f1.e3.t %>",
+                      "highlight": "<%= m.f1.e3.h %>"
+                    }
+                  },
+                  "f2": {
+                    "e0": {
+                      "value": "<%= m.f2.e0.v %>",
+                      "tooltip": "<%= m.f2.e0.t %>",
+                      "highlight": "<%= m.f2.e0.h %>"
+                    },
+                    "e1": {
+                      "value": "<%= m.f2.e1.v %>",
+                      "tooltip": "<%= m.f2.e1.t %>",
+                      "highlight": "<%= m.f2.e1.h %>"
+                    },
+                    "e2": {
+                      "value": "<%= m.f2.e2.v %>",
+                      "tooltip": "<%= m.f2.e2.t %>",
+                      "highlight": "<%= m.f2.e2.h %>"
+                    },
+                    "e3": {
+                      "value": "<%= m.f2.e3.v %>",
+                      "tooltip": "<%= m.f2.e3.t %>",
+                      "highlight": "<%= m.f2.e3.h %>"
+                    }
+                  },
+                  "f3": {
+                    "e0": {
+                      "value": "<%= m.f3.e0.v %>",
+                      "tooltip": "<%= m.f3.e0.t %>",
+                      "highlight": "<%= m.f3.e0.h %>"
+                    },
+                    "e1": {
+                      "value": "<%= m.f3.e1.v %>",
+                      "tooltip": "<%= m.f3.e1.t %>",
+                      "highlight": "<%= m.f3.e1.h %>"
+                    },
+                    "e2": {
+                      "value": "<%= m.f3.e2.v %>",
+                      "tooltip": "<%= m.f3.e2.t %>",
+                      "highlight": "<%= m.f3.e2.h %>"
+                    },
+                    "e3": {
+                      "value": "<%= m.f3.e3.v %>",
+                      "tooltip": "<%= m.f3.e3.t %>",
+                      "highlight": "<%= m.f3.e3.h %>"
+                    }
+                  },
+                  "f4": {
+                    "e0": {
+                      "value": "<%= m.f4.e0.v %>",
+                      "tooltip": "<%= m.f4.e0.t %>",
+                      "highlight": "<%= m.f4.e0.h %>"
+                    },
+                    "e1": {
+                      "value": "<%= m.f4.e1.v %>",
+                      "tooltip": "<%= m.f4.e1.t %>",
+                      "highlight": "<%= m.f4.e1.h %>"
+                    },
+                    "e2": {
+                      "value": "<%= m.f4.e2.v %>",
+                      "tooltip": "<%= m.f4.e2.t %>",
+                      "highlight": "<%= m.f4.e2.h %>"
+                    },
+                    "e3": {
+                      "value": "<%= m.f4.e3.v %>",
+                      "tooltip": "<%= m.f4.e3.t %>",
+                      "highlight": "<%= m.f4.e3.h %>"
+                    }
+                  },
+                  "f5": {
+                    "e0": {
+                      "value": "<%= m.f5.e0.v %>",
+                      "tooltip": "<%= m.f5.e0.t %>",
+                      "highlight": "<%= m.f5.e0.h %>"
+                    },
+                    "e1": {
+                      "value": "<%= m.f5.e1.v %>",
+                      "tooltip": "<%= m.f5.e1.t %>",
+                      "highlight": "<%= m.f5.e1.h %>"
+                    },
+                    "e2": {
+                      "value": "<%= m.f5.e2.v %>",
+                      "tooltip": "<%= m.f5.e2.t %>",
+                      "highlight": "<%= m.f5.e2.h %>"
+                    },
+                    "e3": {
+                      "value": "<%= m.f5.e3.v %>",
+                      "tooltip": "<%= m.f5.e3.t %>",
+                      "highlight": "<%= m.f5.e3.h %>"
+                    }
+                  },
+                  "f6": {
+                    "e0": {
+                      "value": "<%= m.f6.e0.v %>",
+                      "tooltip": "<%= m.f6.e0.t %>",
+                      "highlight": "<%= m.f6.e0.h %>"
+                    },
+                    "e1": {
+                      "value": "<%= m.f6.e1.v %>",
+                      "tooltip": "<%= m.f6.e1.t %>",
+                      "highlight": "<%= m.f6.e1.h %>"
+                    },
+                    "e2": {
+                      "value": "<%= m.f6.e2.v %>",
+                      "tooltip": "<%= m.f6.e2.t %>",
+                      "highlight": "<%= m.f6.e2.h %>"
+                    },
+                    "e3": {
+                      "value": "<%= m.f6.e3.v %>",
+                      "tooltip": "<%= m.f6.e3.t %>",
+                      "highlight": "<%= m.f6.e3.h %>"
+                    }
+                  },
+                  "f7": {
+                    "e0": {
+                      "value": "<%= m.f7.e0.v %>",
+                      "tooltip": "<%= m.f7.e0.t %>",
+                      "highlight": "<%= m.f7.e0.h %>"
+                    },
+                    "e1": {
+                      "value": "<%= m.f7.e1.v %>",
+                      "tooltip": "<%= m.f7.e1.t %>",
+                      "highlight": "<%= m.f7.e1.h %>"
+                    },
+                    "e2": {
+                      "value": "<%= m.f7.e2.v %>",
+                      "tooltip": "<%= m.f7.e2.t %>",
+                      "highlight": "<%= m.f7.e2.h %>"
+                    },
+                    "e3": {
+                      "value": "<%= m.f7.e3.v %>",
+                      "tooltip": "<%= m.f7.e3.t %>",
+                      "highlight": "<%= m.f7.e3.h %>"
+                    }
+                  },
+                  "f8": {
+                    "e0": {
+                      "value": "<%= m.f8.e0.v %>",
+                      "tooltip": "<%= m.f8.e0.t %>",
+                      "highlight": "<%= m.f8.e0.h %>"
+                    },
+                    "e1": {
+                      "value": "<%= m.f8.e1.v %>",
+                      "tooltip": "<%= m.f8.e1.t %>",
+                      "highlight": "<%= m.f8.e1.h %>"
+                    },
+                    "e2": {
+                      "value": "<%= m.f8.e2.v %>",
+                      "tooltip": "<%= m.f8.e2.t %>",
+                      "highlight": "<%= m.f8.e2.h %>"
+                    },
+                    "e3": {
+                      "value": "<%= m.f8.e3.v %>",
+                      "tooltip": "<%= m.f8.e3.t %>",
+                      "highlight": "<%= m.f8.e3.h %>"
+                    }
+                  },
+                  "f9": {
+                    "e0": {
+                      "value": "<%= m.f9.e0.v %>",
+                      "tooltip": "<%= m.f9.e0.t %>",
+                      "highlight": "<%= m.f9.e0.h %>"
+                    },
+                    "e1": {
+                      "value": "<%= m.f9.e1.v %>",
+                      "tooltip": "<%= m.f9.e1.t %>",
+                      "highlight": "<%= m.f9.e1.h %>"
+                    },
+                    "e2": {
+                      "value": "<%= m.f9.e2.v %>",
+                      "tooltip": "<%= m.f9.e2.t %>",
+                      "highlight": "<%= m.f9.e2.h %>"
+                    },
+                    "e3": {
+                      "value": "<%= m.f9.e3.v %>",
+                      "tooltip": "<%= m.f9.e3.t %>",
+                      "highlight": "<%= m.f9.e3.h %>"
+                    }
+                  }
+                }
+          x9k2m5p8q1w3r7t6:
+            value: Features
+  - id: njwksivo9gf5ex2c
+    name: FAQs
+    summary: >
+      FAQ — Summary (Concise)
+
+
+      Structure (top → bottom)
+
+      - Title: `{{faqTitle}}` (centered, 1 line)
+
+      - List: accordion items `faqList.N`
+        - Question: `{{faqList.N.question}}` (left-aligned with toggle icon)
+        - Answer: `{{faqList.N.answer}}` (hidden by default, expands on click)
+
+      Use when
+
+      - You need to answer common questions on the same page while saving space.
+
+
+      Constraints
+
+      - Title must be clear and direct (e.g., “FAQ”, “Help Center”).
+
+      - Recommend **4–10** items; keep answers short. Link to docs for more
+      detail.
+
+
+      Item rules
+
+      - **Required:** both `question` and `answer` must be present.
+
+      - **Unique questions:** no duplicates across items.
+
+      - **Not identical:** within an item, the answer must not repeat or
+      trivially restate the question.
+
+      - **Concise:** questions ≤ ~90 chars; answers 1–4 short sentences.
+    fieldCombinations:
+      - faqList.0.answer
+      - faqList.0.question
+      - faqList.1.answer
+      - faqList.1.question
+      - faqList.2.answer
+      - faqList.2.question
+      - faqList.3.answer
+      - faqList.3.question
+      - faqList.4.answer
+      - faqList.4.question
+      - faqTitle
+    section:
+      id: lnrxvur80huc9pkr
+      name: FAQs
+      component: layout-block
+      sections:
+        k0993buwnj4z96hy:
+          id: k0993buwnj4z96hy
+          name: Title
+          component: custom-component
+          config:
+            componentId: xoHu0J44322kDYc-
+        gr7u7seexi5cwqme:
+          id: gr7u7seexi5cwqme
+          name: FaqComponentV2
+          component: custom-component
+          config:
+            componentId: 4MikfrDpecX9hUD6
+      sectionIds:
+        - k0993buwnj4z96hy
+        - gr7u7seexi5cwqme
+      config:
+        gridSettings:
+          desktop:
+            gr7u7seexi5cwqme:
+              x: 0
+              y: 1
+              w: 12
+              h: 1
+            k0993buwnj4z96hy:
+              x: 0
+              y: 0
+              w: 12
+              h: 1
+        paddingX: none
+        gap: large
+        paddingY: large
+    dataSource:
+      lnrxvur80huc9pkr: {}
+      k0993buwnj4z96hy:
+        properties:
+          gs1rn5jmxfvpxptx:
+            value:
+              text: <%= faqTitle %>
+              style:
+                fontSize: '{ "xs": 32, "md": 48}'
+                variant: h1
+          v5utpm7bu9yvdpnq:
+            value: center
+          kyg0hdy5uqq4gc1o:
+            value: center
+          9ajrz12ik7esfk1z:
+            value:
+              list: []
+      gr7u7seexi5cwqme:
+        properties:
+          4221qi1bxy322mf4:
+            value:
+              - title: <%= faqList.0.question %>
+                answer: <%= faqList.0.answer %>
+              - title: <%= faqList.1.question %>
+                answer: <%= faqList.1.answer %>
+              - title: <%= faqList.2.question %>
+                answer: <%= faqList.2.answer %>
+              - title: <%= faqList.3.question %>
+                answer: <%= faqList.3.answer %>
+              - title: <%= faqList.4.question %>
+                answer: <%= faqList.4.answer %>
+  - id: xq4x3ag4hdpt5z4e
+    name: Carousel Section
+    fieldCombinations:
+      - carouselTitle
+      - slides.0.codeContent
+      - slides.0.codeFilename
+      - slides.0.description
+      - slides.0.image
+      - slides.0.title
+      - slides.1.codeContent
+      - slides.1.codeFilename
+      - slides.1.description
+      - slides.1.image
+      - slides.1.title
+      - slides.2.codeContent
+      - slides.2.codeFilename
+      - slides.2.description
+      - slides.2.image
+      - slides.2.title
+      - slides.3.codeContent
+      - slides.3.codeFilename
+      - slides.3.description
+      - slides.3.image
+      - slides.3.title
+      - slides.4.codeContent
+      - slides.4.codeFilename
+      - slides.4.description
+      - slides.4.image
+      - slides.4.title
+      - slides.5.codeContent
+      - slides.5.codeFilename
+      - slides.5.description
+      - slides.5.image
+      - slides.5.title
+    section:
+      id: z0empxtrcuxis207
+      name: Carousel
+      component: layout-block
+      sections:
+        zss9607itfdv7rgt:
+          id: zss9607itfdv7rgt
+          name: RichText
+          component: custom-component
+          config:
+            componentId: xoHu0J44322kDYc-
+        azco0iqlflcdqzcc:
+          id: azco0iqlflcdqzcc
+          name: Section Layout
+          component: layout-block
+          sections:
+            7yvip0bd5csgd6vj:
+              id: 7yvip0bd5csgd6vj
+              name: Carousel
+              component: custom-component
+              config:
+                componentId: iMm13ixYkkUTG2o8
+          sectionIds:
+            - 7yvip0bd5csgd6vj
+          config:
+            gridSettings:
+              desktop:
+                7yvip0bd5csgd6vj:
+                  x: 0
+                  y: 0
+                  w: 12
+                  h: 1
+            borderRadius: small
+      sectionIds:
+        - zss9607itfdv7rgt
+        - azco0iqlflcdqzcc
+      config:
+        gridSettings:
+          desktop:
+            zss9607itfdv7rgt:
+              x: 0
+              y: 0
+              w: 12
+              h: 1
+            azco0iqlflcdqzcc:
+              x: 0
+              y: 1
+              w: 12
+              h: 1
+        gap: large
+        paddingY: large
+        textAlign: left
+    dataSource:
+      z0empxtrcuxis207: {}
+      zss9607itfdv7rgt:
+        properties:
+          gs1rn5jmxfvpxptx:
+            value:
+              text: <%= carouselTitle %>
+              style:
+                fontSize: '{ "xs": 32, "md": 48}'
+                variant: h1
+          v5utpm7bu9yvdpnq:
+            value: flex-start
+          kyg0hdy5uqq4gc1o:
+            value: flex-start
+      azco0iqlflcdqzcc: {}
+      7yvip0bd5csgd6vj:
+        properties:
+          zf6uekaeoez1d8g8:
+            value:
+              - title: <%= slides.0.title %>
+                description: <%= slides.0.description %>
+                image: <%= slides.0.image %>
+                code:
+                  filename: <%= slides.0.codeFilename %>
+                  content: <%= slides.0.codeContent %>
+              - title: <%= slides.1.title %>
+                description: <%= slides.1.description %>
+                code:
+                  content: <%= slides.1.codeContent %>
+                  filename: <%= slides.1.codeFilename %>
+                image: <%= slides.1.image %>
+              - title: <%= slides.2.title %>
+                description: <%= slides.2.description %>
+                code:
+                  filename: <%= slides.2.codeFilename %>
+                  content: <%= slides.2.codeContent %>
+                image: <%= slides.2.image %>
+              - title: <%= slides.3.title %>
+                description: <%= slides.3.description %>
+                code:
+                  filename: <%= slides.3.codeFilename %>
+                  content: <%= slides.3.codeContent %>
+                image: <%= slides.3.image %>
+              - image: <%= slides.4.image %>
+                title: <%= slides.4.title %>
+                description: <%= slides.4.description %>
+                code:
+                  filename: <%= slides.4.codeFilename %>
+                  content: <%= slides.4.codeContent %>
+              - image: <%= slides.5.image %>
+                title: <%= slides.5.title %>
+                description: <%= slides.5.description %>
+                code:
+                  filename: <%= slides.5.codeFilename %>
+                  content: <%= slides.5.codeContent %>
+  - id: n2pwv4sm1exp2rjh
+    name: Blog List
+    summary: >-
+      Structure (top → bottom)
+
+      - Title (`{{blogTitle}}`) and optional subtitle (`{{blogDescription}}`).
+
+      - CTA (`{{blogMoreButtonText}}`)
+
+      - Dynamic list of blog cards fetched from `{{blogUrl}}`.
+         -  Optional blog badge (`{{blogLabel}}`).
+
+      Use when
+
+      - The site’s rules/design system explicitly define a “Blog List/Feed”
+      component or section type.
+
+      - Both `{{blogTitle}}` and `{{blogUrl}}` are present and non-empty.
+
+      - The page needs a dynamic or regularly updated list of posts, displayed
+      as cards or rows.
+
+
+      Constraints
+
+      - Component scope: use only for a Blog List/Feed component as defined by
+      the site; do not apply to generic card lists or non-blog feeds.
+
+      - Data source: `blogUrl` is required and must resolve to a valid feed or
+      list endpoint; on failure, render a visible error state (no blank areas).
+
+      - Copy length:
+        - Title ≤ 40 characters
+        - Description ≤ 140 characters per paragraph, max 2 paragraphs
+    fieldCombinations:
+      - blogDescription
+      - blogLabel
+      - blogMoreButtonText
+      - blogTitle
+      - blogUrl
+    section:
+      id: qxoubrqp4ae4cduu
+      name: Blog List
+      component: layout-block
+      sections:
+        sifoaru1nu9wzk7w:
+          id: sifoaru1nu9wzk7w
+          name: RichText
+          component: custom-component
+          config:
+            componentId: xoHu0J44322kDYc-
+        ek5tlt8vjqviek2x:
+          id: ek5tlt8vjqviek2x
+          name: Discuss Kit Blog List
+          component: custom-component
+          config:
+            componentId: bKJH63vdZlE8pQrX
+      sectionIds:
+        - sifoaru1nu9wzk7w
+        - ek5tlt8vjqviek2x
+      config:
+        gridSettings:
+          desktop:
+            sifoaru1nu9wzk7w:
+              x: 0
+              y: 0
+              w: 12
+              h: 1
+            ek5tlt8vjqviek2x:
+              x: 0
+              y: 1
+              w: 12
+              h: 1
+        gap: normal
+    dataSource:
+      qxoubrqp4ae4cduu: {}
+      sifoaru1nu9wzk7w:
+        properties:
+          gs1rn5jmxfvpxptx:
+            value:
+              text: <%= blogTitle %>
+              style:
+                variant: h1
+          9ajrz12ik7esfk1z:
+            value:
+              list:
+                - id: item-1762740848188-uk7o9bhs1
+                  type: text
+                  text: <%= blogDescription %>
+                  style:
+                    color: ""
+                    fontSize: 16px
+                    variant: body1
+          v5utpm7bu9yvdpnq:
+            value: flex-start
+          kyg0hdy5uqq4gc1o:
+            value: flex-start
+      ek5tlt8vjqviek2x:
+        properties:
+          gs1rn5jmxfvpxptx:
+            value: ""
+          9ajrz12ik7esfk1z:
+            value: ""
+          yi1oj4rq1eziup1d:
+            value: <%= blogMoreButtonText %>
+          gpy89bsxc6ovvlsp:
+            value: <%= blogUrl %>
+          1j34jdhdptp2xm5e:
+            value: <%= blogLabel %>
+  - id: 2rral3c9u5hg1r56
+    name: ArcBlock Architect Hero
+    summary: >-
+      Structure (top → bottom)
+
+      - Background image with gradient overlay
+
+      - Main title (`architectTitle`) and short description
+      (`architectDescription`)
+
+      - Stacked architecture groups (`architectList` and `architectItemDetail`)
+
+
+      Use when
+
+      - The site’s structure explicitly defines an **ArcBlock Architect Hero**
+      component.
+
+      - Only use when both `architectTitle` and `architectList` are present and
+      non-empty.
+
+
+      Constraints
+
+      - Component scope: strictly limited to **ArcBlock Architect Hero**; do not
+      use for generic product grids or unrelated architectures.
+    fieldCombinations:
+      - architectDescription
+      - architectList
+      - architectTitle
+    section:
+      id: oyp28n2zp6caz3ht
+      name: ArcBlock Architect Hero
+      component: layout-block
+      sections:
+        l2ehwesohfconz9z:
+          id: l2ehwesohfconz9z
+          name: ArcblockArchitect
+          component: custom-component
+          config:
+            componentId: xoHu0JPjPs1kDYc-
+      sectionIds:
+        - l2ehwesohfconz9z
+      config:
+        gridSettings:
+          desktop:
+            l2ehwesohfconz9z:
+              x: 0
+              y: 0
+              w: 12
+              h: 1
+    dataSource:
+      oyp28n2zp6caz3ht: {}
+      l2ehwesohfconz9z:
+        properties:
+          13qrfs2zqzmaxuvm:
+            value: <%= architectList %>
+          gs1rn5jmxfvpxptx:
+            value:
+              text: <%= architectTitle %>
+              style: {}
+          9ajrz12ik7esfk1z:
+            value:
+              list:
+                - id: item-1762741037544-nh3nqdisw
+                  type: text
+                  text: <%= architectDescription %>
+                  style:
+                    color: ""
+                    fontSize: 16px
+                    variant: body1

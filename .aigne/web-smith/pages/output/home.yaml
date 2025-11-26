@@ -1,0 +1,3244 @@
+id: 616571b7c79a8472
+createdAt: 2025-11-25T10:30:37.003Z
+updatedAt: 2025-11-25T11:32:21.095Z
+publishedAt: 2025-11-25T11:34:52.700Z
+isPublic: true
+locales:
+  en:
+    backgroundColor: ""
+    style:
+      maxWidth: custom:1600px
+      paddingY: small
+      paddingX: small
+    title: The Wellness Alliance | Tools, Certification & Community for Wellness
+      Professionals
+    description: Join The Wellness Alliance to access expert resources, CWP
+      certification, and a vibrant community. Empowering wellness professionals
+      to achieve their full potential.
+    image: mediakit://wellness-alliance-hero-professionals.jpg
+    header:
+      sticky: true
+  zh:
+    backgroundColor: ""
+    style:
+      maxWidth: custom:1600px
+      paddingY: small
+      paddingX: small
+    title: The Wellness Alliance | 面向健康专业人士的工具、认证和社区
+    description: 加入 The Wellness Alliance，获取专家资源、CWP 认证和充满活力的社区。助力健康专业人士充分发挥潜能。
+    image: mediakit://wellness-alliance-hero-professionals.jpg
+    header:
+      sticky: true
+sections:
+  854bfb805386a07f:
+    id: 854bfb805386a07f
+    name: Spilt Hero With Bg Color
+    component: layout-block
+    sections:
+      3bcc556fd887591b:
+        id: 3bcc556fd887591b
+        name: Text
+        component: layout-block
+        sections:
+          541bda4409653ae9:
+            id: 541bda4409653ae9
+            name: Title
+            component: custom-component
+            config:
+              useCache: true
+              componentId: xoHu0J44322kDYc-
+            sectionIds: []
+          48124bac0ed15609:
+            id: 48124bac0ed15609
+            name: Description
+            component: custom-component
+            config:
+              useCache: true
+              componentId: xoHu0J44322kDYc-
+            sectionIds: []
+          a3e1209e65d5a343:
+            id: a3e1209e65d5a343
+            name: Action
+            component: custom-component
+            config:
+              useCache: true
+              componentId: a44r0SiGV9AFn2Fj
+            sectionIds: []
+        sectionIds:
+          - 541bda4409653ae9
+          - 48124bac0ed15609
+          - a3e1209e65d5a343
+        config:
+          gridSettings:
+            desktop:
+              a3e1209e65d5a343:
+                x: 0
+                y: 2
+                w: 12
+                h: 1
+              541bda4409653ae9:
+                x: 0
+                y: 0
+                w: 12
+                h: 1
+              48124bac0ed15609:
+                x: 0
+                y: 1
+                w: 12
+                h: 1
+          gap: normal
+      2443fb919d702cee:
+        id: 2443fb919d702cee
+        name: Image
+        component: layout-block
+        sections:
+          55eb56d24d11ebfb:
+            id: 55eb56d24d11ebfb
+            name: Media
+            component: custom-component
+            config:
+              useCache: true
+              componentId: xoHu0JPjPs122kaaa-
+            sectionIds: []
+        sectionIds:
+          - 55eb56d24d11ebfb
+        config:
+          gridSettings:
+            desktop:
+              55eb56d24d11ebfb:
+                x: 0
+                y: 0
+                w: 12
+                h: 1
+          borderRadius: medium
+    sectionIds:
+      - 3bcc556fd887591b
+      - 2443fb919d702cee
+    config:
+      gap: large
+      paddingY: large
+      gridSettings:
+        desktop:
+          3bcc556fd887591b:
+            x: 0
+            y: 0
+            w: 7
+            h: 1
+          2443fb919d702cee:
+            x: 7
+            y: 0
+            w: 5
+            h: 1
+      background: auto
+      backgroundFullWidth: true
+  06873661419fb6b7:
+    id: 06873661419fb6b7
+    name: Feature Grid (3x2)
+    component: layout-block
+    sections:
+      0e53c200249a679e:
+        id: 0e53c200249a679e
+        name: Title
+        component: layout-block
+        sections:
+          e1b8f20d225b1077:
+            id: e1b8f20d225b1077
+            name: RichText
+            component: custom-component
+            config:
+              useCache: true
+              componentId: xoHu0J44322kDYc-
+            sectionIds: []
+        sectionIds:
+          - e1b8f20d225b1077
+        config:
+          gridSettings:
+            desktop:
+              e1b8f20d225b1077:
+                x: 0
+                y: 0
+                w: 12
+                h: 1
+                id: e1b8f20d225b1077
+      ef84650e5c16cb1d:
+        id: ef84650e5c16cb1d
+        name: Cards
+        component: layout-block
+        sections:
+          6eec81b406469947:
+            id: 6eec81b406469947
+            name: Cards-1
+            component: layout-block
+            sections:
+              c4849689606464df:
+                id: c4849689606464df
+                name: Media
+                component: custom-component
+                config:
+                  useCache: true
+                  componentId: YwuDiIbyyF5vfGpt
+                sectionIds: []
+              6fc4c672a8211c68:
+                id: 6fc4c672a8211c68
+                name: RichText
+                component: custom-component
+                config:
+                  useCache: true
+                  componentId: xoHu0J44322kDYc-
+                sectionIds: []
+            sectionIds:
+              - c4849689606464df
+              - 6fc4c672a8211c68
+            config:
+              gridSettings:
+                desktop:
+                  c4849689606464df:
+                    x: 0
+                    y: 0
+                    w: 12
+                    h: 1
+                  6fc4c672a8211c68:
+                    x: 0
+                    y: 1
+                    w: 12
+                    h: 1
+              gap: normal
+              paddingX: custom:32px
+              paddingY: custom:32px
+              borderRadius: medium
+              border: solid
+              background: grey25
+          d8181f26a06e2dc1:
+            id: d8181f26a06e2dc1
+            name: Cards-2
+            component: layout-block
+            sections:
+              4b5b61a42b70fa36:
+                id: 4b5b61a42b70fa36
+                name: Media
+                component: custom-component
+                config:
+                  useCache: true
+                  componentId: YwuDiIbyyF5vfGpt
+                sectionIds: []
+              6b5d6d055bb7b4c7:
+                id: 6b5d6d055bb7b4c7
+                name: RichText
+                component: custom-component
+                config:
+                  useCache: true
+                  componentId: xoHu0J44322kDYc-
+                sectionIds: []
+            sectionIds:
+              - 4b5b61a42b70fa36
+              - 6b5d6d055bb7b4c7
+            config:
+              gridSettings:
+                desktop:
+                  4b5b61a42b70fa36:
+                    x: 0
+                    y: 0
+                    w: 12
+                    h: 1
+                  6b5d6d055bb7b4c7:
+                    x: 0
+                    y: 1
+                    w: 12
+                    h: 1
+              gap: normal
+              paddingX: custom:32px
+              paddingY: custom:32px
+              borderRadius: medium
+              border: solid
+              background: grey25
+          a7de36146b8fbf8a:
+            id: a7de36146b8fbf8a
+            name: Cards-3
+            component: layout-block
+            sections:
+              b4d5955e36aa7b9e:
+                id: b4d5955e36aa7b9e
+                name: Media
+                component: custom-component
+                config:
+                  useCache: true
+                  componentId: YwuDiIbyyF5vfGpt
+                sectionIds: []
+              f53a4a6d392eae1b:
+                id: f53a4a6d392eae1b
+                name: RichText
+                component: custom-component
+                config:
+                  useCache: true
+                  componentId: xoHu0J44322kDYc-
+                sectionIds: []
+            sectionIds:
+              - b4d5955e36aa7b9e
+              - f53a4a6d392eae1b
+            config:
+              gridSettings:
+                desktop:
+                  b4d5955e36aa7b9e:
+                    x: 0
+                    y: 0
+                    w: 12
+                    h: 1
+                  f53a4a6d392eae1b:
+                    x: 0
+                    y: 1
+                    w: 12
+                    h: 1
+              gap: normal
+              paddingX: custom:32px
+              paddingY: custom:32px
+              borderRadius: medium
+              border: solid
+              background: grey25
+          9681a5e0cb27099c:
+            id: 9681a5e0cb27099c
+            name: Cards-4
+            component: layout-block
+            sections:
+              f641e3ae9cffd4df:
+                id: f641e3ae9cffd4df
+                name: Media
+                component: custom-component
+                config:
+                  useCache: true
+                  componentId: YwuDiIbyyF5vfGpt
+                sectionIds: []
+              cd158f2fde53464f:
+                id: cd158f2fde53464f
+                name: RichText
+                component: custom-component
+                config:
+                  useCache: true
+                  componentId: xoHu0J44322kDYc-
+                sectionIds: []
+            sectionIds:
+              - f641e3ae9cffd4df
+              - cd158f2fde53464f
+            config:
+              gridSettings:
+                desktop:
+                  f641e3ae9cffd4df:
+                    x: 0
+                    y: 0
+                    w: 12
+                    h: 1
+                  cd158f2fde53464f:
+                    x: 0
+                    y: 1
+                    w: 12
+                    h: 1
+              gap: normal
+              paddingX: custom:32px
+              paddingY: custom:32px
+              borderRadius: medium
+              border: solid
+              background: grey25
+          050ab258860d7ea5:
+            id: 050ab258860d7ea5
+            name: Cards-5
+            component: layout-block
+            sections:
+              2de35b3afbf6d3c4:
+                id: 2de35b3afbf6d3c4
+                name: Media
+                component: custom-component
+                config:
+                  useCache: true
+                  componentId: YwuDiIbyyF5vfGpt
+                sectionIds: []
+              99dfa4fb51432ce7:
+                id: 99dfa4fb51432ce7
+                name: RichText
+                component: custom-component
+                config:
+                  useCache: true
+                  componentId: xoHu0J44322kDYc-
+                sectionIds: []
+            sectionIds:
+              - 2de35b3afbf6d3c4
+              - 99dfa4fb51432ce7
+            config:
+              gridSettings:
+                desktop:
+                  2de35b3afbf6d3c4:
+                    x: 0
+                    y: 0
+                    w: 12
+                    h: 1
+                  99dfa4fb51432ce7:
+                    x: 0
+                    y: 1
+                    w: 12
+                    h: 1
+              gap: normal
+              paddingX: custom:32px
+              paddingY: custom:32px
+              borderRadius: medium
+              border: solid
+              background: grey25
+          3e7d43ce2c67358e:
+            id: 3e7d43ce2c67358e
+            name: Cards-6
+            component: layout-block
+            sections:
+              bb242336c3e39411:
+                id: bb242336c3e39411
+                name: Media
+                component: custom-component
+                config:
+                  useCache: true
+                  componentId: YwuDiIbyyF5vfGpt
+                sectionIds: []
+              1917f56a3912147d:
+                id: 1917f56a3912147d
+                name: RichText
+                component: custom-component
+                config:
+                  useCache: true
+                  componentId: xoHu0J44322kDYc-
+                sectionIds: []
+            sectionIds:
+              - bb242336c3e39411
+              - 1917f56a3912147d
+            config:
+              gridSettings:
+                desktop:
+                  bb242336c3e39411:
+                    x: 0
+                    y: 0
+                    w: 12
+                    h: 1
+                  1917f56a3912147d:
+                    x: 0
+                    y: 1
+                    w: 12
+                    h: 1
+              gap: normal
+              paddingX: custom:32px
+              paddingY: custom:32px
+              borderRadius: medium
+              border: solid
+              background: grey25
+        sectionIds:
+          - 6eec81b406469947
+          - d8181f26a06e2dc1
+          - a7de36146b8fbf8a
+          - 9681a5e0cb27099c
+          - 050ab258860d7ea5
+          - 3e7d43ce2c67358e
+        config:
+          gridSettings:
+            desktop:
+              6eec81b406469947:
+                x: 0
+                y: 0
+                w: 4
+                h: 1
+              d8181f26a06e2dc1:
+                x: 4
+                y: 0
+                w: 4
+                h: 1
+              a7de36146b8fbf8a:
+                x: 8
+                y: 0
+                w: 4
+                h: 1
+              9681a5e0cb27099c:
+                x: 0
+                y: 1
+                w: 4
+                h: 1
+              050ab258860d7ea5:
+                x: 4
+                y: 1
+                w: 4
+                h: 1
+              3e7d43ce2c67358e:
+                x: 8
+                y: 1
+                w: 4
+                h: 1
+          gap: small
+          paddingX: none
+          paddingY: none
+    sectionIds:
+      - 0e53c200249a679e
+      - ef84650e5c16cb1d
+    config:
+      gap: large
+      paddingY: large
+      gridSettings:
+        desktop:
+          0e53c200249a679e:
+            x: 0
+            y: 0
+            w: 12
+            h: 1
+          ef84650e5c16cb1d:
+            x: 0
+            y: 1
+            w: 12
+            h: 1
+  927718d33df8c633:
+    id: 927718d33df8c633
+    name: Feature Left Image
+    component: layout-block
+    sections:
+      25f933c2db7de767:
+        id: 25f933c2db7de767
+        name: CTA
+        component: layout-block
+        sections:
+          bd1dfd3e8c5e3340:
+            id: bd1dfd3e8c5e3340
+            name: Title
+            component: custom-component
+            config:
+              useCache: true
+              componentId: xoHu0J44322kDYc-
+            sectionIds: []
+          0b3faea28cf60418:
+            id: 0b3faea28cf60418
+            name: DescriptionList
+            component: layout-block
+            sections:
+              ca905cacc7db5b87:
+                id: ca905cacc7db5b87
+                name: DescriptionList-1
+                component: layout-block
+                sections:
+                  7202375dc6a33691:
+                    id: 7202375dc6a33691
+                    name: icon
+                    component: layout-block
+                    sections:
+                      e02d5c5e7eff0323:
+                        id: e02d5c5e7eff0323
+                        name: Media
+                        component: custom-component
+                        config:
+                          useCache: true
+                          componentId: YwuDiIbyyF5vfGpt
+                        sectionIds: []
+                    sectionIds:
+                      - e02d5c5e7eff0323
+                    config:
+                      gridSettings:
+                        desktop:
+                          e02d5c5e7eff0323:
+                            x: 0
+                            y: 0
+                            w: 12
+                            h: 1
+                      alignContent: center
+                      paddingY: custom:6px
+                  f4a0969521032226:
+                    id: f4a0969521032226
+                    name: RichText
+                    component: custom-component
+                    config:
+                      useCache: true
+                      componentId: xoHu0J44322kDYc-
+                    sectionIds: []
+                sectionIds:
+                  - 7202375dc6a33691
+                  - f4a0969521032226
+                config:
+                  gridSettings:
+                    desktop:
+                      7202375dc6a33691:
+                        x: 0
+                        y: 0
+                        w: 1
+                        h: 1
+                      f4a0969521032226:
+                        x: 1
+                        y: 0
+                        w: 11
+                        h: 1
+                    mobile:
+                      j42un4wsf1gp3evy:
+                        x: 0
+                        y: 0
+                        w: 1
+                        h: 1
+                        id: j42un4wsf1gp3evy
+                      7202375dc6a33691:
+                        id: 7202375dc6a33691
+                      f4a0969521032226:
+                        x: 1
+                        y: 0
+                        w: 11
+                        h: 1
+                        id: f4a0969521032226
+                  alignContent: start
+                  layoutMode: stack
+                  stackDirection: row
+                  stackItems:
+                    7202375dc6a33691:
+                      flex: fixed
+                      width: 36px
+              b6988710320ae0cf:
+                id: b6988710320ae0cf
+                name: DescriptionList-2
+                component: layout-block
+                sections:
+                  052547bc983ec3b2:
+                    id: 052547bc983ec3b2
+                    name: icon
+                    component: layout-block
+                    sections:
+                      bf2b4b3da2ae9dc3:
+                        id: bf2b4b3da2ae9dc3
+                        name: Media
+                        component: custom-component
+                        config:
+                          useCache: true
+                          componentId: YwuDiIbyyF5vfGpt
+                        sectionIds: []
+                    sectionIds:
+                      - bf2b4b3da2ae9dc3
+                    config:
+                      gridSettings:
+                        desktop:
+                          bf2b4b3da2ae9dc3:
+                            x: 0
+                            y: 0
+                            w: 12
+                            h: 1
+                      alignContent: center
+                      paddingY: custom:6px
+                  97fb189587488902:
+                    id: 97fb189587488902
+                    name: RichText
+                    component: custom-component
+                    config:
+                      useCache: true
+                      componentId: xoHu0J44322kDYc-
+                    sectionIds: []
+                sectionIds:
+                  - 052547bc983ec3b2
+                  - 97fb189587488902
+                config:
+                  gridSettings:
+                    desktop:
+                      052547bc983ec3b2:
+                        x: 0
+                        y: 0
+                        w: 1
+                        h: 1
+                      97fb189587488902:
+                        x: 1
+                        y: 0
+                        w: 11
+                        h: 1
+                    mobile:
+                      j42un4wsf1gp3evy:
+                        x: 0
+                        y: 0
+                        w: 1
+                        h: 1
+                        id: j42un4wsf1gp3evy
+                      052547bc983ec3b2:
+                        id: 052547bc983ec3b2
+                      97fb189587488902:
+                        x: 1
+                        y: 0
+                        w: 11
+                        h: 1
+                        id: 97fb189587488902
+                  alignContent: start
+                  layoutMode: stack
+                  stackDirection: row
+                  stackItems:
+                    052547bc983ec3b2:
+                      flex: fixed
+                      width: 36px
+              0896ce15dbf5a4ec:
+                id: 0896ce15dbf5a4ec
+                name: DescriptionList-3
+                component: layout-block
+                sections:
+                  5eb2189f429c9248:
+                    id: 5eb2189f429c9248
+                    name: icon
+                    component: layout-block
+                    sections:
+                      5ab1285fca9cd114:
+                        id: 5ab1285fca9cd114
+                        name: Media
+                        component: custom-component
+                        config:
+                          useCache: true
+                          componentId: YwuDiIbyyF5vfGpt
+                        sectionIds: []
+                    sectionIds:
+                      - 5ab1285fca9cd114
+                    config:
+                      gridSettings:
+                        desktop:
+                          5ab1285fca9cd114:
+                            x: 0
+                            y: 0
+                            w: 12
+                            h: 1
+                      alignContent: center
+                      paddingY: custom:6px
+                  e9ac76b3fe001f7a:
+                    id: e9ac76b3fe001f7a
+                    name: RichText
+                    component: custom-component
+                    config:
+                      useCache: true
+                      componentId: xoHu0J44322kDYc-
+                    sectionIds: []
+                sectionIds:
+                  - 5eb2189f429c9248
+                  - e9ac76b3fe001f7a
+                config:
+                  gridSettings:
+                    desktop:
+                      5eb2189f429c9248:
+                        x: 0
+                        y: 0
+                        w: 1
+                        h: 1
+                      e9ac76b3fe001f7a:
+                        x: 1
+                        y: 0
+                        w: 11
+                        h: 1
+                    mobile:
+                      j42un4wsf1gp3evy:
+                        x: 0
+                        y: 0
+                        w: 1
+                        h: 1
+                        id: j42un4wsf1gp3evy
+                      5eb2189f429c9248:
+                        id: 5eb2189f429c9248
+                      e9ac76b3fe001f7a:
+                        x: 1
+                        y: 0
+                        w: 11
+                        h: 1
+                        id: e9ac76b3fe001f7a
+                  alignContent: start
+                  layoutMode: stack
+                  stackDirection: row
+                  stackItems:
+                    5eb2189f429c9248:
+                      flex: fixed
+                      width: 36px
+            sectionIds:
+              - ca905cacc7db5b87
+              - b6988710320ae0cf
+              - 0896ce15dbf5a4ec
+            config:
+              gridSettings:
+                desktop:
+                  ca905cacc7db5b87:
+                    x: 0
+                    y: 0
+                    w: 12
+                    h: 1
+                  b6988710320ae0cf:
+                    x: 0
+                    y: 1
+                    w: 12
+                    h: 1
+                  0896ce15dbf5a4ec:
+                    x: 0
+                    y: 2
+                    w: 12
+                    h: 1
+              gap: small
+          9a717b3e590e47e2:
+            id: 9a717b3e590e47e2
+            name: Action
+            component: custom-component
+            config:
+              useCache: true
+              componentId: a44r0SiGV9AFn2Fj
+            sectionIds: []
+        sectionIds:
+          - bd1dfd3e8c5e3340
+          - 0b3faea28cf60418
+          - 9a717b3e590e47e2
+        config:
+          gridSettings:
+            desktop:
+              bd1dfd3e8c5e3340:
+                x: 0
+                y: 0
+                w: 12
+                h: 1
+              9a717b3e590e47e2:
+                x: 0
+                y: 2
+                w: 12
+                h: 1
+              0b3faea28cf60418:
+                x: 0
+                y: 1
+                w: 12
+                h: 1
+          paddingY: none
+          gap: normal
+          maxWidth: full
+      94cdeb73cc33f88c:
+        id: 94cdeb73cc33f88c
+        name: Image
+        component: layout-block
+        sections:
+          63debc722ac8f532:
+            id: 63debc722ac8f532
+            name: Media
+            component: custom-component
+            config:
+              useCache: true
+              componentId: xoHu0JPjPs122kaaa-
+            sectionIds: []
+        sectionIds:
+          - 63debc722ac8f532
+        config:
+          borderRadius: medium
+          gridSettings:
+            desktop:
+              63debc722ac8f532:
+                x: 0
+                y: 0
+                w: 12
+                h: 1
+          background: transparent
+    sectionIds:
+      - 25f933c2db7de767
+      - 94cdeb73cc33f88c
+    config:
+      gridSettings:
+        desktop:
+          25f933c2db7de767:
+            x: 6
+            y: 0
+            w: 6
+            h: 1
+          94cdeb73cc33f88c:
+            x: 0
+            y: 0
+            w: 6
+            h: 1
+      paddingX: none
+      paddingY: large
+      maxWidth: full
+      gap: large
+  842c26e3118f2d81:
+    id: 842c26e3118f2d81
+    name: Feature Right Image
+    component: layout-block
+    sections:
+      abfe0374a7bb2e8a:
+        id: abfe0374a7bb2e8a
+        name: CTA
+        component: layout-block
+        sections:
+          9055c0a825aa22d7:
+            id: 9055c0a825aa22d7
+            name: Title
+            component: custom-component
+            config:
+              useCache: true
+              componentId: xoHu0J44322kDYc-
+            sectionIds: []
+          803251ad7e9aa04a:
+            id: 803251ad7e9aa04a
+            name: DescriptionList
+            component: layout-block
+            sections:
+              b9e54af39a18c776:
+                id: b9e54af39a18c776
+                name: DescriptionList-1
+                component: layout-block
+                sections:
+                  dcb8f675a57190b4:
+                    id: dcb8f675a57190b4
+                    name: icon
+                    component: layout-block
+                    sections:
+                      22c2f966923127d3:
+                        id: 22c2f966923127d3
+                        name: Media
+                        component: custom-component
+                        config:
+                          useCache: true
+                          componentId: YwuDiIbyyF5vfGpt
+                        sectionIds: []
+                    sectionIds:
+                      - 22c2f966923127d3
+                    config:
+                      gridSettings:
+                        desktop:
+                          22c2f966923127d3:
+                            x: 0
+                            y: 0
+                            w: 12
+                            h: 1
+                      alignContent: center
+                      paddingY: custom:6px
+                  7c07f5efe76ad361:
+                    id: 7c07f5efe76ad361
+                    name: RichText
+                    component: custom-component
+                    config:
+                      useCache: true
+                      componentId: xoHu0J44322kDYc-
+                    sectionIds: []
+                sectionIds:
+                  - dcb8f675a57190b4
+                  - 7c07f5efe76ad361
+                config:
+                  gridSettings:
+                    desktop:
+                      dcb8f675a57190b4:
+                        x: 0
+                        y: 0
+                        w: 1
+                        h: 1
+                      7c07f5efe76ad361:
+                        x: 1
+                        y: 0
+                        w: 11
+                        h: 1
+                    mobile:
+                      j42un4wsf1gp3evy:
+                        x: 0
+                        y: 0
+                        w: 1
+                        h: 1
+                        id: j42un4wsf1gp3evy
+                      dcb8f675a57190b4:
+                        id: dcb8f675a57190b4
+                      7c07f5efe76ad361:
+                        x: 1
+                        y: 0
+                        w: 11
+                        h: 1
+                        id: 7c07f5efe76ad361
+                  alignContent: start
+                  layoutMode: stack
+                  stackDirection: row
+                  stackItems:
+                    dcb8f675a57190b4:
+                      flex: fixed
+                      width: 36px
+              21ea5b3782361ccc:
+                id: 21ea5b3782361ccc
+                name: DescriptionList-2
+                component: layout-block
+                sections:
+                  238079154bdc0c19:
+                    id: 238079154bdc0c19
+                    name: icon
+                    component: layout-block
+                    sections:
+                      191fb77b1564018c:
+                        id: 191fb77b1564018c
+                        name: Media
+                        component: custom-component
+                        config:
+                          useCache: true
+                          componentId: YwuDiIbyyF5vfGpt
+                        sectionIds: []
+                    sectionIds:
+                      - 191fb77b1564018c
+                    config:
+                      gridSettings:
+                        desktop:
+                          191fb77b1564018c:
+                            x: 0
+                            y: 0
+                            w: 12
+                            h: 1
+                      alignContent: center
+                      paddingY: custom:6px
+                  ffdc95112b8c1655:
+                    id: ffdc95112b8c1655
+                    name: RichText
+                    component: custom-component
+                    config:
+                      useCache: true
+                      componentId: xoHu0J44322kDYc-
+                    sectionIds: []
+                sectionIds:
+                  - 238079154bdc0c19
+                  - ffdc95112b8c1655
+                config:
+                  gridSettings:
+                    desktop:
+                      238079154bdc0c19:
+                        x: 0
+                        y: 0
+                        w: 1
+                        h: 1
+                      ffdc95112b8c1655:
+                        x: 1
+                        y: 0
+                        w: 11
+                        h: 1
+                    mobile:
+                      j42un4wsf1gp3evy:
+                        x: 0
+                        y: 0
+                        w: 1
+                        h: 1
+                        id: j42un4wsf1gp3evy
+                      238079154bdc0c19:
+                        id: 238079154bdc0c19
+                      ffdc95112b8c1655:
+                        x: 1
+                        y: 0
+                        w: 11
+                        h: 1
+                        id: ffdc95112b8c1655
+                  alignContent: start
+                  layoutMode: stack
+                  stackDirection: row
+                  stackItems:
+                    238079154bdc0c19:
+                      flex: fixed
+                      width: 36px
+              c16516d12d10c516:
+                id: c16516d12d10c516
+                name: DescriptionList-3
+                component: layout-block
+                sections:
+                  985a186220a874b7:
+                    id: 985a186220a874b7
+                    name: icon
+                    component: layout-block
+                    sections:
+                      c1cee0a3293ef7e4:
+                        id: c1cee0a3293ef7e4
+                        name: Media
+                        component: custom-component
+                        config:
+                          useCache: true
+                          componentId: YwuDiIbyyF5vfGpt
+                        sectionIds: []
+                    sectionIds:
+                      - c1cee0a3293ef7e4
+                    config:
+                      gridSettings:
+                        desktop:
+                          c1cee0a3293ef7e4:
+                            x: 0
+                            y: 0
+                            w: 12
+                            h: 1
+                      alignContent: center
+                      paddingY: custom:6px
+                  948ebb044a2d5380:
+                    id: 948ebb044a2d5380
+                    name: RichText
+                    component: custom-component
+                    config:
+                      useCache: true
+                      componentId: xoHu0J44322kDYc-
+                    sectionIds: []
+                sectionIds:
+                  - 985a186220a874b7
+                  - 948ebb044a2d5380
+                config:
+                  gridSettings:
+                    desktop:
+                      985a186220a874b7:
+                        x: 0
+                        y: 0
+                        w: 1
+                        h: 1
+                      948ebb044a2d5380:
+                        x: 1
+                        y: 0
+                        w: 11
+                        h: 1
+                    mobile:
+                      j42un4wsf1gp3evy:
+                        x: 0
+                        y: 0
+                        w: 1
+                        h: 1
+                        id: j42un4wsf1gp3evy
+                      985a186220a874b7:
+                        id: 985a186220a874b7
+                      948ebb044a2d5380:
+                        x: 1
+                        y: 0
+                        w: 11
+                        h: 1
+                        id: 948ebb044a2d5380
+                  alignContent: start
+                  layoutMode: stack
+                  stackDirection: row
+                  stackItems:
+                    985a186220a874b7:
+                      flex: fixed
+                      width: 36px
+            sectionIds:
+              - b9e54af39a18c776
+              - 21ea5b3782361ccc
+              - c16516d12d10c516
+            config:
+              gridSettings:
+                desktop:
+                  b9e54af39a18c776:
+                    x: 0
+                    y: 0
+                    w: 12
+                    h: 1
+                  21ea5b3782361ccc:
+                    x: 0
+                    y: 1
+                    w: 12
+                    h: 1
+                  c16516d12d10c516:
+                    x: 0
+                    y: 2
+                    w: 12
+                    h: 1
+              gap: small
+          f0c0aaf97457277e:
+            id: f0c0aaf97457277e
+            name: Action
+            component: custom-component
+            config:
+              useCache: true
+              componentId: a44r0SiGV9AFn2Fj
+            sectionIds: []
+        sectionIds:
+          - 9055c0a825aa22d7
+          - 803251ad7e9aa04a
+          - f0c0aaf97457277e
+        config:
+          gridSettings:
+            desktop:
+              9055c0a825aa22d7:
+                x: 0
+                y: 0
+                w: 12
+                h: 1
+              f0c0aaf97457277e:
+                x: 0
+                y: 2
+                w: 12
+                h: 1
+              nujcvvc8avyid71f:
+                x: 0
+                y: 1
+                w: 12
+                h: 1
+          paddingY: none
+          gap: normal
+          maxWidth: full
+      5f461e7b0e8106ab:
+        id: 5f461e7b0e8106ab
+        name: Image
+        component: layout-block
+        sections:
+          6848d267427fe5ad:
+            id: 6848d267427fe5ad
+            name: Media
+            component: custom-component
+            config:
+              useCache: true
+              componentId: xoHu0JPjPs122kaaa-
+            sectionIds: []
+        sectionIds:
+          - 6848d267427fe5ad
+        config:
+          borderRadius: medium
+          gridSettings:
+            desktop:
+              6848d267427fe5ad:
+                x: 0
+                y: 0
+                w: 12
+                h: 1
+          background: transparent
+    sectionIds:
+      - abfe0374a7bb2e8a
+      - 5f461e7b0e8106ab
+    config:
+      gridSettings:
+        desktop:
+          abfe0374a7bb2e8a:
+            x: 0
+            y: 0
+            w: 6
+            h: 1
+          5f461e7b0e8106ab:
+            x: 6
+            y: 0
+            w: 6
+            h: 1
+      paddingX: none
+      paddingY: large
+      maxWidth: full
+      gap: large
+  0fd74a2ce281587b:
+    id: 0fd74a2ce281587b
+    name: Feature Left Image
+    component: layout-block
+    sections:
+      a53835fabd01179c:
+        id: a53835fabd01179c
+        name: CTA
+        component: layout-block
+        sections:
+          d2b828832bae5a3a:
+            id: d2b828832bae5a3a
+            name: Title
+            component: custom-component
+            config:
+              useCache: true
+              componentId: xoHu0J44322kDYc-
+            sectionIds: []
+          a1489b0b083304f5:
+            id: a1489b0b083304f5
+            name: DescriptionList
+            component: layout-block
+            sections:
+              7b9f049ce0749d71:
+                id: 7b9f049ce0749d71
+                name: DescriptionList-1
+                component: layout-block
+                sections:
+                  ed1518cc31784f98:
+                    id: ed1518cc31784f98
+                    name: icon
+                    component: layout-block
+                    sections:
+                      54180a52446eb607:
+                        id: 54180a52446eb607
+                        name: Media
+                        component: custom-component
+                        config:
+                          useCache: true
+                          componentId: YwuDiIbyyF5vfGpt
+                        sectionIds: []
+                    sectionIds:
+                      - 54180a52446eb607
+                    config:
+                      gridSettings:
+                        desktop:
+                          54180a52446eb607:
+                            x: 0
+                            y: 0
+                            w: 12
+                            h: 1
+                      alignContent: center
+                      paddingY: custom:6px
+                  6c34ab8b19764c10:
+                    id: 6c34ab8b19764c10
+                    name: RichText
+                    component: custom-component
+                    config:
+                      useCache: true
+                      componentId: xoHu0J44322kDYc-
+                    sectionIds: []
+                sectionIds:
+                  - ed1518cc31784f98
+                  - 6c34ab8b19764c10
+                config:
+                  gridSettings:
+                    desktop:
+                      ed1518cc31784f98:
+                        x: 0
+                        y: 0
+                        w: 1
+                        h: 1
+                      6c34ab8b19764c10:
+                        x: 1
+                        y: 0
+                        w: 11
+                        h: 1
+                    mobile:
+                      j42un4wsf1gp3evy:
+                        x: 0
+                        y: 0
+                        w: 1
+                        h: 1
+                        id: j42un4wsf1gp3evy
+                      ed1518cc31784f98:
+                        id: ed1518cc31784f98
+                      6c34ab8b19764c10:
+                        x: 1
+                        y: 0
+                        w: 11
+                        h: 1
+                        id: 6c34ab8b19764c10
+                  alignContent: start
+                  layoutMode: stack
+                  stackDirection: row
+                  stackItems:
+                    ed1518cc31784f98:
+                      flex: fixed
+                      width: 36px
+              07e4a428b1e4e3d1:
+                id: 07e4a428b1e4e3d1
+                name: DescriptionList-2
+                component: layout-block
+                sections:
+                  23689fc1e4c4f502:
+                    id: 23689fc1e4c4f502
+                    name: icon
+                    component: layout-block
+                    sections:
+                      20b7199fff51f74a:
+                        id: 20b7199fff51f74a
+                        name: Media
+                        component: custom-component
+                        config:
+                          useCache: true
+                          componentId: YwuDiIbyyF5vfGpt
+                        sectionIds: []
+                    sectionIds:
+                      - 20b7199fff51f74a
+                    config:
+                      gridSettings:
+                        desktop:
+                          20b7199fff51f74a:
+                            x: 0
+                            y: 0
+                            w: 12
+                            h: 1
+                      alignContent: center
+                      paddingY: custom:6px
+                  f45c7d9f789c56fa:
+                    id: f45c7d9f789c56fa
+                    name: RichText
+                    component: custom-component
+                    config:
+                      useCache: true
+                      componentId: xoHu0J44322kDYc-
+                    sectionIds: []
+                sectionIds:
+                  - 23689fc1e4c4f502
+                  - f45c7d9f789c56fa
+                config:
+                  gridSettings:
+                    desktop:
+                      23689fc1e4c4f502:
+                        x: 0
+                        y: 0
+                        w: 1
+                        h: 1
+                      f45c7d9f789c56fa:
+                        x: 1
+                        y: 0
+                        w: 11
+                        h: 1
+                    mobile:
+                      j42un4wsf1gp3evy:
+                        x: 0
+                        y: 0
+                        w: 1
+                        h: 1
+                        id: j42un4wsf1gp3evy
+                      23689fc1e4c4f502:
+                        id: 23689fc1e4c4f502
+                      f45c7d9f789c56fa:
+                        x: 1
+                        y: 0
+                        w: 11
+                        h: 1
+                        id: f45c7d9f789c56fa
+                  alignContent: start
+                  layoutMode: stack
+                  stackDirection: row
+                  stackItems:
+                    23689fc1e4c4f502:
+                      flex: fixed
+                      width: 36px
+              958fa9521d15baa7:
+                id: 958fa9521d15baa7
+                name: DescriptionList-3
+                component: layout-block
+                sections:
+                  e4a09bda89075c79:
+                    id: e4a09bda89075c79
+                    name: icon
+                    component: layout-block
+                    sections:
+                      4d103407874df037:
+                        id: 4d103407874df037
+                        name: Media
+                        component: custom-component
+                        config:
+                          useCache: true
+                          componentId: YwuDiIbyyF5vfGpt
+                        sectionIds: []
+                    sectionIds:
+                      - 4d103407874df037
+                    config:
+                      gridSettings:
+                        desktop:
+                          4d103407874df037:
+                            x: 0
+                            y: 0
+                            w: 12
+                            h: 1
+                      alignContent: center
+                      paddingY: custom:6px
+                  0d8ad68e8952c217:
+                    id: 0d8ad68e8952c217
+                    name: RichText
+                    component: custom-component
+                    config:
+                      useCache: true
+                      componentId: xoHu0J44322kDYc-
+                    sectionIds: []
+                sectionIds:
+                  - e4a09bda89075c79
+                  - 0d8ad68e8952c217
+                config:
+                  gridSettings:
+                    desktop:
+                      e4a09bda89075c79:
+                        x: 0
+                        y: 0
+                        w: 1
+                        h: 1
+                      0d8ad68e8952c217:
+                        x: 1
+                        y: 0
+                        w: 11
+                        h: 1
+                    mobile:
+                      j42un4wsf1gp3evy:
+                        x: 0
+                        y: 0
+                        w: 1
+                        h: 1
+                        id: j42un4wsf1gp3evy
+                      e4a09bda89075c79:
+                        id: e4a09bda89075c79
+                      0d8ad68e8952c217:
+                        x: 1
+                        y: 0
+                        w: 11
+                        h: 1
+                        id: 0d8ad68e8952c217
+                  alignContent: start
+                  layoutMode: stack
+                  stackDirection: row
+                  stackItems:
+                    e4a09bda89075c79:
+                      flex: fixed
+                      width: 36px
+            sectionIds:
+              - 7b9f049ce0749d71
+              - 07e4a428b1e4e3d1
+              - 958fa9521d15baa7
+            config:
+              gridSettings:
+                desktop:
+                  7b9f049ce0749d71:
+                    x: 0
+                    y: 0
+                    w: 12
+                    h: 1
+                  07e4a428b1e4e3d1:
+                    x: 0
+                    y: 1
+                    w: 12
+                    h: 1
+                  958fa9521d15baa7:
+                    x: 0
+                    y: 2
+                    w: 12
+                    h: 1
+              gap: small
+          b0f972be79e3c6f8:
+            id: b0f972be79e3c6f8
+            name: Action
+            component: custom-component
+            config:
+              useCache: true
+              componentId: a44r0SiGV9AFn2Fj
+            sectionIds: []
+        sectionIds:
+          - d2b828832bae5a3a
+          - a1489b0b083304f5
+          - b0f972be79e3c6f8
+        config:
+          gridSettings:
+            desktop:
+              d2b828832bae5a3a:
+                x: 0
+                y: 0
+                w: 12
+                h: 1
+              b0f972be79e3c6f8:
+                x: 0
+                y: 2
+                w: 12
+                h: 1
+              a1489b0b083304f5:
+                x: 0
+                y: 1
+                w: 12
+                h: 1
+          paddingY: none
+          gap: normal
+          maxWidth: full
+      e4336f53c87785a6:
+        id: e4336f53c87785a6
+        name: Image
+        component: layout-block
+        sections:
+          9263b69f1de398bd:
+            id: 9263b69f1de398bd
+            name: Media
+            component: custom-component
+            config:
+              useCache: true
+              componentId: xoHu0JPjPs122kaaa-
+            sectionIds: []
+        sectionIds:
+          - 9263b69f1de398bd
+        config:
+          borderRadius: medium
+          gridSettings:
+            desktop:
+              9263b69f1de398bd:
+                x: 0
+                y: 0
+                w: 12
+                h: 1
+          background: transparent
+    sectionIds:
+      - a53835fabd01179c
+      - e4336f53c87785a6
+    config:
+      gridSettings:
+        desktop:
+          a53835fabd01179c:
+            x: 6
+            y: 0
+            w: 6
+            h: 1
+          e4336f53c87785a6:
+            x: 0
+            y: 0
+            w: 6
+            h: 1
+      paddingX: none
+      paddingY: large
+      maxWidth: full
+      gap: large
+  e5c54f840920919d:
+    id: e5c54f840920919d
+    name: "CTA "
+    component: layout-block
+    sections:
+      36c893bd271ca7bc:
+        id: 36c893bd271ca7bc
+        name: content
+        component: layout-block
+        sections:
+          "283913268e446188":
+            id: "283913268e446188"
+            name: Description
+            component: custom-component
+            config:
+              useCache: true
+              componentId: xoHu0J44322kDYc-
+            sectionIds: []
+          64d084180f112180:
+            id: 64d084180f112180
+            name: Action
+            component: custom-component
+            config:
+              useCache: true
+              componentId: a44r0SiGV9AFn2Fj
+            sectionIds: []
+        sectionIds:
+          - "283913268e446188"
+          - 64d084180f112180
+        config:
+          paddingY: none
+          gap: large
+          maxWidth: full
+          paddingX: normal
+          gridSettings:
+            desktop:
+              "283913268e446188":
+                x: 0
+                y: 0
+                w: 12
+                h: 1
+              64d084180f112180:
+                x: 0
+                y: 1
+                w: 12
+                h: 1
+          background: transparent
+          borderRadius: small
+    sectionIds:
+      - 36c893bd271ca7bc
+    config:
+      background: grey25
+      paddingY: large
+      borderRadius: medium
+      paddingX: none
+      gridSettings:
+        desktop:
+          36c893bd271ca7bc:
+            x: 0
+            y: 0
+            w: 12
+            h: 1
+      gap: large
+      border: solid
+sectionIds:
+  - 854bfb805386a07f
+  - 06873661419fb6b7
+  - 927718d33df8c633
+  - 842c26e3118f2d81
+  - 0fd74a2ce281587b
+  - e5c54f840920919d
+dataSource:
+  541bda4409653ae9:
+    en:
+      properties:
+        v5utpm7bu9yvdpnq:
+          value: flex-start
+        kyg0hdy5uqq4gc1o:
+          value: flex-start
+        gs1rn5jmxfvpxptx:
+          value:
+            text: Empowering Wellness Professionals, Together!
+            style:
+              fontSize: '{ "xs": 40, "md": 48 }'
+              variant: h1
+    zh:
+      properties:
+        v5utpm7bu9yvdpnq:
+          value: flex-start
+        kyg0hdy5uqq4gc1o:
+          value: flex-start
+        gs1rn5jmxfvpxptx:
+          value:
+            text: 携手为健康专业人士赋能！
+            style:
+              fontSize: '{ "xs": 40, "md": 48 }'
+              variant: h1
+  48124bac0ed15609:
+    en:
+      properties:
+        v5utpm7bu9yvdpnq:
+          value: flex-start
+        kyg0hdy5uqq4gc1o:
+          value: flex-start
+        gs1rn5jmxfvpxptx:
+          value:
+            text: Welcome to The Wellness Alliance
+            style:
+              variant: h3
+        9ajrz12ik7esfk1z:
+          value:
+            list:
+              - id: item-1762479137883-x8lbuyqv9
+                type: text
+                text: Get the essential tools, gold-standard education, and supportive community
+                  you need to make a real impact. Let's champion wellness and
+                  help individuals and workplaces thrive!
+                style:
+                  color: ""
+                  fontSize: '{ "xs": 18, "md": 20}'
+                  variant: body1
+    zh:
+      properties:
+        v5utpm7bu9yvdpnq:
+          value: flex-start
+        kyg0hdy5uqq4gc1o:
+          value: flex-start
+        gs1rn5jmxfvpxptx:
+          value:
+            text: 欢迎来到 The Wellness Alliance
+            style:
+              variant: h3
+        9ajrz12ik7esfk1z:
+          value:
+            list:
+              - id: item-1762479137883-x8lbuyqv9
+                type: text
+                text: 获取您所需的基本工具、黄金标准的教育以及支持性社区，以产生真正的影响力。让我们共同倡导健康，帮助个人和工作场所蓬勃发展！
+                style:
+                  color: ""
+                  fontSize: '{ "xs": 18, "md": 20}'
+                  variant: body1
+  a3e1209e65d5a343:
+    en:
+      properties:
+        v5utpm7bu9yvdpnq:
+          value: flex-start
+        v9979xeclpsbvn0n:
+          value: flex-start
+        b8x4m3n9kp7qtw5r:
+          value:
+            - id: btn-default-1
+              type: link
+              text: Become a Member
+              url: /membership
+              variant: contained
+              size: xlarge
+              target: auto
+              needLogin: false
+            - type: link
+              text: Explore CWP Certification
+              url: /cwp-certification
+              color: "linear-gradient(180.12deg, #B6FFFA -82.67%, #0B71FF 99.89%)"
+              borderColor: primary.main
+              variant: outlined
+              size: xlarge
+              target: auto
+              startIcon: ""
+              endIcon: ""
+              needLogin: false
+              imageUrl: ""
+              imageUrlDark: ""
+              imageHoverAnimation: true
+              id: btn-1762502505551-trhusl31k
+    zh:
+      properties:
+        v5utpm7bu9yvdpnq:
+          value: flex-start
+        v9979xeclpsbvn0n:
+          value: flex-start
+        b8x4m3n9kp7qtw5r:
+          value:
+            - id: btn-default-1
+              type: link
+              text: 成为会员
+              url: /membership
+              variant: contained
+              size: xlarge
+              target: auto
+              needLogin: false
+            - type: link
+              text: 了解 CWP 认证
+              url: /cwp-certification
+              color: "linear-gradient(180.12deg, #B6FFFA -82.67%, #0B71FF 99.89%)"
+              borderColor: primary.main
+              variant: outlined
+              size: xlarge
+              target: auto
+              startIcon: ""
+              endIcon: ""
+              needLogin: false
+              imageUrl: ""
+              imageUrlDark: ""
+              imageHoverAnimation: true
+              id: btn-1762502505551-trhusl31k
+  55eb56d24d11ebfb:
+    en:
+      properties:
+        7m5pz8nefl5j9hqq:
+          value:
+            url: mediakit://wellness-alliance-hero-professionals.jpg
+            mediaKitUrl: mediakit://wellness-alliance-hero-professionals.jpg
+        nch5frsfoap2lw33:
+          value: true
+        jjv0hvr8wrixt1f3:
+          value: 2
+        q9hrdv5nh1pb5ved:
+          value: 600px
+        dxn6zvv5bn6dn3mr:
+          value: contain
+    zh:
+      properties:
+        7m5pz8nefl5j9hqq:
+          value:
+            url: mediakit://wellness-alliance-hero-professionals.jpg
+            mediaKitUrl: mediakit://wellness-alliance-hero-professionals.jpg
+        nch5frsfoap2lw33:
+          value: true
+        jjv0hvr8wrixt1f3:
+          value: 2
+        q9hrdv5nh1pb5ved:
+          value: 600px
+        dxn6zvv5bn6dn3mr:
+          value: contain
+  e1b8f20d225b1077:
+    en:
+      properties:
+        gs1rn5jmxfvpxptx:
+          value:
+            text: Your Membership Superpowers
+            style:
+              fontSize: '{ "xs": 32, "md": 48}'
+              variant: h1
+    zh:
+      properties:
+        gs1rn5jmxfvpxptx:
+          value:
+            text: 您的会员超能力
+            style:
+              fontSize: '{ "xs": 32, "md": 48}'
+              variant: h1
+  c4849689606464df:
+    en:
+      properties:
+        5ek4m0kw9cu0ndns:
+          value: lucide:award
+        529qbwiam7oypw8e:
+          value: 40px
+        gugqsxx3xyveuu8n:
+          value: primary.main
+    zh:
+      properties:
+        5ek4m0kw9cu0ndns:
+          value: lucide:award
+        529qbwiam7oypw8e:
+          value: 40px
+        gugqsxx3xyveuu8n:
+          value: primary.main
+  6fc4c672a8211c68:
+    en:
+      properties:
+        gs1rn5jmxfvpxptx:
+          value:
+            text: 7 Benchmarks Framework
+            style:
+              fontSize: '{ "xs": 24, "md": 24}'
+              variant: h2
+        9ajrz12ik7esfk1z:
+          value:
+            list:
+              - id: item-1762487449312-yhat8nzd9
+                type: text
+                text: Gain exclusive access to our evidence-based framework to build and measure
+                  successful wellness programs.
+                style:
+                  color: ""
+                  fontSize: 18px
+                  variant: body1
+        kyg0hdy5uqq4gc1o:
+          value: flex-start
+        v5utpm7bu9yvdpnq:
+          value: flex-start
+    zh:
+      properties:
+        gs1rn5jmxfvpxptx:
+          value:
+            text: 7 项基准框架
+            style:
+              fontSize: '{ "xs": 24, "md": 24}'
+              variant: h2
+        9ajrz12ik7esfk1z:
+          value:
+            list:
+              - id: item-1762487449312-yhat8nzd9
+                type: text
+                text: 获得我们基于证据的框架的独家访问权限，以构建和衡量成功的健康计划。
+                style:
+                  color: ""
+                  fontSize: 18px
+                  variant: body1
+        kyg0hdy5uqq4gc1o:
+          value: flex-start
+        v5utpm7bu9yvdpnq:
+          value: flex-start
+  4b5b61a42b70fa36:
+    en:
+      properties:
+        5ek4m0kw9cu0ndns:
+          value: lucide:video
+        529qbwiam7oypw8e:
+          value: 40px
+        gugqsxx3xyveuu8n:
+          value: primary.main
+    zh:
+      properties:
+        5ek4m0kw9cu0ndns:
+          value: lucide:video
+        529qbwiam7oypw8e:
+          value: 40px
+        gugqsxx3xyveuu8n:
+          value: primary.main
+  6b5d6d055bb7b4c7:
+    en:
+      properties:
+        gs1rn5jmxfvpxptx:
+          value:
+            text: Live & On-Demand Webinars
+            style:
+              fontSize: '{ "xs": 24, "md": 24}'
+              variant: h2
+        9ajrz12ik7esfk1z:
+          value:
+            list:
+              - id: item-1762487449312-yhat8nzd9
+                type: text
+                text: Tune into expert-led sessions and access a rich library of content
+                  anytime, anywhere. Your learning, your schedule!
+                style:
+                  color: ""
+                  fontSize: 18px
+                  variant: body1
+        kyg0hdy5uqq4gc1o:
+          value: flex-start
+        v5utpm7bu9yvdpnq:
+          value: flex-start
+    zh:
+      properties:
+        gs1rn5jmxfvpxptx:
+          value:
+            text: 直播和点播网络研讨会
+            style:
+              fontSize: '{ "xs": 24, "md": 24}'
+              variant: h2
+        9ajrz12ik7esfk1z:
+          value:
+            list:
+              - id: item-1762487449312-yhat8nzd9
+                type: text
+                text: 收听专家主持的会议，并随时随地访问内容丰富的资料库。您的学习，由您安排！
+                style:
+                  color: ""
+                  fontSize: 18px
+                  variant: body1
+        kyg0hdy5uqq4gc1o:
+          value: flex-start
+        v5utpm7bu9yvdpnq:
+          value: flex-start
+  b4d5955e36aa7b9e:
+    en:
+      properties:
+        5ek4m0kw9cu0ndns:
+          value: lucide:tag
+        529qbwiam7oypw8e:
+          value: 40px
+        gugqsxx3xyveuu8n:
+          value: primary.main
+    zh:
+      properties:
+        5ek4m0kw9cu0ndns:
+          value: lucide:tag
+        529qbwiam7oypw8e:
+          value: 40px
+        gugqsxx3xyveuu8n:
+          value: primary.main
+  f53a4a6d392eae1b:
+    en:
+      properties:
+        gs1rn5jmxfvpxptx:
+          value:
+            text: Exclusive Discounts
+            style:
+              fontSize: '{ "xs": 24, "md": 24}'
+              variant: h2
+        9ajrz12ik7esfk1z:
+          value:
+            list:
+              - id: item-1762487449312-yhat8nzd9
+                type: text
+                text: Enjoy special pricing on certifications, events, and partner services.
+                  Your membership pays for itself!
+                style:
+                  color: ""
+                  fontSize: 18px
+                  variant: body1
+        kyg0hdy5uqq4gc1o:
+          value: flex-start
+        v5utpm7bu9yvdpnq:
+          value: flex-start
+    zh:
+      properties:
+        gs1rn5jmxfvpxptx:
+          value:
+            text: 独家折扣
+            style:
+              fontSize: '{ "xs": 24, "md": 24}'
+              variant: h2
+        9ajrz12ik7esfk1z:
+          value:
+            list:
+              - id: item-1762487449312-yhat8nzd9
+                type: text
+                text: 享受认证、活动和合作伙伴服务的特价优惠。您的会员资格物超所值！
+                style:
+                  color: ""
+                  fontSize: 18px
+                  variant: body1
+        kyg0hdy5uqq4gc1o:
+          value: flex-start
+        v5utpm7bu9yvdpnq:
+          value: flex-start
+  f641e3ae9cffd4df:
+    en:
+      properties:
+        5ek4m0kw9cu0ndns:
+          value: lucide:users
+        529qbwiam7oypw8e:
+          value: 40px
+        gugqsxx3xyveuu8n:
+          value: primary.main
+    zh:
+      properties:
+        5ek4m0kw9cu0ndns:
+          value: lucide:users
+        529qbwiam7oypw8e:
+          value: 40px
+        gugqsxx3xyveuu8n:
+          value: primary.main
+  cd158f2fde53464f:
+    en:
+      properties:
+        gs1rn5jmxfvpxptx:
+          value:
+            text: Professional Community
+            style:
+              fontSize: '{ "xs": 24, "md": 24}'
+              variant: h2
+        9ajrz12ik7esfk1z:
+          value:
+            list:
+              - id: item-1762487449312-yhat8nzd9
+                type: text
+                text: Connect with peers, share ideas, and grow your network in a community that
+                  gets it. You're not alone!
+                style:
+                  color: ""
+                  fontSize: 18px
+                  variant: body1
+        kyg0hdy5uqq4gc1o:
+          value: flex-start
+        v5utpm7bu9yvdpnq:
+          value: flex-start
+    zh:
+      properties:
+        gs1rn5jmxfvpxptx:
+          value:
+            text: 专业社区
+            style:
+              fontSize: '{ "xs": 24, "md": 24}'
+              variant: h2
+        9ajrz12ik7esfk1z:
+          value:
+            list:
+              - id: item-1762487449312-yhat8nzd9
+                type: text
+                text: 在一个懂您的社区中与同行联系、分享想法并扩展您的人脉。您并不孤单！
+                style:
+                  color: ""
+                  fontSize: 18px
+                  variant: body1
+        kyg0hdy5uqq4gc1o:
+          value: flex-start
+        v5utpm7bu9yvdpnq:
+          value: flex-start
+  2de35b3afbf6d3c4:
+    en:
+      properties:
+        5ek4m0kw9cu0ndns:
+          value: lucide:package
+        529qbwiam7oypw8e:
+          value: 40px
+        gugqsxx3xyveuu8n:
+          value: primary.main
+    zh:
+      properties:
+        5ek4m0kw9cu0ndns:
+          value: lucide:package
+        529qbwiam7oypw8e:
+          value: 40px
+        gugqsxx3xyveuu8n:
+          value: primary.main
+  99dfa4fb51432ce7:
+    en:
+      properties:
+        gs1rn5jmxfvpxptx:
+          value:
+            text: Well Balanced Toolkits
+            style:
+              fontSize: '{ "xs": 24, "md": 24}'
+              variant: h2
+        9ajrz12ik7esfk1z:
+          value:
+            list:
+              - id: item-1762487449312-yhat8nzd9
+                type: text
+                text: Jumpstart your initiatives with ready-to-use toolkits and resources
+                  designed for immediate impact.
+                style:
+                  color: ""
+                  fontSize: 18px
+                  variant: body1
+        kyg0hdy5uqq4gc1o:
+          value: flex-start
+        v5utpm7bu9yvdpnq:
+          value: flex-start
+    zh:
+      properties:
+        gs1rn5jmxfvpxptx:
+          value:
+            text: 均衡健康工具包
+            style:
+              fontSize: '{ "xs": 24, "md": 24}'
+              variant: h2
+        9ajrz12ik7esfk1z:
+          value:
+            list:
+              - id: item-1762487449312-yhat8nzd9
+                type: text
+                text: 利用专为即时见效而设计的即用型工具包和资源，快速启动您的计划。
+                style:
+                  color: ""
+                  fontSize: 18px
+                  variant: body1
+        kyg0hdy5uqq4gc1o:
+          value: flex-start
+        v5utpm7bu9yvdpnq:
+          value: flex-start
+  bb242336c3e39411:
+    en:
+      properties:
+        5ek4m0kw9cu0ndns:
+          value: lucide:shield-question
+        529qbwiam7oypw8e:
+          value: 40px
+        gugqsxx3xyveuu8n:
+          value: primary.main
+    zh:
+      properties:
+        5ek4m0kw9cu0ndns:
+          value: lucide:shield-question
+        529qbwiam7oypw8e:
+          value: 40px
+        gugqsxx3xyveuu8n:
+          value: primary.main
+  1917f56a3912147d:
+    en:
+      properties:
+        gs1rn5jmxfvpxptx:
+          value:
+            text: Legal Helpdesk & Research
+            style:
+              fontSize: '{ "xs": 24, "md": 24}'
+              variant: h2
+        9ajrz12ik7esfk1z:
+          value:
+            list:
+              - id: item-1762487449312-yhat8nzd9
+                type: text
+                text: Navigate complex compliance issues with confidence and get the data you
+                  need with our expert support services.
+                style:
+                  color: ""
+                  fontSize: 18px
+                  variant: body1
+        kyg0hdy5uqq4gc1o:
+          value: flex-start
+        v5utpm7bu9yvdpnq:
+          value: flex-start
+    zh:
+      properties:
+        gs1rn5jmxfvpxptx:
+          value:
+            text: 法律帮助台与研究服务
+            style:
+              fontSize: '{ "xs": 24, "md": 24}'
+              variant: h2
+        9ajrz12ik7esfk1z:
+          value:
+            list:
+              - id: item-1762487449312-yhat8nzd9
+                type: text
+                text: 借助我们的专家支持服务，自信地应对复杂的合规问题并获取您需要的数据。
+                style:
+                  color: ""
+                  fontSize: 18px
+                  variant: body1
+        kyg0hdy5uqq4gc1o:
+          value: flex-start
+        v5utpm7bu9yvdpnq:
+          value: flex-start
+  bd1dfd3e8c5e3340:
+    en:
+      properties:
+        9ajrz12ik7esfk1z:
+          value:
+            list: []
+        gs1rn5jmxfvpxptx:
+          value:
+            text: "CWP Certification: The Gold Standard"
+            style:
+              fontSize: '{ "xs": 32, "md": 40}'
+              variant: h1
+        v5utpm7bu9yvdpnq:
+          value: flex-start
+        kyg0hdy5uqq4gc1o:
+          value: flex-start
+    zh:
+      properties:
+        9ajrz12ik7esfk1z:
+          value:
+            list: []
+        gs1rn5jmxfvpxptx:
+          value:
+            text: CWP 认证：黄金标准
+            style:
+              fontSize: '{ "xs": 32, "md": 40}'
+              variant: h1
+        v5utpm7bu9yvdpnq:
+          value: flex-start
+        kyg0hdy5uqq4gc1o:
+          value: flex-start
+  9a717b3e590e47e2:
+    en:
+      properties:
+        b8x4m3n9kp7qtw5r:
+          value:
+            - id: btn-default-1
+              type: link
+              text: Learn About CWP
+              url: /cwp-certification
+              variant: contained
+              size: xlarge
+              target: _self
+              needLogin: false
+            - id: btn-1759121436561-6r9xmg35x
+              text: ""
+              variant: outlined
+              borderColor: primary.main
+              size: xlarge
+              url: ""
+        r8t5y6u7i1o2p3a4:
+          value: 16
+        v5utpm7bu9yvdpnq:
+          value: flex-start
+        v9979xeclpsbvn0n:
+          value: flex-start
+    zh:
+      properties:
+        b8x4m3n9kp7qtw5r:
+          value:
+            - id: btn-default-1
+              type: link
+              text: 了解 CWP
+              url: /cwp-certification
+              variant: contained
+              size: xlarge
+              target: _self
+              needLogin: false
+            - id: btn-1759121436561-6r9xmg35x
+              text: ""
+              variant: outlined
+              borderColor: primary.main
+              size: xlarge
+              url: ""
+        r8t5y6u7i1o2p3a4:
+          value: 16
+        v5utpm7bu9yvdpnq:
+          value: flex-start
+        v9979xeclpsbvn0n:
+          value: flex-start
+  63debc722ac8f532:
+    en:
+      properties:
+        7m5pz8nefl5j9hqq:
+          value:
+            url: mediakit://cwp-certification-gold-standard.jpg
+            mediaKitUrl: mediakit://cwp-certification-gold-standard.jpg
+            width: 2445
+            height: 1394
+        nch5frsfoap2lw33:
+          value: true
+        jjv0hvr8wrixt1f3:
+          value: 2
+        q9hrdv5nh1pb5ved:
+          value: 600px
+        dxn6zvv5bn6dn3mr:
+          value: contain
+    zh:
+      properties:
+        7m5pz8nefl5j9hqq:
+          value:
+            url: mediakit://cwp-certification-gold-standard.jpg
+            mediaKitUrl: mediakit://cwp-certification-gold-standard.jpg
+            width: 2445
+            height: 1394
+        nch5frsfoap2lw33:
+          value: true
+        jjv0hvr8wrixt1f3:
+          value: 2
+        q9hrdv5nh1pb5ved:
+          value: 600px
+        dxn6zvv5bn6dn3mr:
+          value: contain
+  e02d5c5e7eff0323:
+    en:
+      properties:
+        5ek4m0kw9cu0ndns:
+          value: lucide:circle-check
+        529qbwiam7oypw8e:
+          value: 24px
+        gugqsxx3xyveuu8n:
+          value: primary.main
+        7m5pz8nefl5j9hqq:
+          value:
+            url: ""
+            mediaKitUrl: ""
+            width: 24
+            height: 24
+    zh:
+      properties:
+        5ek4m0kw9cu0ndns:
+          value: lucide:circle-check
+        529qbwiam7oypw8e:
+          value: 24px
+        gugqsxx3xyveuu8n:
+          value: primary.main
+        7m5pz8nefl5j9hqq:
+          value:
+            url: ""
+            mediaKitUrl: ""
+            width: 24
+            height: 24
+  f4a0969521032226:
+    en:
+      properties:
+        gs1rn5jmxfvpxptx:
+          value:
+            text: ""
+            style:
+              variant: h1
+        9ajrz12ik7esfk1z:
+          value:
+            list:
+              - id: item-1762935337379-9u93d9zhz
+                type: text
+                text: Elevate your professional reputation and stand out in the wellness field.
+                style:
+                  color: ""
+                  fontSize: '{ "xs": 18, "md": 20}'
+                  variant: body1
+        v5utpm7bu9yvdpnq:
+          value: flex-start
+        kyg0hdy5uqq4gc1o:
+          value: flex-start
+    zh:
+      properties:
+        gs1rn5jmxfvpxptx:
+          value:
+            text: ""
+            style:
+              variant: h1
+        9ajrz12ik7esfk1z:
+          value:
+            list:
+              - id: item-1762935337379-9u93d9zhz
+                type: text
+                text: 提升您的专业声誉，在健康领域脱颖而出。
+                style:
+                  color: ""
+                  fontSize: '{ "xs": 18, "md": 20}'
+                  variant: body1
+        v5utpm7bu9yvdpnq:
+          value: flex-start
+        kyg0hdy5uqq4gc1o:
+          value: flex-start
+  bf2b4b3da2ae9dc3:
+    en:
+      properties:
+        5ek4m0kw9cu0ndns:
+          value: lucide:circle-check
+        529qbwiam7oypw8e:
+          value: 24px
+        gugqsxx3xyveuu8n:
+          value: primary.main
+        7m5pz8nefl5j9hqq:
+          value:
+            url: ""
+            mediaKitUrl: ""
+            width: 24
+            height: 24
+    zh:
+      properties:
+        5ek4m0kw9cu0ndns:
+          value: lucide:circle-check
+        529qbwiam7oypw8e:
+          value: 24px
+        gugqsxx3xyveuu8n:
+          value: primary.main
+        7m5pz8nefl5j9hqq:
+          value:
+            url: ""
+            mediaKitUrl: ""
+            width: 24
+            height: 24
+  97fb189587488902:
+    en:
+      properties:
+        gs1rn5jmxfvpxptx:
+          value:
+            text: ""
+            style:
+              variant: h1
+        9ajrz12ik7esfk1z:
+          value:
+            list:
+              - id: item-1762935337379-9u93d9zhz
+                type: text
+                text: Gain recognition for your expertise and competence across 27 key areas.
+                style:
+                  color: ""
+                  fontSize: '{ "xs": 18, "md": 20}'
+                  variant: body1
+        v5utpm7bu9yvdpnq:
+          value: flex-start
+        kyg0hdy5uqq4gc1o:
+          value: flex-start
+    zh:
+      properties:
+        gs1rn5jmxfvpxptx:
+          value:
+            text: ""
+            style:
+              variant: h1
+        9ajrz12ik7esfk1z:
+          value:
+            list:
+              - id: item-1762935337379-9u93d9zhz
+                type: text
+                text: 让您在 27 个关键领域的专业知识和能力获得认可。
+                style:
+                  color: ""
+                  fontSize: '{ "xs": 18, "md": 20}'
+                  variant: body1
+        v5utpm7bu9yvdpnq:
+          value: flex-start
+        kyg0hdy5uqq4gc1o:
+          value: flex-start
+  5ab1285fca9cd114:
+    en:
+      properties:
+        5ek4m0kw9cu0ndns:
+          value: lucide:circle-check
+        529qbwiam7oypw8e:
+          value: 24px
+        gugqsxx3xyveuu8n:
+          value: primary.main
+        7m5pz8nefl5j9hqq:
+          value:
+            url: ""
+            mediaKitUrl: ""
+            width: 24
+            height: 24
+    zh:
+      properties:
+        5ek4m0kw9cu0ndns:
+          value: lucide:circle-check
+        529qbwiam7oypw8e:
+          value: 24px
+        gugqsxx3xyveuu8n:
+          value: primary.main
+        7m5pz8nefl5j9hqq:
+          value:
+            url: ""
+            mediaKitUrl: ""
+            width: 24
+            height: 24
+  e9ac76b3fe001f7a:
+    en:
+      properties:
+        gs1rn5jmxfvpxptx:
+          value:
+            text: ""
+            style:
+              variant: h1
+        9ajrz12ik7esfk1z:
+          value:
+            list:
+              - id: item-1762935337379-9u93d9zhz
+                type: text
+                text: Showcase your unwavering commitment to professional development and
+                  excellence.
+                style:
+                  color: ""
+                  fontSize: '{ "xs": 18, "md": 20}'
+                  variant: body1
+        v5utpm7bu9yvdpnq:
+          value: flex-start
+        kyg0hdy5uqq4gc1o:
+          value: flex-start
+    zh:
+      properties:
+        gs1rn5jmxfvpxptx:
+          value:
+            text: ""
+            style:
+              variant: h1
+        9ajrz12ik7esfk1z:
+          value:
+            list:
+              - id: item-1762935337379-9u93d9zhz
+                type: text
+                text: 展现您对专业发展和追求卓越的坚定承诺。
+                style:
+                  color: ""
+                  fontSize: '{ "xs": 18, "md": 20}'
+                  variant: body1
+        v5utpm7bu9yvdpnq:
+          value: flex-start
+        kyg0hdy5uqq4gc1o:
+          value: flex-start
+  9055c0a825aa22d7:
+    en:
+      properties:
+        9ajrz12ik7esfk1z:
+          value:
+            list: []
+        gs1rn5jmxfvpxptx:
+          value:
+            text: Unlock a Library of Resources & Tools
+            style:
+              fontSize: '{ "xs": 32, "md": 40}'
+              variant: h1
+        v5utpm7bu9yvdpnq:
+          value: flex-start
+        kyg0hdy5uqq4gc1o:
+          value: flex-start
+    zh:
+      properties:
+        9ajrz12ik7esfk1z:
+          value:
+            list: []
+        gs1rn5jmxfvpxptx:
+          value:
+            text: 解锁资源与工具库
+            style:
+              fontSize: '{ "xs": 32, "md": 40}'
+              variant: h1
+        v5utpm7bu9yvdpnq:
+          value: flex-start
+        kyg0hdy5uqq4gc1o:
+          value: flex-start
+  f0c0aaf97457277e:
+    en:
+      properties:
+        b8x4m3n9kp7qtw5r:
+          value:
+            - id: btn-default-1
+              type: link
+              text: Explore Resources
+              url: /resources-and-tools
+              variant: contained
+              size: xlarge
+              target: _self
+              needLogin: false
+            - id: btn-1759121436561-6r9xmg35x
+              text: ""
+              variant: outlined
+              borderColor: primary.main
+              size: xlarge
+              url: ""
+        r8t5y6u7i1o2p3a4:
+          value: 16
+        v5utpm7bu9yvdpnq:
+          value: flex-start
+        v9979xeclpsbvn0n:
+          value: flex-start
+    zh:
+      properties:
+        b8x4m3n9kp7qtw5r:
+          value:
+            - id: btn-default-1
+              type: link
+              text: 浏览资源
+              url: /resources-and-tools
+              variant: contained
+              size: xlarge
+              target: _self
+              needLogin: false
+            - id: btn-1759121436561-6r9xmg35x
+              text: ""
+              variant: outlined
+              borderColor: primary.main
+              size: xlarge
+              url: ""
+        r8t5y6u7i1o2p3a4:
+          value: 16
+        v5utpm7bu9yvdpnq:
+          value: flex-start
+        v9979xeclpsbvn0n:
+          value: flex-start
+  6848d267427fe5ad:
+    en:
+      properties:
+        7m5pz8nefl5j9hqq:
+          value:
+            url: mediakit://wellness-resources-and-tools.jpg
+            mediaKitUrl: mediakit://wellness-resources-and-tools.jpg
+            width: 2445
+            height: 1394
+        nch5frsfoap2lw33:
+          value: true
+        jjv0hvr8wrixt1f3:
+          value: 2
+        q9hrdv5nh1pb5ved:
+          value: 600px
+        dxn6zvv5bn6dn3mr:
+          value: contain
+    zh:
+      properties:
+        7m5pz8nefl5j9hqq:
+          value:
+            url: mediakit://wellness-resources-and-tools.jpg
+            mediaKitUrl: mediakit://wellness-resources-and-tools.jpg
+            width: 2445
+            height: 1394
+        nch5frsfoap2lw33:
+          value: true
+        jjv0hvr8wrixt1f3:
+          value: 2
+        q9hrdv5nh1pb5ved:
+          value: 600px
+        dxn6zvv5bn6dn3mr:
+          value: contain
+  22c2f966923127d3:
+    en:
+      properties:
+        5ek4m0kw9cu0ndns:
+          value: lucide:circle-check
+        529qbwiam7oypw8e:
+          value: 24px
+        gugqsxx3xyveuu8n:
+          value: primary.main
+        7m5pz8nefl5j9hqq:
+          value:
+            url: ""
+            mediaKitUrl: ""
+            width: 24
+            height: 24
+    zh:
+      properties:
+        5ek4m0kw9cu0ndns:
+          value: lucide:circle-check
+        529qbwiam7oypw8e:
+          value: 24px
+        gugqsxx3xyveuu8n:
+          value: primary.main
+        7m5pz8nefl5j9hqq:
+          value:
+            url: ""
+            mediaKitUrl: ""
+            width: 24
+            height: 24
+  7c07f5efe76ad361:
+    en:
+      properties:
+        gs1rn5jmxfvpxptx:
+          value:
+            text: ""
+            style:
+              variant: h1
+        9ajrz12ik7esfk1z:
+          value:
+            list:
+              - id: item-1762935337379-9u93d9zhz
+                type: text
+                text: Master the **Six Dimensions of Wellness** to create holistic, impactful
+                  programs.
+                style:
+                  color: ""
+                  fontSize: '{ "xs": 18, "md": 20}'
+                  variant: body1
+        v5utpm7bu9yvdpnq:
+          value: flex-start
+        kyg0hdy5uqq4gc1o:
+          value: flex-start
+    zh:
+      properties:
+        gs1rn5jmxfvpxptx:
+          value:
+            text: ""
+            style:
+              variant: h1
+        9ajrz12ik7esfk1z:
+          value:
+            list:
+              - id: item-1762935337379-9u93d9zhz
+                type: text
+                text: 掌握**六大健康维度**，创建全面而有影响力的计划。
+                style:
+                  color: ""
+                  fontSize: '{ "xs": 18, "md": 20}'
+                  variant: body1
+        v5utpm7bu9yvdpnq:
+          value: flex-start
+        kyg0hdy5uqq4gc1o:
+          value: flex-start
+  191fb77b1564018c:
+    en:
+      properties:
+        5ek4m0kw9cu0ndns:
+          value: lucide:circle-check
+        529qbwiam7oypw8e:
+          value: 24px
+        gugqsxx3xyveuu8n:
+          value: primary.main
+        7m5pz8nefl5j9hqq:
+          value:
+            url: ""
+            mediaKitUrl: ""
+            width: 24
+            height: 24
+    zh:
+      properties:
+        5ek4m0kw9cu0ndns:
+          value: lucide:circle-check
+        529qbwiam7oypw8e:
+          value: 24px
+        gugqsxx3xyveuu8n:
+          value: primary.main
+        7m5pz8nefl5j9hqq:
+          value:
+            url: ""
+            mediaKitUrl: ""
+            width: 24
+            height: 24
+  ffdc95112b8c1655:
+    en:
+      properties:
+        gs1rn5jmxfvpxptx:
+          value:
+            text: ""
+            style:
+              variant: h1
+        9ajrz12ik7esfk1z:
+          value:
+            list:
+              - id: item-1762935337379-9u93d9zhz
+                type: text
+                text: Apply the **7 Benchmarks Framework** to build a thriving workplace
+                  culture.
+                style:
+                  color: ""
+                  fontSize: '{ "xs": 18, "md": 20}'
+                  variant: body1
+        v5utpm7bu9yvdpnq:
+          value: flex-start
+        kyg0hdy5uqq4gc1o:
+          value: flex-start
+    zh:
+      properties:
+        gs1rn5jmxfvpxptx:
+          value:
+            text: ""
+            style:
+              variant: h1
+        9ajrz12ik7esfk1z:
+          value:
+            list:
+              - id: item-1762935337379-9u93d9zhz
+                type: text
+                text: 应用**7 项基准框架**，打造蓬勃发展的工作场所文化。
+                style:
+                  color: ""
+                  fontSize: '{ "xs": 18, "md": 20}'
+                  variant: body1
+        v5utpm7bu9yvdpnq:
+          value: flex-start
+        kyg0hdy5uqq4gc1o:
+          value: flex-start
+  c1cee0a3293ef7e4:
+    en:
+      properties:
+        5ek4m0kw9cu0ndns:
+          value: lucide:circle-check
+        529qbwiam7oypw8e:
+          value: 24px
+        gugqsxx3xyveuu8n:
+          value: primary.main
+        7m5pz8nefl5j9hqq:
+          value:
+            url: ""
+            mediaKitUrl: ""
+            width: 24
+            height: 24
+    zh:
+      properties:
+        5ek4m0kw9cu0ndns:
+          value: lucide:circle-check
+        529qbwiam7oypw8e:
+          value: 24px
+        gugqsxx3xyveuu8n:
+          value: primary.main
+        7m5pz8nefl5j9hqq:
+          value:
+            url: ""
+            mediaKitUrl: ""
+            width: 24
+            height: 24
+  948ebb044a2d5380:
+    en:
+      properties:
+        gs1rn5jmxfvpxptx:
+          value:
+            text: ""
+            style:
+              variant: h1
+        9ajrz12ik7esfk1z:
+          value:
+            list:
+              - id: item-1762935337379-9u93d9zhz
+                type: text
+                text: Leverage the **Wellness Promotion Competency Model** to guide your
+                  professional growth.
+                style:
+                  color: ""
+                  fontSize: '{ "xs": 18, "md": 20}'
+                  variant: body1
+        v5utpm7bu9yvdpnq:
+          value: flex-start
+        kyg0hdy5uqq4gc1o:
+          value: flex-start
+    zh:
+      properties:
+        gs1rn5jmxfvpxptx:
+          value:
+            text: ""
+            style:
+              variant: h1
+        9ajrz12ik7esfk1z:
+          value:
+            list:
+              - id: item-1762935337379-9u93d9zhz
+                type: text
+                text: 利用**健康促进能力模型**，指导您的专业成长。
+                style:
+                  color: ""
+                  fontSize: '{ "xs": 18, "md": 20}'
+                  variant: body1
+        v5utpm7bu9yvdpnq:
+          value: flex-start
+        kyg0hdy5uqq4gc1o:
+          value: flex-start
+  d2b828832bae5a3a:
+    en:
+      properties:
+        9ajrz12ik7esfk1z:
+          value:
+            list: []
+        gs1rn5jmxfvpxptx:
+          value:
+            text: Connect with Vetted Service Providers
+            style:
+              fontSize: '{ "xs": 32, "md": 40}'
+              variant: h1
+        v5utpm7bu9yvdpnq:
+          value: flex-start
+        kyg0hdy5uqq4gc1o:
+          value: flex-start
+    zh:
+      properties:
+        9ajrz12ik7esfk1z:
+          value:
+            list: []
+        gs1rn5jmxfvpxptx:
+          value:
+            text: 与经过审查的服务提供商建立联系
+            style:
+              fontSize: '{ "xs": 32, "md": 40}'
+              variant: h1
+        v5utpm7bu9yvdpnq:
+          value: flex-start
+        kyg0hdy5uqq4gc1o:
+          value: flex-start
+  b0f972be79e3c6f8:
+    en:
+      properties:
+        b8x4m3n9kp7qtw5r:
+          value:
+            - id: btn-default-1
+              type: link
+              text: Find a Provider
+              url: /service-providers
+              variant: contained
+              size: xlarge
+              target: _self
+              needLogin: false
+            - id: btn-1759121436561-6r9xmg35x
+              text: Join the Directory
+              variant: outlined
+              borderColor: primary.main
+              size: xlarge
+              url: /service-providers
+        r8t5y6u7i1o2p3a4:
+          value: 16
+        v5utpm7bu9yvdpnq:
+          value: flex-start
+        v9979xeclpsbvn0n:
+          value: flex-start
+    zh:
+      properties:
+        b8x4m3n9kp7qtw5r:
+          value:
+            - id: btn-default-1
+              type: link
+              text: 寻找提供商
+              url: /service-providers
+              variant: contained
+              size: xlarge
+              target: _self
+              needLogin: false
+            - id: btn-1759121436561-6r9xmg35x
+              text: 加入目录
+              variant: outlined
+              borderColor: primary.main
+              size: xlarge
+              url: /service-providers
+        r8t5y6u7i1o2p3a4:
+          value: 16
+        v5utpm7bu9yvdpnq:
+          value: flex-start
+        v9979xeclpsbvn0n:
+          value: flex-start
+  9263b69f1de398bd:
+    en:
+      properties:
+        7m5pz8nefl5j9hqq:
+          value:
+            url: mediakit://service-provider-directory-network.jpg
+            mediaKitUrl: mediakit://service-provider-directory-network.jpg
+            width: 2445
+            height: 1394
+        nch5frsfoap2lw33:
+          value: true
+        jjv0hvr8wrixt1f3:
+          value: 2
+        q9hrdv5nh1pb5ved:
+          value: 600px
+        dxn6zvv5bn6dn3mr:
+          value: contain
+    zh:
+      properties:
+        7m5pz8nefl5j9hqq:
+          value:
+            url: mediakit://service-provider-directory-network.jpg
+            mediaKitUrl: mediakit://service-provider-directory-network.jpg
+            width: 2445
+            height: 1394
+        nch5frsfoap2lw33:
+          value: true
+        jjv0hvr8wrixt1f3:
+          value: 2
+        q9hrdv5nh1pb5ved:
+          value: 600px
+        dxn6zvv5bn6dn3mr:
+          value: contain
+  54180a52446eb607:
+    en:
+      properties:
+        5ek4m0kw9cu0ndns:
+          value: lucide:circle-check
+        529qbwiam7oypw8e:
+          value: 24px
+        gugqsxx3xyveuu8n:
+          value: primary.main
+        7m5pz8nefl5j9hqq:
+          value:
+            url: ""
+            mediaKitUrl: ""
+            width: 24
+            height: 24
+    zh:
+      properties:
+        5ek4m0kw9cu0ndns:
+          value: lucide:circle-check
+        529qbwiam7oypw8e:
+          value: 24px
+        gugqsxx3xyveuu8n:
+          value: primary.main
+        7m5pz8nefl5j9hqq:
+          value:
+            url: ""
+            mediaKitUrl: ""
+            width: 24
+            height: 24
+  6c34ab8b19764c10:
+    en:
+      properties:
+        gs1rn5jmxfvpxptx:
+          value:
+            text: ""
+            style:
+              variant: h1
+        9ajrz12ik7esfk1z:
+          value:
+            list:
+              - id: item-1762935337379-9u93d9zhz
+                type: text
+                text: Find the perfect, pre-vetted vendors for your needs, from mental health to
+                  leadership development.
+                style:
+                  color: ""
+                  fontSize: '{ "xs": 18, "md": 20}'
+                  variant: body1
+        v5utpm7bu9yvdpnq:
+          value: flex-start
+        kyg0hdy5uqq4gc1o:
+          value: flex-start
+    zh:
+      properties:
+        gs1rn5jmxfvpxptx:
+          value:
+            text: ""
+            style:
+              variant: h1
+        9ajrz12ik7esfk1z:
+          value:
+            list:
+              - id: item-1762935337379-9u93d9zhz
+                type: text
+                text: 从心理健康到领导力发展，找到满足您需求的、经过预先审查的完美供应商。
+                style:
+                  color: ""
+                  fontSize: '{ "xs": 18, "md": 20}'
+                  variant: body1
+        v5utpm7bu9yvdpnq:
+          value: flex-start
+        kyg0hdy5uqq4gc1o:
+          value: flex-start
+  20b7199fff51f74a:
+    en:
+      properties:
+        5ek4m0kw9cu0ndns:
+          value: lucide:circle-check
+        529qbwiam7oypw8e:
+          value: 24px
+        gugqsxx3xyveuu8n:
+          value: primary.main
+        7m5pz8nefl5j9hqq:
+          value:
+            url: ""
+            mediaKitUrl: ""
+            width: 24
+            height: 24
+    zh:
+      properties:
+        5ek4m0kw9cu0ndns:
+          value: lucide:circle-check
+        529qbwiam7oypw8e:
+          value: 24px
+        gugqsxx3xyveuu8n:
+          value: primary.main
+        7m5pz8nefl5j9hqq:
+          value:
+            url: ""
+            mediaKitUrl: ""
+            width: 24
+            height: 24
+  f45c7d9f789c56fa:
+    en:
+      properties:
+        gs1rn5jmxfvpxptx:
+          value:
+            text: ""
+            style:
+              variant: h1
+        9ajrz12ik7esfk1z:
+          value:
+            list:
+              - id: item-1762935337379-9u93d9zhz
+                type: text
+                text: Easily search by category or provider name to quickly connect with the
+                  right partners.
+                style:
+                  color: ""
+                  fontSize: '{ "xs": 18, "md": 20}'
+                  variant: body1
+        v5utpm7bu9yvdpnq:
+          value: flex-start
+        kyg0hdy5uqq4gc1o:
+          value: flex-start
+    zh:
+      properties:
+        gs1rn5jmxfvpxptx:
+          value:
+            text: ""
+            style:
+              variant: h1
+        9ajrz12ik7esfk1z:
+          value:
+            list:
+              - id: item-1762935337379-9u93d9zhz
+                type: text
+                text: 按类别或提供商名称轻松搜索，快速与合适的合作伙伴建立联系。
+                style:
+                  color: ""
+                  fontSize: '{ "xs": 18, "md": 20}'
+                  variant: body1
+        v5utpm7bu9yvdpnq:
+          value: flex-start
+        kyg0hdy5uqq4gc1o:
+          value: flex-start
+  4d103407874df037:
+    en:
+      properties:
+        5ek4m0kw9cu0ndns:
+          value: lucide:circle-check
+        529qbwiam7oypw8e:
+          value: 24px
+        gugqsxx3xyveuu8n:
+          value: primary.main
+        7m5pz8nefl5j9hqq:
+          value:
+            url: ""
+            mediaKitUrl: ""
+            width: 24
+            height: 24
+    zh:
+      properties:
+        5ek4m0kw9cu0ndns:
+          value: lucide:circle-check
+        529qbwiam7oypw8e:
+          value: 24px
+        gugqsxx3xyveuu8n:
+          value: primary.main
+        7m5pz8nefl5j9hqq:
+          value:
+            url: ""
+            mediaKitUrl: ""
+            width: 24
+            height: 24
+  0d8ad68e8952c217:
+    en:
+      properties:
+        gs1rn5jmxfvpxptx:
+          value:
+            text: ""
+            style:
+              variant: h1
+        9ajrz12ik7esfk1z:
+          value:
+            list:
+              - id: item-1762935337379-9u93d9zhz
+                type: text
+                text: Discover our Premier Providers, recognized for their excellence and
+                  industry leadership.
+                style:
+                  color: ""
+                  fontSize: '{ "xs": 18, "md": 20}'
+                  variant: body1
+        v5utpm7bu9yvdpnq:
+          value: flex-start
+        kyg0hdy5uqq4gc1o:
+          value: flex-start
+    zh:
+      properties:
+        gs1rn5jmxfvpxptx:
+          value:
+            text: ""
+            style:
+              variant: h1
+        9ajrz12ik7esfk1z:
+          value:
+            list:
+              - id: item-1762935337379-9u93d9zhz
+                type: text
+                text: 发现我们的优质提供商，他们因其卓越表现和行业领导地位而备受认可。
+                style:
+                  color: ""
+                  fontSize: '{ "xs": 18, "md": 20}'
+                  variant: body1
+        v5utpm7bu9yvdpnq:
+          value: flex-start
+        kyg0hdy5uqq4gc1o:
+          value: flex-start
+  "283913268e446188":
+    en:
+      properties:
+        9ajrz12ik7esfk1z:
+          value:
+            list:
+              - id: item-1759121327460-gc8w9kaxt
+                type: text
+                text: Join a vibrant community of professionals dedicated to creating healthier
+                  workplaces and communities. Your next chapter starts now!
+                style:
+                  color: ""
+                  fontSize: '{ "xs": 18, "md": 20}'
+                  variant: body1
+        gs1rn5jmxfvpxptx:
+          value:
+            text: Ready to Elevate Your Wellness Career?
+            style:
+              fontSize: '{ "xs": 32, "md": 48}'
+              variant: h1
+    zh:
+      properties:
+        9ajrz12ik7esfk1z:
+          value:
+            list:
+              - id: item-1759121327460-gc8w9kaxt
+                type: text
+                text: 加入一个充满活力的专业人士社区，致力于创造更健康的工作场所和社区。您的新篇章，即刻启程！
+                style:
+                  color: ""
+                  fontSize: '{ "xs": 18, "md": 20}'
+                  variant: body1
+        gs1rn5jmxfvpxptx:
+          value:
+            text: 准备好提升您的健康事业了吗？
+            style:
+              fontSize: '{ "xs": 32, "md": 48}'
+              variant: h1
+  64d084180f112180:
+    en:
+      properties:
+        b8x4m3n9kp7qtw5r:
+          value:
+            - id: btn-default-1
+              type: link
+              text: Become a Member Today
+              url: /membership
+              variant: contained
+              size: xlarge
+              target: _self
+              needLogin: false
+            - id: btn-1759121436561-6r9xmg35x
+              text: ""
+              variant: outlined
+              borderColor: primary.main
+              size: xlarge
+              url: ""
+        r8t5y6u7i1o2p3a4:
+          value: 16
+    zh:
+      properties:
+        b8x4m3n9kp7qtw5r:
+          value:
+            - id: btn-default-1
+              type: link
+              text: 立即成为会员
+              url: /membership
+              variant: contained
+              size: xlarge
+              target: _self
+              needLogin: false
+            - id: btn-1759121436561-6r9xmg35x
+              text: ""
+              variant: outlined
+              borderColor: primary.main
+              size: xlarge
+              url: ""
+        r8t5y6u7i1o2p3a4:
+          value: 16

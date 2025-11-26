@@ -1,0 +1,4 @@
+- path: /home
+  navigation:
+    title: Home
+    description: Explore all resources and offerings

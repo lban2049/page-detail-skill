@@ -1,0 +1,1 @@
+This image supports the CWP Certification section. It needs to look prestigious and authoritative, reinforcing the 'gold standard' message and visually communicating the value of the certification for career advancement.

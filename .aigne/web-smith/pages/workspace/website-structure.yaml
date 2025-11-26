@@ -1,0 +1,18 @@
+- title: The Wellness Alliance
+  description: "A comprehensive single-page experience for wellness professionals.
+    The page begins with a compelling hero section stating the core mission:
+    empowering professionals with tools, education, and community. Key sections
+    highlighted for easy navigation include: Membership benefits (access to
+    frameworks, webinars, discounts); CWP Certification details (the gold
+    standard for wellness practitioners); a rich library of Resources & Tools
+    (featuring the 6 Dimensions of Wellness and 7 Benchmarks); and a Service
+    Provider Directory to connect with vetted vendors. The page is designed to
+    guide visitors from understanding our value to taking action, such as
+    becoming a member or exploring certification."
+  path: /home
+  navigation:
+    title: Home
+    description: Explore all resources and offerings
+  parentId: string
+  sourceIds:
+    - README.md

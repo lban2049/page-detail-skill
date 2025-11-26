@@ -1,13 +1,12 @@
 sitemap:
-  - title: The Wellness Alliance
+  - title: The Wellness Alliance Homepage
     path: /home
     locales:
       en:
-        title: The Wellness Alliance | Tools, Certification & Community for Wellness
-          Professionals
-        description: Join The Wellness Alliance to access expert resources, CWP
-          certification, and a vibrant community. Empowering wellness
-          professionals to achieve their full potential.
+        title: The Wellness Alliance - Empowering Wellness Professionals
+        description: Join The Wellness Alliance for professional development, CWP
+          certification, evidence-based resources, and a thriving community
+          dedicated to workplace wellness.
         image: mediakit://wellness-alliance-hero-professionals.jpg
         style:
           maxWidth: custom:1600px
@@ -17,8 +16,8 @@ sitemap:
         header:
           sticky: true
       zh:
-        title: The Wellness Alliance | 面向健康专业人士的工具、认证和社区
-        description: 加入 The Wellness Alliance，获取专家资源、CWP 认证和充满活力的社区。助力健康专业人士充分发挥潜能。
+        title: 健康联盟 - 赋能健康专业人士
+        description: 加入健康联盟，获得专业发展、CWP认证、循证资源以及致力于职场健康的蓬勃社区。
         image: mediakit://wellness-alliance-hero-professionals.jpg
         style:
           maxWidth: custom:1600px
@@ -31,8 +30,8 @@ sitemap:
       file: home.yaml
       id: 616571b7c79a8472
       createdAt: 2025-11-25T10:30:37.003Z
-      updatedAt: 2025-11-25T11:32:21.095Z
-      publishedAt: 2025-11-25T11:34:52.700Z
+      updatedAt: 2025-11-26T14:28:18.736Z
+      publishedAt: 2025-11-26T14:28:28.026Z
       isPublic: true
 navigations:
   - id: 106a6c241b8797f5

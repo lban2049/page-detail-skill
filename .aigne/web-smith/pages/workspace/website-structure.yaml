@@ -1,18 +1,69 @@
-- title: The Wellness Alliance
-  description: "A comprehensive single-page experience for wellness professionals.
-    The page begins with a compelling hero section stating the core mission:
-    empowering professionals with tools, education, and community. Key sections
-    highlighted for easy navigation include: Membership benefits (access to
-    frameworks, webinars, discounts); CWP Certification details (the gold
-    standard for wellness practitioners); a rich library of Resources & Tools
-    (featuring the 6 Dimensions of Wellness and 7 Benchmarks); and a Service
-    Provider Directory to connect with vetted vendors. The page is designed to
-    guide visitors from understanding our value to taking action, such as
-    becoming a member or exploring certification."
+- title: The Wellness Alliance Homepage
+  description: >-
+    A comprehensive single-page experience designed to guide wellness
+    professionals from discovery to action. 
+
+
+    **Hero Section**: 
+
+    - Headline: 'Empowering Wellness Professionals & Workplaces'. 
+
+    - Subhead: 'The united force of WELCOA and NWI, delivering the tools,
+    education, and community you need.' 
+
+    - Primary CTAs: 'Become a Member' and 'Explore CWP Certification'.
+
+
+    **Membership Benefits**: 
+
+    - Overview of value: 'Unlock the 7 Benchmarks Framework, live webinars, and
+    exclusive legal helpdesk access.' 
+
+    - Visual grid of benefits: Toolkits, discounts, and professional networking.
+
+
+    **CWP Certification (Gold Standard)**: 
+
+    - distinct section highlighting the Certified Wellness Practitioner
+    credential. 
+
+    - Key details: 'Valid for 3 years', '5 domains', 'Next exam cycle: Jan
+    2026'. 
+
+    - Callout for the 'Free Info Session' on Dec 4, 2025.
+
+
+    **Education & Events**: 
+
+    - Summary of continuing education opportunities and the partnership with
+    National Wellness Institute.
+
+    - Links to upcoming webinars and conferences.
+
+
+    **Resources & Tools**: 
+
+    - Introduction to 'Wellness Defined' (6 Dimensions of Wellness). 
+
+    - Quick access links to the 'Well Workplace Checklist' and '7 Benchmarks'.
+
+
+    **Service Provider Directory**: 
+
+    - A curated showcase of vetted vendors (e.g., PDHI, Optum) categorized by
+    'Professional Training' and 'Wellness Services'. 
+
+    - Search bar simulation or 'Find a Provider' CTA.
+
+
+    **Footer**: 
+
+    - Social links (LinkedIn, Facebook), affiliate logos (WELCOA, NWI), and
+    quick contact info.
   path: /home
   navigation:
     title: Home
-    description: Explore all resources and offerings
-  parentId: string
+    description: Full overview of Alliance resources
+  parentId: "null"
   sourceIds:
     - README.md

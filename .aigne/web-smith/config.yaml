@@ -64,10 +64,10 @@ rules: ""
 locale: en
 translateLanguages:
   - zh
-pagesDir: .aigne/web-smith/pages  # Directory to save generated pages
-sourcesPath:  # Source code paths to analyze
+pagesDir: .aigne/web-smith/pages # Directory to save generated pages
+sourcesPath: # Source code paths to analyze
   - ./README.md
-defaultDatasources:  # Default data sources included in every page
+defaultDatasources: # Default data sources included in every page
   - ./media.md
 # minImageWidth: Only images wider than this value (in pixels) will be used in page generation
 # maxVideoSize: Only videos smaller than this value (in MB) will be used in page generation
@@ -86,3 +86,4 @@ checkoutId: ""
 navigationType: ""
 # Should sync all for website
 shouldSyncAll: ""
+lastGitHead: bf438f35dc9622f85bc80f44f18268f6de121e60

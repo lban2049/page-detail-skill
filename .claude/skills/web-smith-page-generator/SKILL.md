@@ -43,7 +43,7 @@ Select appropriate components based on content structure. Common patterns:
 For complete component list and field specifications, see `references/components.md`.
 For usage patterns and best practices, see `references/component-usage.md`.
 
-### 4. Generate YAML Structure
+### 4. Generate English YAML
 
 Follow the schema defined in `references/yaml-schema.md`:
 
@@ -59,14 +59,36 @@ sections:
     # Component-specific properties
 ```
 
-### 5. Best Practices
+**Save the English version** to `.aigne/web-smith/pages/workspace/en/{page-name}.yaml`
+
+### 5. Validate Generated YAML
+
+Before proceeding to translation, verify the English YAML file:
+- Check component properties match `fieldCombinations` in `references/components.md`
+- Verify all `mediakit://` file references point to existing files
+- Ensure all required fields are present
+- Confirm YAML syntax is valid
+
+See full validation checklist in `references/yaml-schema.md`.
+
+### 6. Translate to Chinese
+
+After successful validation of the English YAML:
+- Translate all user-facing text content (titles, descriptions, button text, etc.)
+- Keep all technical properties unchanged (componentName, sectionName, field names, links, mediakit:// references, icon names)
+- Maintain the exact same structure and formatting
+
+**Save the Chinese version** to `.aigne/web-smith/pages/workspace/zh/{page-name}.yaml`
+
+### 7. Best Practices
 
 - **Section naming**: Use camelCase for `sectionName` (e.g., "membershipBenefits")
 - **Section summaries**: Write clear, purpose-driven summaries for each section
-- **Media references**: Use `mediakit://` protocol for images
+- **Media references**: Use `mediakit://` protocol and verify files exist
 - **Actions**: Always provide `text` and `link` for CTAs, use empty strings if unused
 - **Lists**: Use YAML list format for repeating elements (cards, items, actions)
 - **Icons**: Use Iconify tokens (e.g., "lucide:award", "lucide:video")
+- **Translation**: Only translate content, not technical identifiers or property names
 
 ## Key Configuration Files
 
@@ -89,8 +111,13 @@ For detailed information, load these references as needed:
 ## Example Usage
 
 User: "Create a features page based on the README"
+
+**Step-by-step workflow:**
 1. Read README.md and extract features
-2. Load references/components.md to select appropriate components
+2. Load `references/components.md` to select appropriate components
 3. Structure content into sections (hero, features grid, CTA)
-4. Generate YAML following schema in references/yaml-schema.md
-5. Save to `.aigne/web-smith/pages/workspace/en/features.yaml`
+4. Generate English YAML following schema in `references/yaml-schema.md`
+5. Save English version to `.aigne/web-smith/pages/workspace/en/features.yaml`
+6. Validate the generated YAML (check field combinations, media files, etc.)
+7. Translate content to Chinese (keeping technical properties unchanged)
+8. Save Chinese version to `.aigne/web-smith/pages/workspace/zh/features.yaml`

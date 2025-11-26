@@ -306,6 +306,7 @@ Before finalizing a YAML file, verify:
 - [ ] **Component properties match the `fieldCombinations` in `references/components.md`** (critical for deployment)
 - [ ] All required fields for each component are included
 - [ ] Media references use `mediakit://` protocol
+- [ ] **All `mediakit://` file references point to existing files in the project** (verify file exists before using)
 - [ ] Icon references use valid Iconify tokens
 - [ ] Actions arrays have exactly 2 items (use empty strings if needed)
 - [ ] Lists contain properly structured child components
